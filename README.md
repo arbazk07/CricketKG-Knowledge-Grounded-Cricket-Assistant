@@ -22,6 +22,17 @@ python Queries/run_queries.py
 
 The converter reads the bundled ZIP and regenerates the instance TTL in a bounded-memory pass. It also writes ignored match-sized RDF chunks under `results/match_graphs/` for later stages. The inference script processes those chunks one at a time and writes `inferred_facts.ttl` and proof records. The query runner executes the SPARQL query set over each match-sized graph, merges aggregate results globally, and refreshes all 14 query CSVs. The generated chunks and temporary validation stores are ignored by Git.
 
+Run the Iteration 1 regression and multi-hop reasoning examples with:
+
+```bash
+python scripts/validate_iteration1.py
+python -m unittest discover -s tests -v
+python -m reasoning.evaluation.run_multihop_examples
+python scripts/validate_multihop_outputs.py
+```
+
+The multi-hop reasoner implementation is in `reasoning/multi_hop/`; the five actual questions, full paths, provenance, and evaluation metrics are written to `reasoning/evaluation/`. The method and research references are described in `docs/modern_reasoning_research.md`.
+
 ## GraphDB and Protégé evidence
 
 - Protégé class/property screenshots are stored in `Ontology/Screenshots/`.

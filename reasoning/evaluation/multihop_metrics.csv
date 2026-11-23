@@ -1,0 +1,6 @@
+﻿id,question,hops,complete_paths,unique_answers,oracle_endpoints,precision,recall,all_paths_valid,all_sources_verified,engine_search_seconds
+MH-01,Which venues hosted Karachi Kings matches?,2,114,8,8,1.0,1.0,True,True,0.008186
+MH-02,Which venues hosted matches involving teams represented by Shaheen Shah Afridi?,3,94,8,8,1.0,1.0,True,True,0.008165
+MH-03,Which teams won matches played at Dubai International Cricket Stadium?,2,59,6,6,1.0,1.0,True,True,0.004478
+MH-04,Which players represented the winning team in matches involving Babar Azam’s teams?,4,605,211,211,1.0,1.0,True,True,0.027158
+MH-05,At which venues did bowlers dismiss Babar Azam in PSL matches?,7,2136,8,8,1.0,1.0,True,True,0.174546
