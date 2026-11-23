@@ -21,7 +21,7 @@ def route_materialized_query(question: str) -> str | None:
     if any(x in q for x in ('matchup','match-up','batter-bowler','against a batter')): return '09_batter_bowler_matchups'
     if any(x in q for x in ('four','fours','six','sixes','boundary')): return '05_top_batters_fours_sixes'
     if any(x in q for x in ('phase','powerplay','middle overs','death overs')): return '08_runs_by_phase'
-    if any(x in q for x in ('average score','first innings score','average first innings')): return '10_first_innings_score_by_venue'
+    if any(x in q for x in ('average score','first innings score','first-innings score','average first innings')): return '10_first_innings_score_by_venue'
     if 'season' in q: return '02_matches_by_season'
     if any(x in q for x in ('winner','won','wins','victories')): return '03_match_winners'
     if any(x in q for x in ('team appearance','team matches','matches and wins','played the most matches')): return '14_team_matches_and_results'
@@ -39,7 +39,17 @@ class CricketKGRetriever:
         self.reasoner=BoundedPathReasoner()
 
     def _mentioned_label(self, question: str) -> str | None:
-        return find_mentioned_entity(question,self._all_labels())
+        # Only narrow materialized result tables by proper domain entities. Generic
+        # labels such as Powerplay or Death can otherwise accidentally filter rows.
+        eligible=[]
+        for entities in self.index.values():
+            for value in entities.values():
+                if set(value.get('types',())) & {'Player','Batter','Bowler','Team','Venue'}:
+                    eligible.append(value['label'])
+        try:
+            return find_mentioned_entity(question,eligible)
+        except (LookupError,ValueError):
+            return None
 
     def _all_labels(self):
         return [value['label'] for entities in self.index.values() for value in entities.values()]
