@@ -1,0 +1,1 @@
+"""CricketKG question answering application."""

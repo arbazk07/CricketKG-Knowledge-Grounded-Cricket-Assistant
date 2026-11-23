@@ -29,9 +29,14 @@ python scripts/validate_iteration1.py
 python -m unittest discover -s tests -v
 python -m reasoning.evaluation.run_multihop_examples
 python scripts/validate_multihop_outputs.py
+streamlit run application/app.py
 ```
 
 The multi-hop reasoner implementation is in `reasoning/multi_hop/`; the five actual questions, full paths, provenance, and evaluation metrics are written to `reasoning/evaluation/`. The method and research references are described in `docs/modern_reasoning_research.md`.
+
+## Milestone 3: grounded assistant
+
+Install dependencies from `requirements.txt` and build the ignored entity-to-match index with `python scripts/build_entity_index.py`. Launch the interface with `streamlit run application/app.py`. Retrieval works without an LLM credential; to enable generated answers, set `OPENAI_API_KEY` in your local environment (and optionally `OPENAI_MODEL`, default `gpt-4.1-mini`). Do not add credentials to Git. The app abstains when no graph-backed evidence is found and displays evidence with provenance. Run the paired ten-question LLM baseline/grounded comparison with `python -m reasoning.evaluation.run_grounded_llm_comparison`; it requires the local API key and makes paid model requests. Design and evaluation limits are in `docs/kg_grounded_llm_research.md`.
 
 ## GraphDB and Protégé evidence
 
