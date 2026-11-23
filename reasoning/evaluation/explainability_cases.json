@@ -1,0 +1,2045 @@
+{
+  "source_file": "reasoning/evaluation/representative_outputs.json",
+  "cases": [
+    {
+      "id": "MH-01",
+      "question": "Which venues hosted Karachi Kings matches?",
+      "start_entity": "Karachi Kings",
+      "hop_count": 2,
+      "relationships_traversed": [
+        {
+          "predicate": "http://example.org/cricketkg#participatedIn",
+          "direction": "inverse"
+        },
+        {
+          "predicate": "http://example.org/cricketkg#playedAtVenue",
+          "direction": "forward"
+        }
+      ],
+      "answer_entities": [
+        "Dubai International Cricket Stadium",
+        "Gaddafi Stadium, Lahore",
+        "Multan Cricket Stadium",
+        "National Bank Cricket Arena, Karachi",
+        "National Stadium, Karachi",
+        "Rawalpindi Cricket Stadium",
+        "Sharjah Cricket Stadium",
+        "Sheikh Zayed Stadium, Abu Dhabi"
+      ],
+      "answer_count": 8,
+      "one_verified_path_per_answer": [
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#team_karachi_kings",
+            "label": "Karachi Kings"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+            "label": "Dubai International Cricket Stadium"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#team_karachi_kings",
+              "label": "Karachi Kings"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1075988",
+              "label": "PSL match 1075988"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "label": "Dubai International Cricket Stadium"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#team_karachi_kings",
+              "predicate": "http://example.org/cricketkg#participatedIn",
+              "target": "http://example.org/cricketkg#match_1075988",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075988",
+                "http://example.org/cricketkg#participatedIn",
+                "http://example.org/cricketkg#team_karachi_kings"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1075988",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075988",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_dubai_international_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1075988"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#team_karachi_kings",
+            "label": "Karachi Kings"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_gaddafi_stadium_lahore",
+            "label": "Gaddafi Stadium, Lahore"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#team_karachi_kings",
+              "label": "Karachi Kings"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1128850",
+              "label": "PSL match 1128850"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_gaddafi_stadium_lahore",
+              "label": "Gaddafi Stadium, Lahore"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#team_karachi_kings",
+              "predicate": "http://example.org/cricketkg#participatedIn",
+              "target": "http://example.org/cricketkg#match_1128850",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1128850",
+                "http://example.org/cricketkg#participatedIn",
+                "http://example.org/cricketkg#team_karachi_kings"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1128850",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_gaddafi_stadium_lahore",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1128850",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_gaddafi_stadium_lahore"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1128850"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#team_karachi_kings",
+            "label": "Karachi Kings"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_multan_cricket_stadium",
+            "label": "Multan Cricket Stadium"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#team_karachi_kings",
+              "label": "Karachi Kings"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1211651",
+              "label": "PSL match 1211651"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_multan_cricket_stadium",
+              "label": "Multan Cricket Stadium"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#team_karachi_kings",
+              "predicate": "http://example.org/cricketkg#participatedIn",
+              "target": "http://example.org/cricketkg#match_1211651",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1211651",
+                "http://example.org/cricketkg#participatedIn",
+                "http://example.org/cricketkg#team_karachi_kings"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1211651",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_multan_cricket_stadium",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1211651",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_multan_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1211651"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#team_karachi_kings",
+            "label": "Karachi Kings"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_national_bank_cricket_arena_karachi",
+            "label": "National Bank Cricket Arena, Karachi"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#team_karachi_kings",
+              "label": "Karachi Kings"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1354925",
+              "label": "PSL match 1354925"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_national_bank_cricket_arena_karachi",
+              "label": "National Bank Cricket Arena, Karachi"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#team_karachi_kings",
+              "predicate": "http://example.org/cricketkg#participatedIn",
+              "target": "http://example.org/cricketkg#match_1354925",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1354925",
+                "http://example.org/cricketkg#participatedIn",
+                "http://example.org/cricketkg#team_karachi_kings"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1354925",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_national_bank_cricket_arena_karachi",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1354925",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_national_bank_cricket_arena_karachi"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1354925"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#team_karachi_kings",
+            "label": "Karachi Kings"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_national_stadium_karachi",
+            "label": "National Stadium, Karachi"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#team_karachi_kings",
+              "label": "Karachi Kings"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1168846",
+              "label": "PSL match 1168846"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_national_stadium_karachi",
+              "label": "National Stadium, Karachi"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#team_karachi_kings",
+              "predicate": "http://example.org/cricketkg#participatedIn",
+              "target": "http://example.org/cricketkg#match_1168846",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1168846",
+                "http://example.org/cricketkg#participatedIn",
+                "http://example.org/cricketkg#team_karachi_kings"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1168846",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_national_stadium_karachi",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1168846",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_national_stadium_karachi"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1168846"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#team_karachi_kings",
+            "label": "Karachi Kings"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_rawalpindi_cricket_stadium",
+            "label": "Rawalpindi Cricket Stadium"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#team_karachi_kings",
+              "label": "Karachi Kings"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1211655",
+              "label": "PSL match 1211655"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_rawalpindi_cricket_stadium",
+              "label": "Rawalpindi Cricket Stadium"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#team_karachi_kings",
+              "predicate": "http://example.org/cricketkg#participatedIn",
+              "target": "http://example.org/cricketkg#match_1211655",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1211655",
+                "http://example.org/cricketkg#participatedIn",
+                "http://example.org/cricketkg#team_karachi_kings"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1211655",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_rawalpindi_cricket_stadium",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1211655",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_rawalpindi_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1211655"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#team_karachi_kings",
+            "label": "Karachi Kings"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_sharjah_cricket_stadium",
+            "label": "Sharjah Cricket Stadium"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#team_karachi_kings",
+              "label": "Karachi Kings"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1075993",
+              "label": "PSL match 1075993"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_sharjah_cricket_stadium",
+              "label": "Sharjah Cricket Stadium"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#team_karachi_kings",
+              "predicate": "http://example.org/cricketkg#participatedIn",
+              "target": "http://example.org/cricketkg#match_1075993",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075993",
+                "http://example.org/cricketkg#participatedIn",
+                "http://example.org/cricketkg#team_karachi_kings"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1075993",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_sharjah_cricket_stadium",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075993",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_sharjah_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1075993"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#team_karachi_kings",
+            "label": "Karachi Kings"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_sheikh_zayed_stadium_abu_dhabi",
+            "label": "Sheikh Zayed Stadium, Abu Dhabi"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#team_karachi_kings",
+              "label": "Karachi Kings"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1168843",
+              "label": "PSL match 1168843"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_sheikh_zayed_stadium_abu_dhabi",
+              "label": "Sheikh Zayed Stadium, Abu Dhabi"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#team_karachi_kings",
+              "predicate": "http://example.org/cricketkg#participatedIn",
+              "target": "http://example.org/cricketkg#match_1168843",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1168843",
+                "http://example.org/cricketkg#participatedIn",
+                "http://example.org/cricketkg#team_karachi_kings"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1168843",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_sheikh_zayed_stadium_abu_dhabi",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1168843",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_sheikh_zayed_stadium_abu_dhabi"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1168843"
+          ],
+          "delivery_uris": []
+        }
+      ],
+      "evaluation": {
+        "oracle_endpoint_count": 8,
+        "endpoint_precision": 1.0,
+        "endpoint_recall": 1.0,
+        "all_paths_valid": true,
+        "all_sources_resolve_to_source_matches": true,
+        "truncated": false,
+        "reasoner_search_seconds": 0.008186
+      },
+      "knowledge_status": "The connecting relation is derived by traversing explicit graph facts; no new fact is asserted.",
+      "evidence_status": "Every path edge is an explicit RDF triple. Source match IDs and delivery URIs are included when present.",
+      "llm_generated_answer": null,
+      "llm_answer_status": "Pending genuine model run and review; no generated answer is claimed."
+    },
+    {
+      "id": "MH-03",
+      "question": "Which teams won matches played at Dubai International Cricket Stadium?",
+      "start_entity": "Dubai International Cricket Stadium",
+      "hop_count": 2,
+      "relationships_traversed": [
+        {
+          "predicate": "http://example.org/cricketkg#playedAtVenue",
+          "direction": "inverse"
+        },
+        {
+          "predicate": "http://example.org/cricketkg#winner",
+          "direction": "forward"
+        }
+      ],
+      "answer_entities": [
+        "Islamabad United",
+        "Karachi Kings",
+        "Lahore Qalandars",
+        "Multan Sultans",
+        "Peshawar Zalmi",
+        "Quetta Gladiators"
+      ],
+      "answer_count": 6,
+      "one_verified_path_per_answer": [
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+            "label": "Dubai International Cricket Stadium"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#team_islamabad_united",
+            "label": "Islamabad United"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "label": "Dubai International Cricket Stadium"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1075986",
+              "label": "PSL match 1075986"
+            },
+            {
+              "uri": "http://example.org/cricketkg#team_islamabad_united",
+              "label": "Islamabad United"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#match_1075986",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075986",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_dubai_international_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1075986",
+              "predicate": "http://example.org/cricketkg#winner",
+              "target": "http://example.org/cricketkg#team_islamabad_united",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075986",
+                "http://example.org/cricketkg#winner",
+                "http://example.org/cricketkg#team_islamabad_united"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1075986"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+            "label": "Dubai International Cricket Stadium"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#team_karachi_kings",
+            "label": "Karachi Kings"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "label": "Dubai International Cricket Stadium"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1076003",
+              "label": "PSL match 1076003"
+            },
+            {
+              "uri": "http://example.org/cricketkg#team_karachi_kings",
+              "label": "Karachi Kings"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#match_1076003",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1076003",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_dubai_international_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1076003",
+              "predicate": "http://example.org/cricketkg#winner",
+              "target": "http://example.org/cricketkg#team_karachi_kings",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1076003",
+                "http://example.org/cricketkg#winner",
+                "http://example.org/cricketkg#team_karachi_kings"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1076003"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+            "label": "Dubai International Cricket Stadium"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#team_lahore_qalandars",
+            "label": "Lahore Qalandars"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "label": "Dubai International Cricket Stadium"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1075989",
+              "label": "PSL match 1075989"
+            },
+            {
+              "uri": "http://example.org/cricketkg#team_lahore_qalandars",
+              "label": "Lahore Qalandars"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#match_1075989",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075989",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_dubai_international_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1075989",
+              "predicate": "http://example.org/cricketkg#winner",
+              "target": "http://example.org/cricketkg#team_lahore_qalandars",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075989",
+                "http://example.org/cricketkg#winner",
+                "http://example.org/cricketkg#team_lahore_qalandars"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1075989"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+            "label": "Dubai International Cricket Stadium"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#team_multan_sultans",
+            "label": "Multan Sultans"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "label": "Dubai International Cricket Stadium"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1128818",
+              "label": "PSL match 1128818"
+            },
+            {
+              "uri": "http://example.org/cricketkg#team_multan_sultans",
+              "label": "Multan Sultans"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#match_1128818",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1128818",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_dubai_international_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1128818",
+              "predicate": "http://example.org/cricketkg#winner",
+              "target": "http://example.org/cricketkg#team_multan_sultans",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1128818",
+                "http://example.org/cricketkg#winner",
+                "http://example.org/cricketkg#team_multan_sultans"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1128818"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+            "label": "Dubai International Cricket Stadium"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#team_peshawar_zalmi",
+            "label": "Peshawar Zalmi"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "label": "Dubai International Cricket Stadium"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1075988",
+              "label": "PSL match 1075988"
+            },
+            {
+              "uri": "http://example.org/cricketkg#team_peshawar_zalmi",
+              "label": "Peshawar Zalmi"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#match_1075988",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075988",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_dubai_international_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1075988",
+              "predicate": "http://example.org/cricketkg#winner",
+              "target": "http://example.org/cricketkg#team_peshawar_zalmi",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075988",
+                "http://example.org/cricketkg#winner",
+                "http://example.org/cricketkg#team_peshawar_zalmi"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1075988"
+          ],
+          "delivery_uris": []
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+            "label": "Dubai International Cricket Stadium"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#team_quetta_gladiators",
+            "label": "Quetta Gladiators"
+          },
+          "hops": 2,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "label": "Dubai International Cricket Stadium"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1075987",
+              "label": "PSL match 1075987"
+            },
+            {
+              "uri": "http://example.org/cricketkg#team_quetta_gladiators",
+              "label": "Quetta Gladiators"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#match_1075987",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075987",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_dubai_international_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1075987",
+              "predicate": "http://example.org/cricketkg#winner",
+              "target": "http://example.org/cricketkg#team_quetta_gladiators",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075987",
+                "http://example.org/cricketkg#winner",
+                "http://example.org/cricketkg#team_quetta_gladiators"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1075987"
+          ],
+          "delivery_uris": []
+        }
+      ],
+      "evaluation": {
+        "oracle_endpoint_count": 6,
+        "endpoint_precision": 1.0,
+        "endpoint_recall": 1.0,
+        "all_paths_valid": true,
+        "all_sources_resolve_to_source_matches": true,
+        "truncated": false,
+        "reasoner_search_seconds": 0.004478
+      },
+      "knowledge_status": "The connecting relation is derived by traversing explicit graph facts; no new fact is asserted.",
+      "evidence_status": "Every path edge is an explicit RDF triple. Source match IDs and delivery URIs are included when present.",
+      "llm_generated_answer": null,
+      "llm_answer_status": "Pending genuine model run and review; no generated answer is claimed."
+    },
+    {
+      "id": "MH-05",
+      "question": "At which venues did bowlers dismiss Babar Azam in PSL matches?",
+      "start_entity": "Babar Azam",
+      "hop_count": 7,
+      "relationships_traversed": [
+        {
+          "predicate": "http://example.org/cricketkg#dismissedPlayer",
+          "direction": "inverse"
+        },
+        {
+          "predicate": "http://example.org/cricketkg#dismissedBy",
+          "direction": "forward"
+        },
+        {
+          "predicate": "http://example.org/cricketkg#hasBowler",
+          "direction": "inverse"
+        },
+        {
+          "predicate": "http://example.org/cricketkg#hasDelivery",
+          "direction": "inverse"
+        },
+        {
+          "predicate": "http://example.org/cricketkg#hasOver",
+          "direction": "inverse"
+        },
+        {
+          "predicate": "http://example.org/cricketkg#hasInnings",
+          "direction": "inverse"
+        },
+        {
+          "predicate": "http://example.org/cricketkg#playedAtVenue",
+          "direction": "forward"
+        }
+      ],
+      "answer_entities": [
+        "Dubai International Cricket Stadium",
+        "Gaddafi Stadium, Lahore",
+        "Multan Cricket Stadium",
+        "National Bank Cricket Arena, Karachi",
+        "National Stadium, Karachi",
+        "Rawalpindi Cricket Stadium",
+        "Sharjah Cricket Stadium",
+        "Sheikh Zayed Stadium, Abu Dhabi"
+      ],
+      "answer_count": 8,
+      "one_verified_path_per_answer": [
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#player_babar_azam",
+            "label": "Babar Azam"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+            "label": "Dubai International Cricket Stadium"
+          },
+          "hops": 7,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#player_babar_azam",
+              "label": "Babar Azam"
+            },
+            {
+              "uri": "http://example.org/cricketkg#dismissal_1075988_1_2_3_1",
+              "label": "http://example.org/cricketkg#dismissal_1075988_1_2_3_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#player_hasan_ali",
+              "label": "Hasan Ali"
+            },
+            {
+              "uri": "http://example.org/cricketkg#delivery_1075988_1_17_1",
+              "label": "http://example.org/cricketkg#delivery_1075988_1_17_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#over_1075988_1_17",
+              "label": "http://example.org/cricketkg#over_1075988_1_17"
+            },
+            {
+              "uri": "http://example.org/cricketkg#innings_1075988_1",
+              "label": "http://example.org/cricketkg#innings_1075988_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1075988",
+              "label": "PSL match 1075988"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "label": "Dubai International Cricket Stadium"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#player_babar_azam",
+              "predicate": "http://example.org/cricketkg#dismissedPlayer",
+              "target": "http://example.org/cricketkg#dismissal_1075988_1_2_3_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1075988_1_2_3_1",
+                "http://example.org/cricketkg#dismissedPlayer",
+                "http://example.org/cricketkg#player_babar_azam"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#dismissal_1075988_1_2_3_1",
+              "predicate": "http://example.org/cricketkg#dismissedBy",
+              "target": "http://example.org/cricketkg#player_hasan_ali",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1075988_1_2_3_1",
+                "http://example.org/cricketkg#dismissedBy",
+                "http://example.org/cricketkg#player_hasan_ali"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#player_hasan_ali",
+              "predicate": "http://example.org/cricketkg#hasBowler",
+              "target": "http://example.org/cricketkg#delivery_1075988_1_17_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#delivery_1075988_1_17_1",
+                "http://example.org/cricketkg#hasBowler",
+                "http://example.org/cricketkg#player_hasan_ali"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#delivery_1075988_1_17_1",
+              "predicate": "http://example.org/cricketkg#hasDelivery",
+              "target": "http://example.org/cricketkg#over_1075988_1_17",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#over_1075988_1_17",
+                "http://example.org/cricketkg#hasDelivery",
+                "http://example.org/cricketkg#delivery_1075988_1_17_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#over_1075988_1_17",
+              "predicate": "http://example.org/cricketkg#hasOver",
+              "target": "http://example.org/cricketkg#innings_1075988_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#innings_1075988_1",
+                "http://example.org/cricketkg#hasOver",
+                "http://example.org/cricketkg#over_1075988_1_17"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#innings_1075988_1",
+              "predicate": "http://example.org/cricketkg#hasInnings",
+              "target": "http://example.org/cricketkg#match_1075988",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075988",
+                "http://example.org/cricketkg#hasInnings",
+                "http://example.org/cricketkg#innings_1075988_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1075988",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075988",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_dubai_international_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1075988"
+          ],
+          "delivery_uris": [
+            "http://example.org/cricketkg#delivery_1075988_1_17_1",
+            "http://example.org/cricketkg#delivery_1075988_1_2_3"
+          ]
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#player_babar_azam",
+            "label": "Babar Azam"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_gaddafi_stadium_lahore",
+            "label": "Gaddafi Stadium, Lahore"
+          },
+          "hops": 7,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#player_babar_azam",
+              "label": "Babar Azam"
+            },
+            {
+              "uri": "http://example.org/cricketkg#dismissal_1128850_2_15_3_1",
+              "label": "http://example.org/cricketkg#dismissal_1128850_2_15_3_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#player_hasan_ali",
+              "label": "Hasan Ali"
+            },
+            {
+              "uri": "http://example.org/cricketkg#delivery_1128850_2_13_1",
+              "label": "http://example.org/cricketkg#delivery_1128850_2_13_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#over_1128850_2_13",
+              "label": "http://example.org/cricketkg#over_1128850_2_13"
+            },
+            {
+              "uri": "http://example.org/cricketkg#innings_1128850_2",
+              "label": "http://example.org/cricketkg#innings_1128850_2"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1128850",
+              "label": "PSL match 1128850"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_gaddafi_stadium_lahore",
+              "label": "Gaddafi Stadium, Lahore"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#player_babar_azam",
+              "predicate": "http://example.org/cricketkg#dismissedPlayer",
+              "target": "http://example.org/cricketkg#dismissal_1128850_2_15_3_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1128850_2_15_3_1",
+                "http://example.org/cricketkg#dismissedPlayer",
+                "http://example.org/cricketkg#player_babar_azam"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#dismissal_1128850_2_15_3_1",
+              "predicate": "http://example.org/cricketkg#dismissedBy",
+              "target": "http://example.org/cricketkg#player_hasan_ali",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1128850_2_15_3_1",
+                "http://example.org/cricketkg#dismissedBy",
+                "http://example.org/cricketkg#player_hasan_ali"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#player_hasan_ali",
+              "predicate": "http://example.org/cricketkg#hasBowler",
+              "target": "http://example.org/cricketkg#delivery_1128850_2_13_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#delivery_1128850_2_13_1",
+                "http://example.org/cricketkg#hasBowler",
+                "http://example.org/cricketkg#player_hasan_ali"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#delivery_1128850_2_13_1",
+              "predicate": "http://example.org/cricketkg#hasDelivery",
+              "target": "http://example.org/cricketkg#over_1128850_2_13",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#over_1128850_2_13",
+                "http://example.org/cricketkg#hasDelivery",
+                "http://example.org/cricketkg#delivery_1128850_2_13_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#over_1128850_2_13",
+              "predicate": "http://example.org/cricketkg#hasOver",
+              "target": "http://example.org/cricketkg#innings_1128850_2",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#innings_1128850_2",
+                "http://example.org/cricketkg#hasOver",
+                "http://example.org/cricketkg#over_1128850_2_13"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#innings_1128850_2",
+              "predicate": "http://example.org/cricketkg#hasInnings",
+              "target": "http://example.org/cricketkg#match_1128850",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1128850",
+                "http://example.org/cricketkg#hasInnings",
+                "http://example.org/cricketkg#innings_1128850_2"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1128850",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_gaddafi_stadium_lahore",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1128850",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_gaddafi_stadium_lahore"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1128850"
+          ],
+          "delivery_uris": [
+            "http://example.org/cricketkg#delivery_1128850_2_13_1",
+            "http://example.org/cricketkg#delivery_1128850_2_15_3"
+          ]
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#player_babar_azam",
+            "label": "Babar Azam"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_multan_cricket_stadium",
+            "label": "Multan Cricket Stadium"
+          },
+          "hops": 7,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#player_babar_azam",
+              "label": "Babar Azam"
+            },
+            {
+              "uri": "http://example.org/cricketkg#dismissal_1211651_2_5_5_1",
+              "label": "http://example.org/cricketkg#dismissal_1211651_2_5_5_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#player_mohammad_irfan",
+              "label": "Mohammad Irfan"
+            },
+            {
+              "uri": "http://example.org/cricketkg#delivery_1211651_2_13_1",
+              "label": "http://example.org/cricketkg#delivery_1211651_2_13_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#over_1211651_2_13",
+              "label": "http://example.org/cricketkg#over_1211651_2_13"
+            },
+            {
+              "uri": "http://example.org/cricketkg#innings_1211651_2",
+              "label": "http://example.org/cricketkg#innings_1211651_2"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1211651",
+              "label": "PSL match 1211651"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_multan_cricket_stadium",
+              "label": "Multan Cricket Stadium"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#player_babar_azam",
+              "predicate": "http://example.org/cricketkg#dismissedPlayer",
+              "target": "http://example.org/cricketkg#dismissal_1211651_2_5_5_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1211651_2_5_5_1",
+                "http://example.org/cricketkg#dismissedPlayer",
+                "http://example.org/cricketkg#player_babar_azam"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#dismissal_1211651_2_5_5_1",
+              "predicate": "http://example.org/cricketkg#dismissedBy",
+              "target": "http://example.org/cricketkg#player_mohammad_irfan",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1211651_2_5_5_1",
+                "http://example.org/cricketkg#dismissedBy",
+                "http://example.org/cricketkg#player_mohammad_irfan"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#player_mohammad_irfan",
+              "predicate": "http://example.org/cricketkg#hasBowler",
+              "target": "http://example.org/cricketkg#delivery_1211651_2_13_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#delivery_1211651_2_13_1",
+                "http://example.org/cricketkg#hasBowler",
+                "http://example.org/cricketkg#player_mohammad_irfan"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#delivery_1211651_2_13_1",
+              "predicate": "http://example.org/cricketkg#hasDelivery",
+              "target": "http://example.org/cricketkg#over_1211651_2_13",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#over_1211651_2_13",
+                "http://example.org/cricketkg#hasDelivery",
+                "http://example.org/cricketkg#delivery_1211651_2_13_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#over_1211651_2_13",
+              "predicate": "http://example.org/cricketkg#hasOver",
+              "target": "http://example.org/cricketkg#innings_1211651_2",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#innings_1211651_2",
+                "http://example.org/cricketkg#hasOver",
+                "http://example.org/cricketkg#over_1211651_2_13"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#innings_1211651_2",
+              "predicate": "http://example.org/cricketkg#hasInnings",
+              "target": "http://example.org/cricketkg#match_1211651",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1211651",
+                "http://example.org/cricketkg#hasInnings",
+                "http://example.org/cricketkg#innings_1211651_2"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1211651",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_multan_cricket_stadium",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1211651",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_multan_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1211651"
+          ],
+          "delivery_uris": [
+            "http://example.org/cricketkg#delivery_1211651_2_13_1",
+            "http://example.org/cricketkg#delivery_1211651_2_5_5"
+          ]
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#player_babar_azam",
+            "label": "Babar Azam"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_national_bank_cricket_arena_karachi",
+            "label": "National Bank Cricket Arena, Karachi"
+          },
+          "hops": 7,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#player_babar_azam",
+              "label": "Babar Azam"
+            },
+            {
+              "uri": "http://example.org/cricketkg#dismissal_1354925_1_16_1_1",
+              "label": "http://example.org/cricketkg#dismissal_1354925_1_16_1_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#player_imran_tahir",
+              "label": "Imran Tahir"
+            },
+            {
+              "uri": "http://example.org/cricketkg#delivery_1354925_1_11_1",
+              "label": "http://example.org/cricketkg#delivery_1354925_1_11_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#over_1354925_1_11",
+              "label": "http://example.org/cricketkg#over_1354925_1_11"
+            },
+            {
+              "uri": "http://example.org/cricketkg#innings_1354925_1",
+              "label": "http://example.org/cricketkg#innings_1354925_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1354925",
+              "label": "PSL match 1354925"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_national_bank_cricket_arena_karachi",
+              "label": "National Bank Cricket Arena, Karachi"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#player_babar_azam",
+              "predicate": "http://example.org/cricketkg#dismissedPlayer",
+              "target": "http://example.org/cricketkg#dismissal_1354925_1_16_1_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1354925_1_16_1_1",
+                "http://example.org/cricketkg#dismissedPlayer",
+                "http://example.org/cricketkg#player_babar_azam"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#dismissal_1354925_1_16_1_1",
+              "predicate": "http://example.org/cricketkg#dismissedBy",
+              "target": "http://example.org/cricketkg#player_imran_tahir",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1354925_1_16_1_1",
+                "http://example.org/cricketkg#dismissedBy",
+                "http://example.org/cricketkg#player_imran_tahir"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#player_imran_tahir",
+              "predicate": "http://example.org/cricketkg#hasBowler",
+              "target": "http://example.org/cricketkg#delivery_1354925_1_11_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#delivery_1354925_1_11_1",
+                "http://example.org/cricketkg#hasBowler",
+                "http://example.org/cricketkg#player_imran_tahir"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#delivery_1354925_1_11_1",
+              "predicate": "http://example.org/cricketkg#hasDelivery",
+              "target": "http://example.org/cricketkg#over_1354925_1_11",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#over_1354925_1_11",
+                "http://example.org/cricketkg#hasDelivery",
+                "http://example.org/cricketkg#delivery_1354925_1_11_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#over_1354925_1_11",
+              "predicate": "http://example.org/cricketkg#hasOver",
+              "target": "http://example.org/cricketkg#innings_1354925_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#innings_1354925_1",
+                "http://example.org/cricketkg#hasOver",
+                "http://example.org/cricketkg#over_1354925_1_11"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#innings_1354925_1",
+              "predicate": "http://example.org/cricketkg#hasInnings",
+              "target": "http://example.org/cricketkg#match_1354925",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1354925",
+                "http://example.org/cricketkg#hasInnings",
+                "http://example.org/cricketkg#innings_1354925_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1354925",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_national_bank_cricket_arena_karachi",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1354925",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_national_bank_cricket_arena_karachi"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1354925"
+          ],
+          "delivery_uris": [
+            "http://example.org/cricketkg#delivery_1354925_1_11_1",
+            "http://example.org/cricketkg#delivery_1354925_1_16_1"
+          ]
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#player_babar_azam",
+            "label": "Babar Azam"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_national_stadium_karachi",
+            "label": "National Stadium, Karachi"
+          },
+          "hops": 7,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#player_babar_azam",
+              "label": "Babar Azam"
+            },
+            {
+              "uri": "http://example.org/cricketkg#dismissal_1168846_2_2_6_1",
+              "label": "http://example.org/cricketkg#dismissal_1168846_2_2_6_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#player_sameen_gul",
+              "label": "Sameen Gul"
+            },
+            {
+              "uri": "http://example.org/cricketkg#delivery_1168846_2_10_1",
+              "label": "http://example.org/cricketkg#delivery_1168846_2_10_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#over_1168846_2_10",
+              "label": "http://example.org/cricketkg#over_1168846_2_10"
+            },
+            {
+              "uri": "http://example.org/cricketkg#innings_1168846_2",
+              "label": "http://example.org/cricketkg#innings_1168846_2"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1168846",
+              "label": "PSL match 1168846"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_national_stadium_karachi",
+              "label": "National Stadium, Karachi"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#player_babar_azam",
+              "predicate": "http://example.org/cricketkg#dismissedPlayer",
+              "target": "http://example.org/cricketkg#dismissal_1168846_2_2_6_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1168846_2_2_6_1",
+                "http://example.org/cricketkg#dismissedPlayer",
+                "http://example.org/cricketkg#player_babar_azam"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#dismissal_1168846_2_2_6_1",
+              "predicate": "http://example.org/cricketkg#dismissedBy",
+              "target": "http://example.org/cricketkg#player_sameen_gul",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1168846_2_2_6_1",
+                "http://example.org/cricketkg#dismissedBy",
+                "http://example.org/cricketkg#player_sameen_gul"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#player_sameen_gul",
+              "predicate": "http://example.org/cricketkg#hasBowler",
+              "target": "http://example.org/cricketkg#delivery_1168846_2_10_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#delivery_1168846_2_10_1",
+                "http://example.org/cricketkg#hasBowler",
+                "http://example.org/cricketkg#player_sameen_gul"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#delivery_1168846_2_10_1",
+              "predicate": "http://example.org/cricketkg#hasDelivery",
+              "target": "http://example.org/cricketkg#over_1168846_2_10",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#over_1168846_2_10",
+                "http://example.org/cricketkg#hasDelivery",
+                "http://example.org/cricketkg#delivery_1168846_2_10_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#over_1168846_2_10",
+              "predicate": "http://example.org/cricketkg#hasOver",
+              "target": "http://example.org/cricketkg#innings_1168846_2",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#innings_1168846_2",
+                "http://example.org/cricketkg#hasOver",
+                "http://example.org/cricketkg#over_1168846_2_10"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#innings_1168846_2",
+              "predicate": "http://example.org/cricketkg#hasInnings",
+              "target": "http://example.org/cricketkg#match_1168846",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1168846",
+                "http://example.org/cricketkg#hasInnings",
+                "http://example.org/cricketkg#innings_1168846_2"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1168846",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_national_stadium_karachi",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1168846",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_national_stadium_karachi"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1168846"
+          ],
+          "delivery_uris": [
+            "http://example.org/cricketkg#delivery_1168846_2_10_1",
+            "http://example.org/cricketkg#delivery_1168846_2_2_6"
+          ]
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#player_babar_azam",
+            "label": "Babar Azam"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_rawalpindi_cricket_stadium",
+            "label": "Rawalpindi Cricket Stadium"
+          },
+          "hops": 7,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#player_babar_azam",
+              "label": "Babar Azam"
+            },
+            {
+              "uri": "http://example.org/cricketkg#dismissal_1211655_2_1_4_1",
+              "label": "http://example.org/cricketkg#dismissal_1211655_2_1_4_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#player_dw_steyn",
+              "label": "DW Steyn"
+            },
+            {
+              "uri": "http://example.org/cricketkg#delivery_1211655_2_13_1",
+              "label": "http://example.org/cricketkg#delivery_1211655_2_13_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#over_1211655_2_13",
+              "label": "http://example.org/cricketkg#over_1211655_2_13"
+            },
+            {
+              "uri": "http://example.org/cricketkg#innings_1211655_2",
+              "label": "http://example.org/cricketkg#innings_1211655_2"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1211655",
+              "label": "PSL match 1211655"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_rawalpindi_cricket_stadium",
+              "label": "Rawalpindi Cricket Stadium"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#player_babar_azam",
+              "predicate": "http://example.org/cricketkg#dismissedPlayer",
+              "target": "http://example.org/cricketkg#dismissal_1211655_2_1_4_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1211655_2_1_4_1",
+                "http://example.org/cricketkg#dismissedPlayer",
+                "http://example.org/cricketkg#player_babar_azam"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#dismissal_1211655_2_1_4_1",
+              "predicate": "http://example.org/cricketkg#dismissedBy",
+              "target": "http://example.org/cricketkg#player_dw_steyn",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1211655_2_1_4_1",
+                "http://example.org/cricketkg#dismissedBy",
+                "http://example.org/cricketkg#player_dw_steyn"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#player_dw_steyn",
+              "predicate": "http://example.org/cricketkg#hasBowler",
+              "target": "http://example.org/cricketkg#delivery_1211655_2_13_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#delivery_1211655_2_13_1",
+                "http://example.org/cricketkg#hasBowler",
+                "http://example.org/cricketkg#player_dw_steyn"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#delivery_1211655_2_13_1",
+              "predicate": "http://example.org/cricketkg#hasDelivery",
+              "target": "http://example.org/cricketkg#over_1211655_2_13",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#over_1211655_2_13",
+                "http://example.org/cricketkg#hasDelivery",
+                "http://example.org/cricketkg#delivery_1211655_2_13_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#over_1211655_2_13",
+              "predicate": "http://example.org/cricketkg#hasOver",
+              "target": "http://example.org/cricketkg#innings_1211655_2",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#innings_1211655_2",
+                "http://example.org/cricketkg#hasOver",
+                "http://example.org/cricketkg#over_1211655_2_13"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#innings_1211655_2",
+              "predicate": "http://example.org/cricketkg#hasInnings",
+              "target": "http://example.org/cricketkg#match_1211655",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1211655",
+                "http://example.org/cricketkg#hasInnings",
+                "http://example.org/cricketkg#innings_1211655_2"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1211655",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_rawalpindi_cricket_stadium",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1211655",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_rawalpindi_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1211655"
+          ],
+          "delivery_uris": [
+            "http://example.org/cricketkg#delivery_1211655_2_13_1",
+            "http://example.org/cricketkg#delivery_1211655_2_1_4"
+          ]
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#player_babar_azam",
+            "label": "Babar Azam"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_sharjah_cricket_stadium",
+            "label": "Sharjah Cricket Stadium"
+          },
+          "hops": 7,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#player_babar_azam",
+              "label": "Babar Azam"
+            },
+            {
+              "uri": "http://example.org/cricketkg#dismissal_1075993_2_4_6_1",
+              "label": "http://example.org/cricketkg#dismissal_1075993_2_4_6_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#player_mohammad_irfan_4",
+              "label": "Mohammad Irfan (4)"
+            },
+            {
+              "uri": "http://example.org/cricketkg#delivery_1075993_2_14_1",
+              "label": "http://example.org/cricketkg#delivery_1075993_2_14_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#over_1075993_2_14",
+              "label": "http://example.org/cricketkg#over_1075993_2_14"
+            },
+            {
+              "uri": "http://example.org/cricketkg#innings_1075993_2",
+              "label": "http://example.org/cricketkg#innings_1075993_2"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1075993",
+              "label": "PSL match 1075993"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_sharjah_cricket_stadium",
+              "label": "Sharjah Cricket Stadium"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#player_babar_azam",
+              "predicate": "http://example.org/cricketkg#dismissedPlayer",
+              "target": "http://example.org/cricketkg#dismissal_1075993_2_4_6_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1075993_2_4_6_1",
+                "http://example.org/cricketkg#dismissedPlayer",
+                "http://example.org/cricketkg#player_babar_azam"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#dismissal_1075993_2_4_6_1",
+              "predicate": "http://example.org/cricketkg#dismissedBy",
+              "target": "http://example.org/cricketkg#player_mohammad_irfan_4",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1075993_2_4_6_1",
+                "http://example.org/cricketkg#dismissedBy",
+                "http://example.org/cricketkg#player_mohammad_irfan_4"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#player_mohammad_irfan_4",
+              "predicate": "http://example.org/cricketkg#hasBowler",
+              "target": "http://example.org/cricketkg#delivery_1075993_2_14_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#delivery_1075993_2_14_1",
+                "http://example.org/cricketkg#hasBowler",
+                "http://example.org/cricketkg#player_mohammad_irfan_4"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#delivery_1075993_2_14_1",
+              "predicate": "http://example.org/cricketkg#hasDelivery",
+              "target": "http://example.org/cricketkg#over_1075993_2_14",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#over_1075993_2_14",
+                "http://example.org/cricketkg#hasDelivery",
+                "http://example.org/cricketkg#delivery_1075993_2_14_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#over_1075993_2_14",
+              "predicate": "http://example.org/cricketkg#hasOver",
+              "target": "http://example.org/cricketkg#innings_1075993_2",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#innings_1075993_2",
+                "http://example.org/cricketkg#hasOver",
+                "http://example.org/cricketkg#over_1075993_2_14"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#innings_1075993_2",
+              "predicate": "http://example.org/cricketkg#hasInnings",
+              "target": "http://example.org/cricketkg#match_1075993",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075993",
+                "http://example.org/cricketkg#hasInnings",
+                "http://example.org/cricketkg#innings_1075993_2"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1075993",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_sharjah_cricket_stadium",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075993",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_sharjah_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1075993"
+          ],
+          "delivery_uris": [
+            "http://example.org/cricketkg#delivery_1075993_2_14_1",
+            "http://example.org/cricketkg#delivery_1075993_2_4_6"
+          ]
+        },
+        {
+          "start": {
+            "uri": "http://example.org/cricketkg#player_babar_azam",
+            "label": "Babar Azam"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_sheikh_zayed_stadium_abu_dhabi",
+            "label": "Sheikh Zayed Stadium, Abu Dhabi"
+          },
+          "hops": 7,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#player_babar_azam",
+              "label": "Babar Azam"
+            },
+            {
+              "uri": "http://example.org/cricketkg#dismissal_1168843_2_7_4_1",
+              "label": "http://example.org/cricketkg#dismissal_1168843_2_7_4_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#player_mohammad_ilyas",
+              "label": "Mohammad Ilyas"
+            },
+            {
+              "uri": "http://example.org/cricketkg#delivery_1168843_2_19_1",
+              "label": "http://example.org/cricketkg#delivery_1168843_2_19_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#over_1168843_2_19",
+              "label": "http://example.org/cricketkg#over_1168843_2_19"
+            },
+            {
+              "uri": "http://example.org/cricketkg#innings_1168843_2",
+              "label": "http://example.org/cricketkg#innings_1168843_2"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1168843",
+              "label": "PSL match 1168843"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_sheikh_zayed_stadium_abu_dhabi",
+              "label": "Sheikh Zayed Stadium, Abu Dhabi"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#player_babar_azam",
+              "predicate": "http://example.org/cricketkg#dismissedPlayer",
+              "target": "http://example.org/cricketkg#dismissal_1168843_2_7_4_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1168843_2_7_4_1",
+                "http://example.org/cricketkg#dismissedPlayer",
+                "http://example.org/cricketkg#player_babar_azam"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#dismissal_1168843_2_7_4_1",
+              "predicate": "http://example.org/cricketkg#dismissedBy",
+              "target": "http://example.org/cricketkg#player_mohammad_ilyas",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1168843_2_7_4_1",
+                "http://example.org/cricketkg#dismissedBy",
+                "http://example.org/cricketkg#player_mohammad_ilyas"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#player_mohammad_ilyas",
+              "predicate": "http://example.org/cricketkg#hasBowler",
+              "target": "http://example.org/cricketkg#delivery_1168843_2_19_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#delivery_1168843_2_19_1",
+                "http://example.org/cricketkg#hasBowler",
+                "http://example.org/cricketkg#player_mohammad_ilyas"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#delivery_1168843_2_19_1",
+              "predicate": "http://example.org/cricketkg#hasDelivery",
+              "target": "http://example.org/cricketkg#over_1168843_2_19",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#over_1168843_2_19",
+                "http://example.org/cricketkg#hasDelivery",
+                "http://example.org/cricketkg#delivery_1168843_2_19_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#over_1168843_2_19",
+              "predicate": "http://example.org/cricketkg#hasOver",
+              "target": "http://example.org/cricketkg#innings_1168843_2",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#innings_1168843_2",
+                "http://example.org/cricketkg#hasOver",
+                "http://example.org/cricketkg#over_1168843_2_19"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#innings_1168843_2",
+              "predicate": "http://example.org/cricketkg#hasInnings",
+              "target": "http://example.org/cricketkg#match_1168843",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1168843",
+                "http://example.org/cricketkg#hasInnings",
+                "http://example.org/cricketkg#innings_1168843_2"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1168843",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_sheikh_zayed_stadium_abu_dhabi",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1168843",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_sheikh_zayed_stadium_abu_dhabi"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1168843"
+          ],
+          "delivery_uris": [
+            "http://example.org/cricketkg#delivery_1168843_2_19_1",
+            "http://example.org/cricketkg#delivery_1168843_2_7_4"
+          ]
+        }
+      ],
+      "evaluation": {
+        "oracle_endpoint_count": 8,
+        "endpoint_precision": 1.0,
+        "endpoint_recall": 1.0,
+        "all_paths_valid": true,
+        "all_sources_resolve_to_source_matches": true,
+        "truncated": false,
+        "reasoner_search_seconds": 0.174546
+      },
+      "knowledge_status": "The connecting relation is derived by traversing explicit graph facts; no new fact is asserted.",
+      "evidence_status": "Every path edge is an explicit RDF triple. Source match IDs and delivery URIs are included when present.",
+      "llm_generated_answer": null,
+      "llm_answer_status": "Pending genuine model run and review; no generated answer is claimed."
+    }
+  ]
+}
