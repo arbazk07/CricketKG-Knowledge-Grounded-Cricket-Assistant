@@ -1,0 +1,1305 @@
+@prefix ckg: <http://example.org/cricketkg#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ckg:inference_bowling_nemesis_1 a ckg:InferredFact ;
+    ckg:creditedWicketCount 7 ;
+    ckg:derivedFrom ckg:delivery_1293016_2_17_3,
+        ckg:delivery_1293033_2_18_2,
+        ckg:delivery_1354943_2_16_2,
+        ckg:delivery_1354954_1_20_3,
+        ckg:delivery_1475243_2_19_4,
+        ckg:delivery_1475261_2_12_2 ;
+    ckg:inferredBatter ckg:player_khushdil_shah ;
+    ckg:inferredBowler ckg:player_haris_rauf ;
+    ckg:qualifyingMatchCount 7 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_10 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1211644_2_14_5,
+        ckg:delivery_1211675_2_14_4,
+        ckg:delivery_1293002_2_18_1,
+        ckg:delivery_1416475_2_11_3 ;
+    ckg:inferredBatter ckg:player_rr_rossouw ;
+    ckg:inferredBowler ckg:player_haris_rauf ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_11 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1076001_2_3_6,
+        ckg:delivery_1168830_1_15_2,
+        ckg:delivery_1168840_1_17_2,
+        ckg:delivery_1168852_2_10_5 ;
+    ckg:inferredBatter ckg:player_cs_delport ;
+    ckg:inferredBowler ckg:player_hasan_ali ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_12 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1128846_1_3_5,
+        ckg:delivery_1168826_1_3_3,
+        ckg:delivery_1354949_1_18_4,
+        ckg:delivery_1475243_1_16_3 ;
+    ckg:inferredBatter ckg:player_fakhar_zaman ;
+    ckg:inferredBowler ckg:player_hasan_ali ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_13 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1075986_2_2_3,
+        ckg:delivery_1211643_1_3_6,
+        ckg:delivery_1211656_2_1_3,
+        ckg:delivery_1247016_1_19_2 ;
+    ckg:inferredBatter ckg:player_sharjeel_khan ;
+    ckg:inferredBowler ckg:player_hasan_ali ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_14 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1128849_2_3_1,
+        ckg:delivery_1293004_1_1_3,
+        ckg:delivery_1354935_1_10_3,
+        ckg:delivery_1416477_1_6_1 ;
+    ckg:inferredBatter ckg:player_t_kohler_cadmore ;
+    ckg:inferredBowler ckg:player_hasan_ali ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_15 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1168850_2_20_2,
+        ckg:delivery_1354927_2_18_3,
+        ckg:delivery_1416503_1_18_4,
+        ckg:delivery_1527585_1_17_3 ;
+    ckg:inferredBatter ckg:player_faheem_ashraf ;
+    ckg:inferredBowler ckg:player_mohammad_amir ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_16 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1168842_1_17_6,
+        ckg:delivery_1168851_2_6_7,
+        ckg:delivery_1211659_1_5_3,
+        ckg:delivery_1247030_1_15_2 ;
+    ckg:inferredBatter ckg:player_kamran_akmal ;
+    ckg:inferredBowler ckg:player_mohammad_hasnain ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_17 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1128818_1_2_7,
+        ckg:delivery_1128833_2_4_2,
+        ckg:delivery_1168833_2_1_7,
+        ckg:delivery_1211668_2_2_2 ;
+    ckg:inferredBatter ckg:player_kamran_akmal ;
+    ckg:inferredBowler ckg:player_mohammad_irfan ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_18 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1076004_2_9_1,
+        ckg:delivery_1128840_1_1_3,
+        ckg:delivery_1168822_1_11_2,
+        ckg:delivery_1168853_1_4_6 ;
+    ckg:inferredBatter ckg:player_kamran_akmal ;
+    ckg:inferredBowler ckg:player_mohammad_nawaz_3 ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_19 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1076006_2_14_5,
+        ckg:delivery_959187_1_5_5,
+        ckg:delivery_959207_2_9_2,
+        ckg:delivery_959215_2_6_1 ;
+    ckg:inferredBatter ckg:player_mohammad_hafeez ;
+    ckg:inferredBowler ckg:player_mohammad_nawaz_3 ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_2 a ckg:InferredFact ;
+    ckg:creditedWicketCount 7 ;
+    ckg:derivedFrom ckg:delivery_1354930_1_13_3,
+        ckg:delivery_1354947_1_7_1,
+        ckg:delivery_1416476_2_11_1,
+        ckg:delivery_1416505_1_10_5,
+        ckg:delivery_1475244_2_11_4,
+        ckg:delivery_1475250_1_14_3 ;
+    ckg:inferredBatter ckg:player_mohammad_rizwan ;
+    ckg:inferredBowler ckg:player_shadab_khan ;
+    ckg:qualifyingMatchCount 7 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_20 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1247037_1_16_5,
+        ckg:delivery_1293005_1_15_4,
+        ckg:delivery_1293025_1_11_1,
+        ckg:delivery_1354956_1_12_3 ;
+    ckg:inferredBatter ckg:player_babar_azam ;
+    ckg:inferredBowler ckg:player_rashid_khan ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_21 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1128821_1_8_3,
+        ckg:delivery_1128838_2_5_1,
+        ckg:delivery_1128851_1_3_4,
+        ckg:delivery_1211665_1_4_2 ;
+    ckg:inferredBatter ckg:player_kamran_akmal ;
+    ckg:inferredBowler ckg:player_sr_patel ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_22 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1354935_1_7_6,
+        ckg:delivery_1354952_1_13_3,
+        ckg:delivery_1416484_1_9_1,
+        ckg:delivery_1527592_1_7_2 ;
+    ckg:inferredBatter ckg:player_mohammad_haris ;
+    ckg:inferredBowler ckg:player_shadab_khan ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_23 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1247013_1_11_4,
+        ckg:delivery_1247040_1_13_1,
+        ckg:delivery_1247041_1_8_5,
+        ckg:delivery_1354947_1_11_4 ;
+    ckg:inferredBatter ckg:player_rr_rossouw ;
+    ckg:inferredBowler ckg:player_shadab_khan ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_24 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1354938_2_1_2,
+        ckg:delivery_1354956_1_18_6,
+        ckg:delivery_1475251_2_5_6,
+        ckg:delivery_1527570_1_3_1 ;
+    ckg:inferredBatter ckg:player_mohammad_haris ;
+    ckg:inferredBowler ckg:player_shaheen_shah_afridi ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_25 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1128819_2_12_5,
+        ckg:delivery_959187_2_11_4,
+        ckg:delivery_959207_1_10_3,
+        ckg:delivery_959215_1_13_4 ;
+    ckg:inferredBatter ckg:player_sarfraz_ahmed ;
+    ckg:inferredBowler ckg:player_shahid_afridi ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_26 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1211665_2_17_1,
+        ckg:delivery_1247012_2_6_6,
+        ckg:delivery_1247026_1_1_5,
+        ckg:delivery_1354946_2_5_2 ;
+    ckg:inferredBatter ckg:player_fakhar_zaman ;
+    ckg:inferredBowler ckg:player_wahab_riaz ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_27 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1128827_1_18_3,
+        ckg:delivery_1168822_2_17_3,
+        ckg:delivery_1211659_2_13_6,
+        ckg:delivery_1247018_1_19_6 ;
+    ckg:inferredBatter ckg:player_sarfraz_ahmed ;
+    ckg:inferredBowler ckg:player_wahab_riaz ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_28 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1168830_1_18_6,
+        ckg:delivery_1168840_1_20_2,
+        ckg:delivery_1168852_2_19_2,
+        ckg:delivery_1211661_1_19_6 ;
+    ckg:inferredBatter ckg:player_shadab_khan ;
+    ckg:inferredBowler ckg:player_wahab_riaz ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_29 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168828_1_2_3,
+        ckg:delivery_1211656_1_4_3,
+        ckg:delivery_1247034_2_2_7 ;
+    ckg:inferredBatter ckg:player_kamran_akmal ;
+    ckg:inferredBowler ckg:player_aamer_yamin ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_3 a ckg:InferredFact ;
+    ckg:creditedWicketCount 5 ;
+    ckg:derivedFrom ckg:delivery_1075999_2_7_4,
+        ckg:delivery_1168820_1_14_5,
+        ckg:delivery_1211648_1_11_1,
+        ckg:delivery_1293011_1_10_5,
+        ckg:delivery_1416472_1_7_3 ;
+    ckg:inferredBatter ckg:player_fakhar_zaman ;
+    ckg:inferredBowler ckg:player_shadab_khan ;
+    ckg:qualifyingMatchCount 5 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_30 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1416476_1_19_2,
+        ckg:delivery_1416498_2_13_2,
+        ckg:delivery_1475247_2_17_8 ;
+    ckg:inferredBatter ckg:player_shadab_khan ;
+    ckg:inferredBowler ckg:player_abbas_afridi ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_31 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1416482_1_3_5,
+        ckg:delivery_1416501_1_10_3,
+        ckg:delivery_1527556_2_6_1 ;
+    ckg:inferredBatter ckg:player_usman_khan ;
+    ckg:inferredBowler ckg:player_abrar_ahmed ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_32 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1076000_1_19_6,
+        ckg:delivery_1128819_1_18_3,
+        ckg:delivery_959181_1_20_2 ;
+    ckg:inferredBatter ckg:player_rs_bopara ;
+    ckg:inferredBowler ckg:player_anwar_ali ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_33 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1211669_1_15_6,
+        ckg:delivery_1293020_1_17_3,
+        ckg:delivery_1416492_1_19_5 ;
+    ckg:inferredBatter ckg:player_asif_ali ;
+    ckg:inferredBowler ckg:player_cj_jordan ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_34 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1076008_2_6_1,
+        ckg:delivery_1211656_1_20_7,
+        ckg:delivery_1293018_1_19_1 ;
+    ckg:inferredBatter ckg:player_shoaib_malik ;
+    ckg:inferredBowler ckg:player_cj_jordan ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_35 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168852_1_13_6,
+        ckg:delivery_1211643_2_10_5,
+        ckg:delivery_959203_2_11_3 ;
+    ckg:inferredBatter ckg:player_kamran_akmal ;
+    ckg:inferredBowler ckg:player_cs_delport ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_36 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168849_2_10_4,
+        ckg:delivery_1211644_2_10_5,
+        ckg:delivery_1211670_1_11_6 ;
+    ckg:inferredBatter ckg:player_shan_masood ;
+    ckg:inferredBowler ckg:player_d_wiese ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_37 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1293007_2_6_1,
+        ckg:delivery_1416476_1_3_4,
+        ckg:delivery_1416498_2_1_2 ;
+    ckg:inferredBatter ckg:player_ad_hales ;
+    ckg:inferredBowler ckg:player_dj_willey ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_38 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1211652_1_8_1,
+        ckg:delivery_1211665_1_18_4,
+        ckg:delivery_1354953_1_1_6 ;
+    ckg:inferredBatter ckg:player_haider_ali ;
+    ckg:inferredBowler ckg:player_dilbar_hussain ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_39 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168847_2_18_3,
+        ckg:delivery_1475241_1_20_4,
+        ckg:delivery_1527567_1_19_4 ;
+    ckg:inferredBatter ckg:player_shaheen_shah_afridi ;
+    ckg:inferredBowler ckg:player_faheem_ashraf ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_4 a ckg:InferredFact ;
+    ckg:creditedWicketCount 5 ;
+    ckg:derivedFrom ckg:delivery_1168849_2_6_3,
+        ckg:delivery_1211644_2_3_4,
+        ckg:delivery_1293019_1_1_3,
+        ckg:delivery_1475243_2_1_4,
+        ckg:delivery_1527589_1_3_1 ;
+    ckg:inferredBatter ckg:player_jm_vince ;
+    ckg:inferredBowler ckg:player_shaheen_shah_afridi ;
+    ckg:qualifyingMatchCount 5 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_40 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1211646_1_6_5,
+        ckg:delivery_1354947_1_17_5,
+        ckg:delivery_1416495_1_5_2 ;
+    ckg:inferredBatter ckg:player_shan_masood ;
+    ckg:inferredBowler ckg:player_faheem_ashraf ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_41 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1128829_2_16_6,
+        ckg:delivery_1168820_1_11_4,
+        ckg:delivery_1168847_2_18_1 ;
+    ckg:inferredBatter ckg:player_sohail_akhtar ;
+    ckg:inferredBowler ckg:player_faheem_ashraf ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_42 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1247026_2_19_3,
+        ckg:delivery_1354931_1_13_6,
+        ckg:delivery_1416481_2_17_4 ;
+    ckg:inferredBatter ckg:player_shoaib_malik ;
+    ckg:inferredBowler ckg:player_haris_rauf ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_43 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1354938_2_11_1,
+        ckg:delivery_1354946_1_18_2,
+        ckg:delivery_1475251_2_2_3 ;
+    ckg:inferredBatter ckg:player_t_kohler_cadmore ;
+    ckg:inferredBowler ckg:player_haris_rauf ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_44 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1354941_2_6_6,
+        ckg:delivery_1475253_1_5_4,
+        ckg:delivery_1527578_2_10_5 ;
+    ckg:inferredBatter ckg:player_yasir_khan ;
+    ckg:inferredBowler ckg:player_haris_rauf ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_45 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1075988_1_2_3,
+        ckg:delivery_1128850_2_15_3,
+        ckg:delivery_1247032_1_19_3 ;
+    ckg:inferredBatter ckg:player_babar_azam ;
+    ckg:inferredBowler ckg:player_hasan_ali ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_46 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168828_2_19_2,
+        ckg:delivery_1168846_2_17_1,
+        ckg:delivery_1211643_1_20_1 ;
+    ckg:inferredBatter ckg:player_imad_wasim ;
+    ckg:inferredBowler ckg:player_hasan_ali ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_47 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168833_1_1_2,
+        ckg:delivery_1211649_2_1_6,
+        ckg:delivery_1527583_2_6_2 ;
+    ckg:inferredBatter ckg:player_jm_vince ;
+    ckg:inferredBowler ckg:player_hasan_ali ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_48 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1416493_1_9_4,
+        ckg:delivery_1475245_2_5_4,
+        ckg:delivery_1527588_1_1_6 ;
+    ckg:inferredBatter ckg:player_khawaja_nafay ;
+    ckg:inferredBowler ckg:player_hasan_ali ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_49 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1354955_1_15_5,
+        ckg:delivery_1416500_1_11_5,
+        ckg:delivery_1475264_2_3_5 ;
+    ckg:inferredBatter ckg:player_mohammad_haris ;
+    ckg:inferredBowler ckg:player_hasan_ali ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_5 a ckg:InferredFact ;
+    ckg:creditedWicketCount 5 ;
+    ckg:derivedFrom ckg:delivery_1247017_2_15_1,
+        ckg:delivery_1293002_2_17_2,
+        ckg:delivery_1354924_2_16_5,
+        ckg:delivery_1416485_1_1_5,
+        ckg:delivery_1527578_2_3_3 ;
+    ckg:inferredBatter ckg:player_mohammad_rizwan ;
+    ckg:inferredBowler ckg:player_shaheen_shah_afridi ;
+    ckg:qualifyingMatchCount 5 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_50 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1416487_2_6_6,
+        ckg:delivery_1416493_1_9_1,
+        ckg:delivery_1475252_1_2_1 ;
+    ckg:inferredBatter ckg:player_saud_shakeel ;
+    ckg:inferredBowler ckg:player_hasan_ali ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_51 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1128841_2_12_4,
+        ckg:delivery_1247037_2_9_1,
+        ckg:delivery_1475256_1_11_4 ;
+    ckg:inferredBatter ckg:player_fakhar_zaman ;
+    ckg:inferredBowler ckg:player_imad_wasim ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_52 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1128819_2_9_5,
+        ckg:delivery_1416503_2_3_3,
+        ckg:delivery_1475263_1_16_6 ;
+    ckg:inferredBatter ckg:player_rr_rossouw ;
+    ckg:inferredBowler ckg:player_imad_wasim ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_53 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1211672_2_18_4,
+        ckg:delivery_1247044_2_17_3,
+        ckg:delivery_1293012_2_12_2 ;
+    ckg:inferredBatter ckg:player_se_rutherford ;
+    ckg:inferredBowler ckg:player_imran_tahir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_54 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168823_1_12_4,
+        ckg:delivery_1211663_1_8_1,
+        ckg:delivery_959199_1_20_1 ;
+    ckg:inferredBatter ckg:player_asif_ali ;
+    ckg:inferredBowler ckg:player_junaid_khan ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_55 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1211644_1_6_4,
+        ckg:delivery_1527557_1_1_4,
+        ckg:delivery_1527586_1_14_6 ;
+    ckg:inferredBatter ckg:player_fakhar_zaman ;
+    ckg:inferredBowler ckg:player_mm_ali ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_56 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1416480_1_15_3,
+        ckg:delivery_1416502_1_6_6,
+        ckg:delivery_1527595_2_1_3 ;
+    ckg:inferredBatter ckg:player_mohammad_haris ;
+    ckg:inferredBowler ckg:player_mohammad_ali ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_57 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1354940_1_1_5,
+        ckg:delivery_1475239_2_1_6,
+        ckg:delivery_1475254_2_3_1 ;
+    ckg:inferredBatter ckg:player_babar_azam ;
+    ckg:inferredBowler ckg:player_mohammad_amir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_58 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1128844_1_20_6,
+        ckg:delivery_1168846_1_17_1,
+        ckg:delivery_1211643_2_15_3 ;
+    ckg:inferredBatter ckg:player_la_dawson ;
+    ckg:inferredBowler ckg:player_mohammad_amir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_59 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1076005_1_15_4,
+        ckg:delivery_1128847_1_15_2,
+        ckg:delivery_1247016_2_2_5 ;
+    ckg:inferredBatter ckg:player_shadab_khan ;
+    ckg:inferredBowler ckg:player_mohammad_amir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_6 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1354930_2_17_4,
+        ckg:delivery_1416498_2_20_3,
+        ckg:delivery_1475245_2_9_6,
+        ckg:delivery_1475252_1_19_4 ;
+    ckg:inferredBatter ckg:player_faheem_ashraf ;
+    ckg:inferredBowler ckg:player_abbas_afridi ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_60 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1076008_1_20_4,
+        ckg:delivery_1168821_2_19_2,
+        ckg:delivery_1247019_1_19_6 ;
+    ckg:inferredBatter ckg:player_shahid_afridi ;
+    ckg:inferredBowler ckg:player_mohammad_amir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_61 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168848_1_15_6,
+        ckg:delivery_1247011_2_11_1,
+        ckg:delivery_1293003_1_12_5 ;
+    ckg:inferredBatter ckg:player_babar_azam ;
+    ckg:inferredBowler ckg:player_mohammad_hasnain ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_62 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168836_2_2_2,
+        ckg:delivery_1247033_2_4_1,
+        ckg:delivery_1475253_2_7_1 ;
+    ckg:inferredBatter ckg:player_fakhar_zaman ;
+    ckg:inferredBowler ckg:player_mohammad_hasnain ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_63 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168829_2_4_5,
+        ckg:delivery_1211675_1_6_6,
+        ckg:delivery_1247037_2_5_6 ;
+    ckg:inferredBatter ckg:player_sohail_akhtar ;
+    ckg:inferredBowler ckg:player_mohammad_ilyas ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_64 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168831_1_2_6,
+        ckg:delivery_1211657_1_5_4,
+        ckg:delivery_1211662_2_3_5 ;
+    ckg:inferredBatter ckg:player_fakhar_zaman ;
+    ckg:inferredBowler ckg:player_mohammad_nawaz_3 ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_65 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168827_1_4_5,
+        ckg:delivery_1168841_1_2_3,
+        ckg:delivery_1211653_1_7_2 ;
+    ckg:inferredBatter ckg:player_jm_vince ;
+    ckg:inferredBowler ckg:player_mohammad_nawaz_3 ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_66 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1075992_1_5_1,
+        ckg:delivery_1076002_2_18_1,
+        ckg:delivery_959221_1_17_3 ;
+    ckg:inferredBatter ckg:player_ahmed_shehzad ;
+    ckg:inferredBowler ckg:player_mohammad_sami ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_67 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1354927_1_16_5,
+        ckg:delivery_1475263_2_20_3,
+        ckg:delivery_1527555_1_20_1 ;
+    ckg:inferredBatter ckg:player_imad_wasim ;
+    ckg:inferredBowler ckg:player_mohammad_wasim ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_68 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1128845_2_2_6,
+        ckg:delivery_1168820_2_6_2,
+        ckg:delivery_1211661_1_1_5 ;
+    ckg:inferredBatter ckg:player_l_ronchi ;
+    ckg:inferredBowler ckg:player_rahat_ali ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_69 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1293016_2_9_5,
+        ckg:delivery_1354954_1_13_6,
+        ckg:delivery_1354957_2_13_4 ;
+    ckg:inferredBatter ckg:player_mohammad_rizwan ;
+    ckg:inferredBowler ckg:player_rashid_khan ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_7 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1168845_1_7_7,
+        ckg:delivery_1211642_2_15_2,
+        ckg:delivery_1247022_1_6_5,
+        ckg:delivery_1475263_2_8_1 ;
+    ckg:inferredBatter ckg:player_azam_khan ;
+    ckg:inferredBowler ckg:player_faheem_ashraf ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_70 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1293016_2_9_6,
+        ckg:delivery_1354943_2_13_2,
+        ckg:delivery_1354957_2_11_3 ;
+    ckg:inferredBatter ckg:player_rr_rossouw ;
+    ckg:inferredBowler ckg:player_rashid_khan ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_71 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1416484_2_10_3,
+        ckg:delivery_1416504_2_3_5,
+        ckg:delivery_1475259_1_11_4 ;
+    ckg:inferredBatter ckg:player_agha_salman ;
+    ckg:inferredBowler ckg:player_saim_ayub ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_72 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1293023_2_16_5,
+        ckg:delivery_1293031_2_16_2,
+        ckg:delivery_1475270_1_19_4 ;
+    ckg:inferredBatter ckg:player_asif_ali ;
+    ckg:inferredBowler ckg:player_salman_irshad ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_73 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1293015_1_16_2,
+        ckg:delivery_1354928_1_8_2,
+        ckg:delivery_1527591_1_16_3 ;
+    ckg:inferredBatter ckg:player_shan_masood ;
+    ckg:inferredBowler ckg:player_salman_irshad ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_74 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1076005_2_11_6,
+        ckg:delivery_1076007_1_7_1,
+        ckg:delivery_1354955_1_13_6 ;
+    ckg:inferredBatter ckg:player_babar_azam ;
+    ckg:inferredBowler ckg:player_shadab_khan ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_75 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1211669_2_16_4,
+        ckg:delivery_1293009_2_12_3,
+        ckg:delivery_1293017_2_16_3 ;
+    ckg:inferredBatter ckg:player_iftikhar_ahmed ;
+    ckg:inferredBowler ckg:player_shadab_khan ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_76 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1475247_1_16_1,
+        ckg:delivery_1475267_2_14_3,
+        ckg:delivery_1527587_1_12_2 ;
+    ckg:inferredBatter ckg:player_irfan_khan ;
+    ckg:inferredBowler ckg:player_shadab_khan ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_77 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1293009_2_12_5,
+        ckg:delivery_1354936_2_16_1,
+        ckg:delivery_1416479_2_8_1 ;
+    ckg:inferredBatter ckg:player_sarfraz_ahmed ;
+    ckg:inferredBowler ckg:player_shadab_khan ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_78 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1211648_2_15_2,
+        ckg:delivery_1247029_1_19_5,
+        ckg:delivery_1416483_1_18_4 ;
+    ckg:inferredBatter ckg:player_asif_ali ;
+    ckg:inferredBowler ckg:player_shaheen_shah_afridi ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_79 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1247021_1_3_6,
+        ckg:delivery_1354938_2_3_6,
+        ckg:delivery_1416483_1_15_2 ;
+    ckg:inferredBatter ckg:player_babar_azam ;
+    ckg:inferredBowler ckg:player_shaheen_shah_afridi ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_8 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1168845_1_19_1,
+        ckg:delivery_1211650_2_16_1,
+        ckg:delivery_1247022_1_17_4,
+        ckg:delivery_1354944_1_4_3 ;
+    ckg:inferredBatter ckg:player_sarfraz_ahmed ;
+    ckg:inferredBowler ckg:player_faheem_ashraf ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_80 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1247014_1_3_3,
+        ckg:delivery_1416483_1_18_1,
+        ckg:delivery_1475251_2_1_3 ;
+    ckg:inferredBatter ckg:player_saim_ayub ;
+    ckg:inferredBowler ckg:player_shaheen_shah_afridi ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_81 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1293002_2_19_4,
+        ckg:delivery_1293033_2_17_1,
+        ckg:delivery_1354957_2_18_1 ;
+    ckg:inferredBatter ckg:player_th_david ;
+    ckg:inferredBowler ckg:player_shaheen_shah_afridi ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_82 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1211665_1_19_3,
+        ckg:delivery_1354938_2_17_3,
+        ckg:delivery_1354946_1_19_6 ;
+    ckg:inferredBatter ckg:player_wahab_riaz ;
+    ckg:inferredBowler ckg:player_shaheen_shah_afridi ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_83 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1075996_2_19_2,
+        ckg:delivery_1128830_1_15_6,
+        ckg:delivery_1247035_2_9_5 ;
+    ckg:inferredBatter ckg:player_sarfraz_ahmed ;
+    ckg:inferredBowler ckg:player_sohail_tanvir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_84 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168825_1_1_6,
+        ckg:delivery_1168845_2_18_3,
+        ckg:delivery_1247041_2_3_5 ;
+    ckg:inferredBatter ckg:player_shadab_khan ;
+    ckg:inferredBowler ckg:player_sohail_tanvir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_85 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1128821_2_4_2,
+        ckg:delivery_1168840_1_18_6,
+        ckg:delivery_1247043_1_15_4 ;
+    ckg:inferredBatter ckg:player_asif_ali ;
+    ckg:inferredBowler ckg:player_umaid_asif ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_86 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1211667_1_6_7,
+        ckg:delivery_1231146_1_11_4,
+        ckg:delivery_1293005_2_19_5 ;
+    ckg:inferredBatter ckg:player_fakhar_zaman ;
+    ckg:inferredBowler ckg:player_umaid_asif ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_87 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1354947_2_12_1,
+        ckg:delivery_1416476_1_14_4,
+        ckg:delivery_1416505_2_16_4 ;
+    ckg:inferredBatter ckg:player_azam_khan ;
+    ckg:inferredBowler ckg:player_usama_mir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_88 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1416480_1_9_3,
+        ckg:delivery_1416492_1_15_2,
+        ckg:delivery_1527570_1_16_2 ;
+    ckg:inferredBatter ckg:player_babar_azam ;
+    ckg:inferredBowler ckg:player_usama_mir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_89 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1075993_1_13_3,
+        ckg:delivery_1354924_1_16_1,
+        ckg:delivery_1354957_1_12_2 ;
+    ckg:inferredBatter ckg:player_fakhar_zaman ;
+    ckg:inferredBowler ckg:player_usama_mir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_9 a ckg:InferredFact ;
+    ckg:creditedWicketCount 4 ;
+    ckg:derivedFrom ckg:delivery_1231146_2_18_1,
+        ckg:delivery_1247029_1_20_6,
+        ckg:delivery_1293014_2_17_2,
+        ckg:delivery_1293019_1_18_7 ;
+    ckg:inferredBatter ckg:player_iftikhar_ahmed ;
+    ckg:inferredBowler ckg:player_haris_rauf ;
+    ckg:qualifyingMatchCount 4 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_90 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1354928_2_15_5,
+        ckg:delivery_1354950_1_12_4,
+        ckg:delivery_1416492_1_7_6 ;
+    ckg:inferredBatter ckg:player_saim_ayub ;
+    ckg:inferredBowler ckg:player_usama_mir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_91 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1354928_2_11_1,
+        ckg:delivery_1416492_1_10_3,
+        ckg:delivery_1416502_1_16_2 ;
+    ckg:inferredBatter ckg:player_t_kohler_cadmore ;
+    ckg:inferredBowler ckg:player_usama_mir ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_92 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1128818_2_2_5,
+        ckg:delivery_1211659_2_11_3,
+        ckg:delivery_959207_1_5_2 ;
+    ckg:inferredBatter ckg:player_ahmed_shehzad ;
+    ckg:inferredBowler ckg:player_wahab_riaz ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_93 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168828_2_4_3,
+        ckg:delivery_1168846_2_8_3,
+        ckg:delivery_1247012_2_12_4 ;
+    ckg:inferredBatter ckg:player_br_dunk ;
+    ckg:inferredBowler ckg:player_wahab_riaz ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_94 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1128844_2_17_4,
+        ckg:delivery_1247034_1_1_3,
+        ckg:delivery_1247042_1_15_4 ;
+    ckg:inferredBatter ckg:player_babar_azam ;
+    ckg:inferredBowler ckg:player_wahab_riaz ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_95 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1076008_2_5_5,
+        ckg:delivery_1128818_2_15_5,
+        ckg:delivery_959207_1_5_5 ;
+    ckg:inferredBatter ckg:player_kc_sangakkara ;
+    ckg:inferredBowler ckg:player_wahab_riaz ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_96 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168851_1_12_5,
+        ckg:delivery_1211645_1_5_4,
+        ckg:delivery_959179_2_9_5 ;
+    ckg:inferredBatter ckg:player_sr_watson ;
+    ckg:inferredBowler ckg:player_wahab_riaz ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_97 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1075997_2_9_4,
+        ckg:delivery_1354946_2_5_3,
+        ckg:delivery_959179_2_17_3 ;
+    ckg:inferredBatter ckg:player_sw_billings ;
+    ckg:inferredBowler ckg:player_wahab_riaz ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_98 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1168826_1_16_1,
+        ckg:delivery_1168844_1_19_5,
+        ckg:delivery_1354946_2_17_3 ;
+    ckg:inferredBatter ckg:player_shaheen_shah_afridi ;
+    ckg:inferredBowler ckg:player_wahab_riaz ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_bowling_nemesis_99 a ckg:InferredFact ;
+    ckg:creditedWicketCount 3 ;
+    ckg:derivedFrom ckg:delivery_1076006_2_2_1,
+        ckg:delivery_959187_1_9_2,
+        ckg:delivery_959207_2_17_4 ;
+    ckg:inferredBatter ckg:player_kamran_akmal ;
+    ckg:inferredBowler ckg:player_zulfiqar_babar ;
+    ckg:qualifyingMatchCount 3 ;
+    ckg:ruleName "bowling-nemesis-v1" .
+
+ckg:inference_death_over_specialist_1 a ckg:InferredFact ;
+    ckg:creditedWicketCount 68 ;
+    ckg:derivedFrom ckg:delivery_1128837_1_16_3,
+        ckg:delivery_1128837_1_16_4,
+        ckg:delivery_1128837_1_16_6,
+        ckg:delivery_1128837_1_20_3,
+        ckg:delivery_1128837_1_20_4,
+        ckg:delivery_1128841_1_20_3 ;
+    ckg:inferredPlayer ckg:player_shaheen_shah_afridi ;
+    ckg:qualifyingMatchCount 42 ;
+    ckg:ruleName "death-over-specialist-v1" .
+
+ckg:inference_death_over_specialist_10 a ckg:InferredFact ;
+    ckg:creditedWicketCount 32 ;
+    ckg:derivedFrom ckg:delivery_1247037_2_18_6,
+        ckg:delivery_1354926_1_19_5,
+        ckg:delivery_1354928_2_18_5,
+        ckg:delivery_1354930_2_17_2,
+        ckg:delivery_1354930_2_17_4,
+        ckg:delivery_1354930_2_17_5 ;
+    ckg:inferredPlayer ckg:player_abbas_afridi ;
+    ckg:qualifyingMatchCount 21 ;
+    ckg:ruleName "death-over-specialist-v1" .
+
+ckg:inference_death_over_specialist_2 a ckg:InferredFact ;
+    ckg:creditedWicketCount 58 ;
+    ckg:derivedFrom ckg:delivery_1076004_1_19_1,
+        ckg:delivery_1076004_1_19_3,
+        ckg:delivery_1076009_2_17_3,
+        ckg:delivery_1128831_1_18_2,
+        ckg:delivery_1168828_2_19_2,
+        ckg:delivery_1168828_2_19_4 ;
+    ckg:inferredPlayer ckg:player_hasan_ali ;
+    ckg:qualifyingMatchCount 40 ;
+    ckg:ruleName "death-over-specialist-v1" .
+
+ckg:inference_death_over_specialist_3 a ckg:InferredFact ;
+    ckg:creditedWicketCount 56 ;
+    ckg:derivedFrom ckg:delivery_1075988_1_18_1,
+        ckg:delivery_1075988_1_18_3,
+        ckg:delivery_1076004_1_18_3,
+        ckg:delivery_1076004_1_20_4,
+        ckg:delivery_1076006_1_17_5,
+        ckg:delivery_1076006_1_20_6 ;
+    ckg:inferredPlayer ckg:player_wahab_riaz ;
+    ckg:qualifyingMatchCount 43 ;
+    ckg:ruleName "death-over-specialist-v1" .
+
+ckg:inference_death_over_specialist_4 a ckg:InferredFact ;
+    ckg:creditedWicketCount 54 ;
+    ckg:derivedFrom ckg:delivery_1075993_1_20_1,
+        ckg:delivery_1075993_1_20_3,
+        ckg:delivery_1076007_2_16_2,
+        ckg:delivery_1076008_1_20_4,
+        ckg:delivery_1128819_2_18_2,
+        ckg:delivery_1128836_1_19_1 ;
+    ckg:inferredPlayer ckg:player_mohammad_amir ;
+    ckg:qualifyingMatchCount 40 ;
+    ckg:ruleName "death-over-specialist-v1" .
+
+ckg:inference_death_over_specialist_5 a ckg:InferredFact ;
+    ckg:creditedWicketCount 52 ;
+    ckg:derivedFrom ckg:delivery_1168824_2_17_2,
+        ckg:delivery_1168824_2_17_4,
+        ckg:delivery_1168824_2_19_3,
+        ckg:delivery_1168824_2_19_4,
+        ckg:delivery_1168829_1_20_4,
+        ckg:delivery_1168831_2_19_4 ;
+    ckg:inferredPlayer ckg:player_haris_rauf ;
+    ckg:qualifyingMatchCount 37 ;
+    ckg:ruleName "death-over-specialist-v1" .
+
+ckg:inference_death_over_specialist_6 a ckg:InferredFact ;
+    ckg:creditedWicketCount 46 ;
+    ckg:derivedFrom ckg:delivery_1128821_1_16_2,
+        ckg:delivery_1128829_2_16_6,
+        ckg:delivery_1128832_1_16_2,
+        ckg:delivery_1128832_1_16_6,
+        ckg:delivery_1128832_1_19_6,
+        ckg:delivery_1128835_1_17_2 ;
+    ckg:inferredPlayer ckg:player_faheem_ashraf ;
+    ckg:qualifyingMatchCount 33 ;
+    ckg:ruleName "death-over-specialist-v1" .
+
+ckg:inference_death_over_specialist_7 a ckg:InferredFact ;
+    ckg:creditedWicketCount 36 ;
+    ckg:derivedFrom ckg:delivery_1247013_1_19_4,
+        ckg:delivery_1247013_1_19_5,
+        ckg:delivery_1247028_1_16_6,
+        ckg:delivery_1247040_1_18_1,
+        ckg:delivery_1247040_1_20_2,
+        ckg:delivery_1247040_1_20_5 ;
+    ckg:inferredPlayer ckg:player_mohammad_wasim ;
+    ckg:qualifyingMatchCount 25 ;
+    ckg:ruleName "death-over-specialist-v1" .
+
+ckg:inference_death_over_specialist_8 a ckg:InferredFact ;
+    ckg:creditedWicketCount 36 ;
+    ckg:derivedFrom ckg:delivery_1211657_2_18_5,
+        ckg:delivery_1211657_2_20_1,
+        ckg:delivery_1211657_2_20_6,
+        ckg:delivery_1211658_1_18_3,
+        ckg:delivery_1211662_1_19_6,
+        ckg:delivery_1211664_1_20_5 ;
+    ckg:inferredPlayer ckg:player_salman_irshad ;
+    ckg:qualifyingMatchCount 25 ;
+    ckg:ruleName "death-over-specialist-v1" .
+
+ckg:inference_death_over_specialist_9 a ckg:InferredFact ;
+    ckg:creditedWicketCount 33 ;
+    ckg:derivedFrom ckg:delivery_1075987_1_19_5,
+        ckg:delivery_1075989_1_20_7,
+        ckg:delivery_1075993_2_19_5,
+        ckg:delivery_1075996_2_19_2,
+        ckg:delivery_1075999_1_20_1,
+        ckg:delivery_1076001_1_20_1 ;
+    ckg:inferredPlayer ckg:player_sohail_tanvir ;
+    ckg:qualifyingMatchCount 23 ;
+    ckg:ruleName "death-over-specialist-v1" .
+
+ckg:player_aamer_yamin ckg:hasDominantMatchupAgainst ckg:player_kamran_akmal .
+
+ckg:player_abrar_ahmed ckg:hasDominantMatchupAgainst ckg:player_usman_khan .
+
+ckg:player_anwar_ali ckg:hasDominantMatchupAgainst ckg:player_rs_bopara .
+
+ckg:player_d_wiese ckg:hasDominantMatchupAgainst ckg:player_shan_masood .
+
+ckg:player_dilbar_hussain ckg:hasDominantMatchupAgainst ckg:player_haider_ali .
+
+ckg:player_dj_willey ckg:hasDominantMatchupAgainst ckg:player_ad_hales .
+
+ckg:player_imran_tahir ckg:hasDominantMatchupAgainst ckg:player_se_rutherford .
+
+ckg:player_junaid_khan ckg:hasDominantMatchupAgainst ckg:player_asif_ali .
+
+ckg:player_mm_ali ckg:hasDominantMatchupAgainst ckg:player_fakhar_zaman .
+
+ckg:player_mohammad_ali ckg:hasDominantMatchupAgainst ckg:player_mohammad_haris .
+
+ckg:player_mohammad_ilyas ckg:hasDominantMatchupAgainst ckg:player_sohail_akhtar .
+
+ckg:player_mohammad_irfan ckg:hasDominantMatchupAgainst ckg:player_kamran_akmal .
+
+ckg:player_mohammad_sami ckg:hasDominantMatchupAgainst ckg:player_ahmed_shehzad .
+
+ckg:player_rahat_ali ckg:hasDominantMatchupAgainst ckg:player_l_ronchi .
+
+ckg:player_sr_patel ckg:hasDominantMatchupAgainst ckg:player_kamran_akmal .
+
+ckg:player_zulfiqar_babar ckg:hasDominantMatchupAgainst ckg:player_kamran_akmal .
+
+ckg:player_cj_jordan ckg:hasDominantMatchupAgainst ckg:player_asif_ali,
+        ckg:player_shoaib_malik .
+
+ckg:player_mohammad_wasim a ckg:DeathOverSpecialist ;
+    rdfs:label "Mohammad Wasim" ;
+    ckg:hasDominantMatchupAgainst ckg:player_imad_wasim .
+
+ckg:player_umaid_asif ckg:hasDominantMatchupAgainst ckg:player_asif_ali,
+        ckg:player_fakhar_zaman .
+
+ckg:player_abbas_afridi a ckg:DeathOverSpecialist ;
+    rdfs:label "Abbas Afridi" ;
+    ckg:hasDominantMatchupAgainst ckg:player_faheem_ashraf,
+        ckg:player_shadab_khan .
+
+ckg:player_cs_delport ckg:hasDominantMatchupAgainst ckg:player_kamran_akmal .
+
+ckg:player_mohammad_hasnain ckg:hasDominantMatchupAgainst ckg:player_babar_azam,
+        ckg:player_fakhar_zaman,
+        ckg:player_kamran_akmal .
+
+ckg:player_rashid_khan ckg:hasDominantMatchupAgainst ckg:player_babar_azam,
+        ckg:player_mohammad_rizwan,
+        ckg:player_rr_rossouw .
+
+ckg:player_salman_irshad a ckg:DeathOverSpecialist ;
+    rdfs:label "Salman Irshad" ;
+    ckg:hasDominantMatchupAgainst ckg:player_asif_ali,
+        ckg:player_shan_masood .
+
+ckg:player_shahid_afridi ckg:hasDominantMatchupAgainst ckg:player_sarfraz_ahmed .
+
+ckg:player_sohail_tanvir a ckg:DeathOverSpecialist ;
+    rdfs:label "Sohail Tanvir" ;
+    ckg:hasDominantMatchupAgainst ckg:player_sarfraz_ahmed,
+        ckg:player_shadab_khan .
+
+ckg:player_mohammad_nawaz_3 ckg:hasDominantMatchupAgainst ckg:player_fakhar_zaman,
+        ckg:player_jm_vince,
+        ckg:player_kamran_akmal,
+        ckg:player_mohammad_hafeez .
+
+ckg:player_saim_ayub ckg:hasDominantMatchupAgainst ckg:player_agha_salman .
+
+ckg:player_usama_mir ckg:hasDominantMatchupAgainst ckg:player_azam_khan,
+        ckg:player_babar_azam,
+        ckg:player_fakhar_zaman,
+        ckg:player_saim_ayub,
+        ckg:player_t_kohler_cadmore .
+
+ckg:player_imad_wasim ckg:hasDominantMatchupAgainst ckg:player_fakhar_zaman,
+        ckg:player_rr_rossouw .
+
+ckg:player_mohammad_amir a ckg:DeathOverSpecialist ;
+    rdfs:label "Mohammad Amir" ;
+    ckg:hasDominantMatchupAgainst ckg:player_babar_azam,
+        ckg:player_faheem_ashraf,
+        ckg:player_la_dawson,
+        ckg:player_shadab_khan,
+        ckg:player_shahid_afridi .
+
+ckg:player_haris_rauf a ckg:DeathOverSpecialist ;
+    rdfs:label "Haris Rauf" ;
+    ckg:hasDominantMatchupAgainst ckg:player_iftikhar_ahmed,
+        ckg:player_khushdil_shah,
+        ckg:player_rr_rossouw,
+        ckg:player_shoaib_malik,
+        ckg:player_t_kohler_cadmore,
+        ckg:player_yasir_khan .
+
+ckg:player_faheem_ashraf a ckg:DeathOverSpecialist ;
+    rdfs:label "Faheem Ashraf" ;
+    ckg:hasDominantMatchupAgainst ckg:player_azam_khan,
+        ckg:player_sarfraz_ahmed,
+        ckg:player_shaheen_shah_afridi,
+        ckg:player_shan_masood,
+        ckg:player_sohail_akhtar .
+
+ckg:player_hasan_ali a ckg:DeathOverSpecialist ;
+    rdfs:label "Hasan Ali" ;
+    ckg:hasDominantMatchupAgainst ckg:player_babar_azam,
+        ckg:player_cs_delport,
+        ckg:player_fakhar_zaman,
+        ckg:player_imad_wasim,
+        ckg:player_jm_vince,
+        ckg:player_khawaja_nafay,
+        ckg:player_mohammad_haris,
+        ckg:player_saud_shakeel,
+        ckg:player_sharjeel_khan,
+        ckg:player_t_kohler_cadmore .
+
+ckg:player_shaheen_shah_afridi a ckg:DeathOverSpecialist ;
+    rdfs:label "Shaheen Shah Afridi" ;
+    ckg:hasDominantMatchupAgainst ckg:player_asif_ali,
+        ckg:player_babar_azam,
+        ckg:player_jm_vince,
+        ckg:player_mohammad_haris,
+        ckg:player_mohammad_rizwan,
+        ckg:player_saim_ayub,
+        ckg:player_th_david,
+        ckg:player_wahab_riaz .
+
+ckg:player_wahab_riaz a ckg:DeathOverSpecialist ;
+    rdfs:label "Wahab Riaz" ;
+    ckg:hasDominantMatchupAgainst ckg:player_ahmed_shehzad,
+        ckg:player_babar_azam,
+        ckg:player_br_dunk,
+        ckg:player_fakhar_zaman,
+        ckg:player_kc_sangakkara,
+        ckg:player_sarfraz_ahmed,
+        ckg:player_shadab_khan,
+        ckg:player_shaheen_shah_afridi,
+        ckg:player_sr_watson,
+        ckg:player_sw_billings .
+
+ckg:player_shadab_khan ckg:hasDominantMatchupAgainst ckg:player_babar_azam,
+        ckg:player_fakhar_zaman,
+        ckg:player_iftikhar_ahmed,
+        ckg:player_irfan_khan,
+        ckg:player_mohammad_haris,
+        ckg:player_mohammad_rizwan,
+        ckg:player_rr_rossouw,
+        ckg:player_sarfraz_ahmed .
+

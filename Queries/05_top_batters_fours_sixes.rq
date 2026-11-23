@@ -1,0 +1,4 @@
+PREFIX ckg: <http://example.org/cricketkg#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?batterName (SUM(?runs) AS ?boundaryRuns) (COUNT(?delivery) AS ?boundaries) WHERE {?delivery ckg:hasStriker ?batter; ckg:runsOffBat ?runs. FILTER(?runs=4 || ?runs=6) ?batter rdfs:label ?batterName.} GROUP BY ?batterName ORDER BY DESC(?boundaryRuns) LIMIT 20

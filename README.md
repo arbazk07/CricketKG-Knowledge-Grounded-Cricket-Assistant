@@ -1,0 +1,34 @@
+# CricketKG — Iteration 1 submission package
+
+## Verified data and artifacts
+
+- **Source:** Cricsheet Pakistan Super League JSON archive, JSON format version 1.3.0. The source archive, README, and ODC-By license are preserved in `Dataset/source/psl_json.zip`.
+- **Dataset:** 357 match JSON files, 83,799 delivery records, and **1,086,248 explicit instance triples** in `RDF_Knowledge_Graph/cricketkg_instances.ttl`.
+- **Ontology:** `Ontology/cricketkg_ontology.ttl` (19 declared classes; object/datatype properties; subclass and symmetric-property constructs). Protégé screenshots are in `Ontology/Screenshots/`.
+- **Queries:** 14 `.rq` files under `Queries/`; all 14 have CSV outputs and an execution log in `Queries/results/`. The complete CSV set was executed locally with RDFLib 7.6.0 over the instance graph plus derived facts.
+- **GraphDB evidence:** `Visualizations/Visualize-Graph-URL.JPG` is a GraphDB Workbench visual-graph screenshot. `Queries/Verifications/` contains selected GraphDB Workbench verification screenshots for Q11–Q13. Do not describe the 14 local CSV executions as all having been run in GraphDB.
+- **Inference:** two project-defined, source-backed threshold rules, derived triples, proof examples, and source-event references are in `Inference/`.
+- **Visualization:** `Visualizations/psl_overview.png` is an analytical chart generated from query outputs; the separate JPG is the GraphDB visual-graph screenshot.
+
+## Rebuild locally
+
+Python 3.10+ is recommended. Install the dependency with `python -m pip install rdflib==7.6.0`, then from this package folder run:
+
+```bash
+python Dataset/convert_cricsheet_to_rdf.py
+python Inference/materialize_inferences.py
+python Queries/run_queries.py
+```
+
+The converter reads the bundled ZIP and regenerates the instance TTL. The inference script reads that TTL and writes `inferred_facts.ttl` and proof records. The query runner loads the instance and derived graphs and refreshes all 14 query CSVs.
+
+## GraphDB and Protégé evidence
+
+- Protégé class/property screenshots are stored in `Ontology/Screenshots/`.
+- GraphDB Workbench visual-graph evidence is stored in `Visualizations/Visualize-Graph-URL.JPG`.
+- Selected GraphDB query verification screenshots (Q11–Q13) are stored in `Queries/Verifications/`.
+- The full 14-query CSV execution log was generated with RDFLib 7.6.0. These CSVs are not all claimed as GraphDB executions.
+
+## Attribution
+
+Cricsheet PSL JSON data is redistributed under the Open Data Commons Attribution License (ODC-By), included in the source ZIP. Cite **Cricsheet, Pakistan Super League JSON data** and retain the included source README and license.

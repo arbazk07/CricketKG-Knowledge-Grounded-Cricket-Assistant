@@ -1,0 +1,4 @@
+PREFIX ckg: <http://example.org/cricketkg#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?batterName ?bowlerName ?venueName ?kind ?matchId WHERE {?match ckg:hasInnings/ckg:hasOver/ckg:hasDelivery ?delivery; ckg:playedAtVenue ?venue; ckg:sourceMatchId ?matchId. ?delivery ckg:hasStriker ?batter; ckg:hasBowler ?bowler; ckg:hasDismissal ?wicket. ?wicket ckg:dismissalKind ?kind. ?venue rdfs:label ?venueName. ?batter rdfs:label ?batterName. ?bowler rdfs:label ?bowlerName.} LIMIT 500

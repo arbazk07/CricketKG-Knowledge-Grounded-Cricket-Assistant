@@ -1,0 +1,4 @@
+PREFIX ckg: <http://example.org/cricketkg#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?venueName (COUNT(DISTINCT ?match) AS ?matches) WHERE {?match a ckg:Match; ckg:playedAtVenue ?venue. ?venue rdfs:label ?venueName.} GROUP BY ?venueName ORDER BY DESC(?matches)

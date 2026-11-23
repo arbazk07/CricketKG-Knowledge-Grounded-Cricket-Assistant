@@ -1,0 +1,11 @@
+Validation passed for the packaged artifacts.
+Source match JSON files: 357
+Instance triples parsed: 1086248
+Ontology triples parsed: 118
+Derived triples parsed: 1155
+SPARQL query files: 14
+CSV result files with headers and rows: 14
+Python scripts compiled: 5
+RDFLib: 7.6.0
+Evidence included: 5 Protégé screenshots; 6 selected GraphDB query-verification screenshots; 1 GraphDB visual-graph screenshot.
+All 14 CSV query outputs were executed locally with RDFLib 7.6.0. Selected Q11–Q13 results were also captured in GraphDB Workbench.

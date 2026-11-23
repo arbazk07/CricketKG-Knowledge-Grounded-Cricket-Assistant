@@ -1,0 +1,4 @@
+PREFIX ckg: <http://example.org/cricketkg#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?bowlerName (COUNT(?wicket) AS ?wickets) WHERE {?delivery ckg:hasBowler ?bowler; ckg:hasDismissal ?wicket. ?wicket ckg:dismissalKind ?kind. FILTER(?kind NOT IN ("run out","retired hurt","retired out","obstructing the field")) ?bowler rdfs:label ?bowlerName.} GROUP BY ?bowlerName ORDER BY DESC(?wickets) LIMIT 20

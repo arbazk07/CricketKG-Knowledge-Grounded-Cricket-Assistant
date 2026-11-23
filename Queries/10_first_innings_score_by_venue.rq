@@ -1,0 +1,4 @@
+PREFIX ckg: <http://example.org/cricketkg#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?venueName (AVG(?score) AS ?averageScore) (COUNT(?match) AS ?matches) WHERE { {SELECT ?match ?venueName (SUM(?runs) AS ?score) WHERE {?match ckg:playedAtVenue ?venue; ckg:hasInnings ?innings. ?venue rdfs:label ?venueName. ?innings ckg:inningsNumber 1; ckg:hasOver/ckg:hasDelivery/ckg:totalRuns ?runs.} GROUP BY ?match ?venueName} } GROUP BY ?venueName ORDER BY DESC(?averageScore)

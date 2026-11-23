@@ -1,0 +1,4 @@
+PREFIX ckg: <http://example.org/cricketkg#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?bowlerName ?batterName ?wickets ?matches WHERE {?bowler ckg:hasDominantMatchupAgainst ?batter; rdfs:label ?bowlerName. ?batter rdfs:label ?batterName. ?fact a ckg:InferredFact; ckg:inferredBowler ?bowler; ckg:inferredBatter ?batter; ckg:ruleName "bowling-nemesis-v1"; ckg:creditedWicketCount ?wickets; ckg:qualifyingMatchCount ?matches.} ORDER BY DESC(?wickets) LIMIT 100

@@ -1,0 +1,47 @@
+@prefix ckg: <http://example.org/cricketkg#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/cricketkg> a owl:Ontology ; rdfs:label "CricketKG PSL Ontology" ;
+  rdfs:comment "Iteration 1 model for Cricsheet ball-by-ball PSL match data." .
+ckg:Player a owl:Class . ckg:Batter a owl:Class ; rdfs:subClassOf ckg:Player .
+ckg:Bowler a owl:Class ; rdfs:subClassOf ckg:Player . ckg:Team a owl:Class .
+ckg:Match a owl:Class . ckg:Season a owl:Class . ckg:Venue a owl:Class .
+ckg:Innings a owl:Class . ckg:Over a owl:Class . ckg:Delivery a owl:Class .
+ckg:Dismissal a owl:Class . ckg:MatchPhase a owl:Class . ckg:PowerplayPhase a owl:Class ; rdfs:subClassOf ckg:MatchPhase .
+ckg:MiddleOversPhase a owl:Class ; rdfs:subClassOf ckg:MatchPhase . ckg:DeathOverPhase a owl:Class ; rdfs:subClassOf ckg:MatchPhase .
+ckg:DeathOverSpecialist a owl:Class ; rdfs:subClassOf ckg:Bowler . ckg:PowerplaySpecialist a owl:Class ; rdfs:subClassOf ckg:Batter .
+ckg:SourceDataset a owl:Class . ckg:InferredFact a owl:Class .
+
+ckg:playedAtVenue a owl:ObjectProperty ; rdfs:domain ckg:Match ; rdfs:range ckg:Venue .
+ckg:participatedIn a owl:ObjectProperty ; rdfs:domain ckg:Match ; rdfs:range ckg:Team .
+ckg:memberOf a owl:ObjectProperty ; rdfs:domain ckg:Player ; rdfs:range ckg:Team .
+ckg:hasInnings a owl:ObjectProperty ; rdfs:domain ckg:Match ; rdfs:range ckg:Innings .
+ckg:hasOver a owl:ObjectProperty ; rdfs:domain ckg:Innings ; rdfs:range ckg:Over .
+ckg:hasDelivery a owl:ObjectProperty ; rdfs:domain ckg:Over ; rdfs:range ckg:Delivery .
+ckg:hasStriker a owl:ObjectProperty ; rdfs:domain ckg:Delivery ; rdfs:range ckg:Batter .
+ckg:hasNonStriker a owl:ObjectProperty ; rdfs:domain ckg:Delivery ; rdfs:range ckg:Batter .
+ckg:hasBowler a owl:ObjectProperty ; rdfs:domain ckg:Delivery ; rdfs:range ckg:Bowler .
+ckg:inPhase a owl:ObjectProperty ; rdfs:domain ckg:Delivery ; rdfs:range ckg:MatchPhase .
+ckg:hasDismissal a owl:ObjectProperty ; rdfs:domain ckg:Delivery ; rdfs:range ckg:Dismissal .
+ckg:dismissedPlayer a owl:ObjectProperty ; rdfs:domain ckg:Dismissal ; rdfs:range ckg:Player .
+ckg:dismissedBy a owl:ObjectProperty ; rdfs:domain ckg:Dismissal ; rdfs:range ckg:Bowler .
+ckg:assistedBy a owl:ObjectProperty ; rdfs:domain ckg:Dismissal ; rdfs:range ckg:Player .
+ckg:winner a owl:ObjectProperty ; rdfs:domain ckg:Match ; rdfs:range ckg:Team .
+ckg:playerOfMatch a owl:ObjectProperty ; rdfs:domain ckg:Match ; rdfs:range ckg:Player .
+ckg:derivedFrom a owl:ObjectProperty ; rdfs:domain ckg:InferredFact ; rdfs:range ckg:Delivery .
+ckg:sameTeamAs a owl:ObjectProperty, owl:SymmetricProperty ; rdfs:domain ckg:Player ; rdfs:range ckg:Player .
+
+ckg:matchDate a owl:DatatypeProperty ; rdfs:domain ckg:Match ; rdfs:range xsd:date .
+ckg:sourceMatchId a owl:DatatypeProperty ; rdfs:domain ckg:Match ; rdfs:range xsd:string .
+ckg:matchType a owl:DatatypeProperty ; rdfs:domain ckg:Match ; rdfs:range xsd:string .
+ckg:season a owl:DatatypeProperty ; rdfs:domain ckg:Match ; rdfs:range xsd:string .
+ckg:tournament a owl:DatatypeProperty ; rdfs:domain ckg:Match ; rdfs:range xsd:string .
+ckg:inningsNumber a owl:DatatypeProperty ; rdfs:range xsd:integer . ckg:overNumber a owl:DatatypeProperty ; rdfs:range xsd:integer .
+ckg:ballNumber a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
+ckg:runsOffBat a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
+ckg:extraRuns a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
+ckg:totalRuns a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
+ckg:dismissalKind a owl:DatatypeProperty ; rdfs:domain ckg:Dismissal ; rdfs:range xsd:string .
