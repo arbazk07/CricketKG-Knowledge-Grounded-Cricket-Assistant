@@ -20,7 +20,7 @@ python Inference/materialize_inferences.py
 python Queries/run_queries.py
 ```
 
-The converter reads the bundled ZIP and regenerates the instance TTL. The inference script reads that TTL and writes `inferred_facts.ttl` and proof records. The query runner loads the instance and derived graphs and refreshes all 14 query CSVs.
+The converter reads the bundled ZIP and regenerates the instance TTL in a bounded-memory pass. It also writes ignored match-sized RDF chunks under `results/match_graphs/` for later stages. The inference script processes those chunks one at a time and writes `inferred_facts.ttl` and proof records. The query runner executes the SPARQL query set over each match-sized graph, merges aggregate results globally, and refreshes all 14 query CSVs. The generated chunks and temporary validation stores are ignored by Git.
 
 ## GraphDB and Protégé evidence
 

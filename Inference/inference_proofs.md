@@ -2,7 +2,7 @@
 
 Rule A: classify a bowler as `ckg:DeathOverSpecialist` when their bowler-credited dismissals in overs 16–20 total at least 30 across at least 10 distinct PSL matches. Run-outs, retired hurt/out, and obstructing-the-field dismissals are excluded. Rule B: infer `ckg:hasDominantMatchupAgainst` from a bowler to a batter when the bowler has at least 3 credited dismissals of that batter across at least 3 distinct PSL matches. Thresholds are project-defined heuristics, not Cricsheet claims.
 
-Evidence is counted directly from the supplied Cricsheet ball events; sample delivery URIs identify graph events and match IDs identify their source JSON files.
+Evidence is counted from the match-level RDF graphs generated from Cricsheet ball events; sample delivery URIs identify graph events and match IDs identify their source JSON files.
 
 ## Shaheen Shah Afridi
 - Conclusion: DeathOverSpecialist

@@ -4,7 +4,7 @@ Usage: python Dataset/convert_cricsheet_to_rdf.py [path/to/psl_json.zip]
 Requires rdflib (pip install rdflib). Source match files are read in-place.
 """
 from __future__ import annotations
-import json, re, sys, zipfile
+import json, re, sys, zipfile, sqlite3
 from pathlib import Path
 from rdflib import Graph, Literal, Namespace, RDF, RDFS, OWL, XSD, URIRef
 
@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ZIP = ROOT / "Dataset" / "source" / "psl_json.zip"
 INPUT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else DEFAULT_ZIP
 OUT = ROOT / "RDF_Knowledge_Graph" / "cricketkg_instances.ttl"
+CHUNKS = ROOT / "results" / "match_graphs"
 CKG = Namespace("http://example.org/cricketkg#")
 CRICSHEET = "https://cricsheet.org/"
 
@@ -22,15 +23,26 @@ def add(g, s, p, o): g.add((s, p, o))
 
 def main():
     if not INPUT.exists(): raise SystemExit(f"Source archive not found: {INPUT}")
-    g = Graph(); g.bind("ckg", CKG); g.bind("rdfs", RDFS); g.bind("xsd", XSD)
-    for phase, cls, label in [("powerplay", CKG.PowerplayPhase, "Powerplay"), ("middle", CKG.MiddleOversPhase, "Middle overs"), ("death", CKG.DeathOverPhase, "Death overs")]:
-        entity=CKG["phase_"+phase]; add(g,entity,RDF.type,cls); add(g,entity,RDFS.label,Literal(label))
-    match_count = 0; delivery_count = 0
-    with zipfile.ZipFile(INPUT) as z:
+    match_count = 0; delivery_count = 0; triple_count = 0
+    tmp_out = OUT.with_suffix(OUT.suffix + ".tmp")
+    tmp_db = OUT.with_suffix(OUT.suffix + ".dedupe.sqlite")
+    tmp_out.unlink(missing_ok=True)
+    tmp_db.unlink(missing_ok=True)
+    CHUNKS.mkdir(parents=True, exist_ok=True)
+    db = sqlite3.connect(tmp_db)
+    db.execute("CREATE TABLE triples (line TEXT PRIMARY KEY)")
+    with zipfile.ZipFile(INPUT) as z, tmp_out.open("w",encoding="utf-8",newline="\n") as output:
+        output.write("@prefix ckg: <http://example.org/cricketkg#> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n")
         names = sorted(n for n in z.namelist() if n.lower().endswith(".json") and "/" not in n)
         for filename in names:
+            # Keep only one match's triples in memory. The complete graph exceeds
+            # the practical memory budget of many student laptops and CI workers.
+            g = Graph(); g.bind("ckg", CKG); g.bind("rdfs", RDFS); g.bind("xsd", XSD)
             data = json.loads(z.read(filename))
             info = data["info"]; match_count += 1
+            if match_count == 1:
+                for phase, cls, label in [("powerplay", CKG.PowerplayPhase, "Powerplay"), ("middle", CKG.MiddleOversPhase, "Middle overs"), ("death", CKG.DeathOverPhase, "Death overs")]:
+                    entity=CKG["phase_"+phase]; add(g,entity,RDF.type,cls); add(g,entity,RDFS.label,Literal(label))
             mid = Path(filename).stem
             m = CKG[f"match_{mid}"]
             add(g,m,RDF.type,CKG.Match); add(g,m,RDFS.label,Literal(f"PSL match {mid}"))
@@ -72,8 +84,20 @@ def main():
             outcome=info.get("outcome",{})
             if outcome.get("winner"): add(g,m,CKG.winner,CKG["team_"+slug(outcome["winner"])])
             for pom in info.get("player_of_match",[]): add(g,m,CKG.playerOfMatch,CKG["player_"+slug(pom)])
-    g.serialize(destination=str(OUT),format="turtle",encoding="utf-8")
-    print(f"Source: {INPUT.name}; matches: {match_count}; deliveries: {delivery_count}; triples: {len(g)}")
+            g.serialize(destination=str(CHUNKS / f"{mid}.ttl"),format="turtle",encoding="utf-8")
+            # The RDF graph is a set, so globally deduplicate across match chunks
+            # without retaining a million Python RDF terms in RAM.
+            for s,p,o in sorted(g,key=lambda t:(t[0].n3(g.namespace_manager),t[1].n3(g.namespace_manager),t[2].n3(g.namespace_manager))):
+                triple=f"{s.n3(g.namespace_manager)} {p.n3(g.namespace_manager)} {o.n3(g.namespace_manager)} ."
+                cur=db.execute("INSERT OR IGNORE INTO triples(line) VALUES (?)",(triple,))
+                if cur.rowcount:
+                    output.write(triple+"\n")
+                    triple_count += 1
+            db.commit()
+    db.close()
+    tmp_db.unlink(missing_ok=True)
+    tmp_out.replace(OUT)
+    print(f"Source: {INPUT.name}; matches: {match_count}; deliveries: {delivery_count}; triples: {triple_count}")
     print(f"Output: {OUT}")
 
 if __name__ == "__main__": main()
