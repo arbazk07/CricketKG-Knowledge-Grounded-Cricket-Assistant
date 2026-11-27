@@ -28,6 +28,19 @@ def expected_rows(query_name):
     with path.open(encoding='utf-8-sig',newline='') as f:
         return list(csv.DictReader(f))
 
+OUTPUT_FIELDS=['run_timestamp_utc','model','cq_id','question','query_name','expected_answer_rows','route',
+    'evidence_available','evidence_ids','baseline_answer','grounded_answer','grounded_citations_valid',
+    'retrieval_truncated','llm_only_correct','grounded_correct','unsupported_claims','review_notes']
+
+def write_outputs(records, out, stem):
+    out.mkdir(parents=True,exist_ok=True)
+    (out/f'{stem}.json').write_text(json.dumps(records,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+    with (out/f'{stem}.csv').open('w',newline='',encoding='utf-8') as f:
+        writer=csv.DictWriter(f,fieldnames=OUTPUT_FIELDS); writer.writeheader()
+        for row in records:
+            writer.writerow({**row,'evidence_ids':';'.join(row['evidence_ids']),
+                'expected_answer_rows':json.dumps(row['expected_answer_rows'],ensure_ascii=False)})
+
 def main():
     retriever=CricketKGRetriever()
     try:
@@ -42,8 +55,20 @@ def main():
         if not evidence['evidence_available']:
             evidence=retriever._retrieve_query_rows(question,query_name,None)
         context=build_context(evidence) if evidence['evidence_available'] else None
-        baseline_answer=client.answer(question,None)
-        grounded=(client.answer(question,context) if context else None)
+        try:
+            baseline_answer=client.answer(question,None)
+            grounded=(client.answer(question,context) if context else None)
+        except Exception as exc:
+            if records:
+                write_outputs(records,ROOT/'reasoning'/'evaluation','grounded_llm_comparison.partial')
+                print('Saved completed question pairs to grounded_llm_comparison.partial.json/.csv.')
+            error=str(exc).casefold()
+            if client.provider=='gemini' and 'free tier is not available for this project' in error:
+                print('STOPPED: Google rejected inference because this project is not eligible for the Gemini API free tier (403). This is a Google project/account eligibility issue, not a Python or key-format issue.')
+                print('Google says creating another key in the same project will not fix it. Check the project status in AI Studio; use a project marked Free Tier if one is available, or enable billing for this project (paid usage may be charged).')
+            else:
+                print(f'STOPPED at {cq_id}: provider request failed with {type(exc).__name__}. No further API calls were made.')
+            return 2
         allowed_ids={item['evidence_id'] for item in json.loads(context).get('evidence',[])} if context else set()
         cited=set(re.findall(r'\[([^\[\]]+)\]',grounded or ''))
         records.append({'run_timestamp_utc':run_timestamp,'model':client.model,'cq_id':cq_id,'question':question,'query_name':query_name,'expected_answer_rows':expected_rows(query_name),
@@ -54,13 +79,9 @@ def main():
             'retrieval_truncated':evidence.get('truncated',False),'llm_only_correct':None,'grounded_correct':None,
             'unsupported_claims':'','review_notes':'Pending human review against expected_answer_rows.'})
         print(f"{number}/{len(CASES)} complete ({len(evidence.get('evidence',[]))} evidence items)",flush=True)
+        write_outputs(records,ROOT/'reasoning'/'evaluation','grounded_llm_comparison.partial')
     out=ROOT/'reasoning'/'evaluation'; out.mkdir(parents=True,exist_ok=True)
-    (out/'grounded_llm_comparison.json').write_text(json.dumps(records,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
-    with (out/'grounded_llm_comparison.csv').open('w',newline='',encoding='utf-8') as f:
-        fields=['run_timestamp_utc','model','cq_id','question','query_name','expected_answer_rows','route','evidence_available','evidence_ids','baseline_answer','grounded_answer','grounded_citations_valid','retrieval_truncated','llm_only_correct','grounded_correct','unsupported_claims','review_notes']
-        writer=csv.DictWriter(f,fieldnames=fields); writer.writeheader()
-        for row in records: writer.writerow({**row,'evidence_ids':';'.join(row['evidence_ids']),
-            'expected_answer_rows':json.dumps(row['expected_answer_rows'],ensure_ascii=False)})
+    write_outputs(records,out,'grounded_llm_comparison')
     reviewed=all(row['llm_only_correct'] is not None and row['grounded_correct'] is not None for row in records)
     if reviewed:
         for field in ('llm_only_correct','grounded_correct'):
