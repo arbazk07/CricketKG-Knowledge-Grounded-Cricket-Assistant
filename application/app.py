@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 import streamlit as st
 from application.answer_generator import generate_answer
-from application.llm_client import OpenAIAnswerClient
+from application.llm_client import AnswerClient
 from application.retrieval import CricketKGRetriever
 
 st.set_page_config(page_title='CricketKG Assistant', page_icon='🏏', layout='wide')
@@ -36,7 +36,7 @@ if submitted:
                     with st.expander(f"{item['evidence_id']} · {item['kind']}"):
                         st.json(item)
                 try:
-                    client = OpenAIAnswerClient()
+                    client = AnswerClient()
                 except RuntimeError as exc:
                     st.warning(f'{exc} Set OPENAI_API_KEY locally to enable answer generation. Evidence retrieval is working.')
                 else:

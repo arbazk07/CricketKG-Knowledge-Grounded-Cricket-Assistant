@@ -1,6 +1,6 @@
 """Run a paired question-only vs KG-grounded answer comparison (requires local API key)."""
 from __future__ import annotations
-import csv, json, os, sys
+import csv, json, sys
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT))
 from application.retrieval import CricketKGRetriever
 from application.context_builder import build_context
-from application.llm_client import OpenAIAnswerClient
+from application.llm_client import AnswerClient
 
 CASES=[
     ('CQ1','Which PSL venues have the most matches in this dataset?','01_matches_by_venue'),
@@ -29,30 +29,31 @@ def expected_rows(query_name):
         return list(csv.DictReader(f))
 
 def main():
-    if not os.getenv('OPENAI_API_KEY'):
-        print('BLOCKED: set OPENAI_API_KEY in the local environment; no API calls were made.')
+    retriever=CricketKGRetriever()
+    try:
+        client=AnswerClient()
+    except RuntimeError as exc:
+        print(f'BLOCKED: {exc} No API calls were made.')
         return 2
-    retriever=CricketKGRetriever(); client=OpenAIAnswerClient(); records=[]
+    records=[]
     run_timestamp=datetime.now(timezone.utc).isoformat()
-    from openai import OpenAI
-    baseline=OpenAI()
     for number,(cq_id,question,query_name) in enumerate(CASES,1):
         evidence=retriever.retrieve(question)
         if not evidence['evidence_available']:
             evidence=retriever._retrieve_query_rows(question,query_name,None)
         context=build_context(evidence) if evidence['evidence_available'] else None
-        base_response=baseline.responses.create(model=client.model,instructions='Answer the question concisely.',input=question,max_output_tokens=700)
+        baseline_answer=client.answer(question,None)
         grounded=(client.answer(question,context) if context else None)
         allowed_ids={item['evidence_id'] for item in json.loads(context).get('evidence',[])} if context else set()
         cited=set(re.findall(r'\[([^\[\]]+)\]',grounded or ''))
         records.append({'run_timestamp_utc':run_timestamp,'model':client.model,'cq_id':cq_id,'question':question,'query_name':query_name,'expected_answer_rows':expected_rows(query_name),
             'route':evidence.get('route'),
             'evidence_ids':[x['evidence_id'] for x in evidence.get('evidence',[])],
-            'evidence_available':evidence['evidence_available'],'baseline_answer':base_response.output_text.strip(),
+            'evidence_available':evidence['evidence_available'],'baseline_answer':baseline_answer,
             'grounded_answer':grounded,'grounded_citations_valid':bool(cited) and cited.issubset(allowed_ids),
             'retrieval_truncated':evidence.get('truncated',False),'llm_only_correct':None,'grounded_correct':None,
             'unsupported_claims':'','review_notes':'Pending human review against expected_answer_rows.'})
-        print(f"{number}/{len(QUESTIONS)} complete ({len(evidence.get('evidence',[]))} evidence items)",flush=True)
+        print(f"{number}/{len(CASES)} complete ({len(evidence.get('evidence',[]))} evidence items)",flush=True)
     out=ROOT/'reasoning'/'evaluation'; out.mkdir(parents=True,exist_ok=True)
     (out/'grounded_llm_comparison.json').write_text(json.dumps(records,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
     with (out/'grounded_llm_comparison.csv').open('w',newline='',encoding='utf-8') as f:

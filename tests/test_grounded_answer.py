@@ -1,7 +1,9 @@
 import unittest
+from unittest.mock import patch
 from application.answer_generator import NoEvidenceError, generate_answer
 from application.context_builder import build_context
 from application.retrieval import route_materialized_query
+from application.llm_client import AnswerClient
 
 class FakeClient:
     def __init__(self, answer): self.answer_text, self.calls = answer, 0
@@ -37,5 +39,17 @@ class GroundedAnswerTests(unittest.TestCase):
         self.assertEqual(route_materialized_query('Who won the most matches?'),'03_match_winners')
         self.assertEqual(route_materialized_query('What is the average first-innings score at each venue?'),'10_first_innings_score_by_venue')
         self.assertIsNone(route_materialized_query('Will it rain tomorrow?'))
+
+    @patch.dict('os.environ', {'GEMINI_API_KEY':'unit-test-key','LLM_PROVIDER':'gemini','LLM_MODEL':'gemini-test-model'})
+    @patch('google.genai.Client')
+    def test_gemini_adapter_uses_same_configured_model_for_both_conditions(self, mock_client):
+        mock_client.return_value.models.generate_content.return_value.text='Answer [Q03-R001]'
+        client=AnswerClient()
+        self.assertEqual(client.answer('Who won?'), 'Answer [Q03-R001]')
+        self.assertEqual(client.answer('Who won?','{"evidence":[]}'), 'Answer [Q03-R001]')
+        calls=mock_client.return_value.models.generate_content.call_args_list
+        self.assertEqual([c.kwargs['model'] for c in calls], ['gemini-test-model','gemini-test-model'])
+        self.assertEqual([c.kwargs['config'].temperature for c in calls], [0.0,0.0])
+        self.assertNotEqual(calls[0].kwargs['config'].system_instruction,calls[1].kwargs['config'].system_instruction)
 
 if __name__ == '__main__': unittest.main()
