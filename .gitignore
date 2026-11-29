@@ -4,3 +4,6 @@ __pycache__/
 /results/
 .env
 .streamlit/secrets.toml
+Report/rendered/
+reasoning/evaluation/*.partial.json
+reasoning/evaluation/*.partial.csv

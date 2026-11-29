@@ -2039,7 +2039,137 @@
       "knowledge_status": "The connecting relation is derived by traversing explicit graph facts; no new fact is asserted.",
       "evidence_status": "Every path edge is an explicit RDF triple. Source match IDs and delivery URIs are included when present.",
       "llm_generated_answer": null,
-      "llm_answer_status": "Pending genuine model run and review; no generated answer is claimed."
+      "llm_answer_status": "Pending genuine model run and review; no generated answer is claimed.",
+      "event_specific_evidence": {
+        "path": {
+          "start": {
+            "uri": "http://example.org/cricketkg#player_babar_azam",
+            "label": "Babar Azam"
+          },
+          "end": {
+            "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+            "label": "Dubai International Cricket Stadium"
+          },
+          "hops": 6,
+          "relation_status": "derived_by_explicit_path",
+          "nodes": [
+            {
+              "uri": "http://example.org/cricketkg#player_babar_azam",
+              "label": "Babar Azam"
+            },
+            {
+              "uri": "http://example.org/cricketkg#dismissal_1075988_1_2_3_1",
+              "label": "http://example.org/cricketkg#dismissal_1075988_1_2_3_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#delivery_1075988_1_2_3",
+              "label": "http://example.org/cricketkg#delivery_1075988_1_2_3"
+            },
+            {
+              "uri": "http://example.org/cricketkg#over_1075988_1_2",
+              "label": "http://example.org/cricketkg#over_1075988_1_2"
+            },
+            {
+              "uri": "http://example.org/cricketkg#innings_1075988_1",
+              "label": "http://example.org/cricketkg#innings_1075988_1"
+            },
+            {
+              "uri": "http://example.org/cricketkg#match_1075988",
+              "label": "PSL match 1075988"
+            },
+            {
+              "uri": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "label": "Dubai International Cricket Stadium"
+            }
+          ],
+          "edges": [
+            {
+              "source": "http://example.org/cricketkg#player_babar_azam",
+              "predicate": "http://example.org/cricketkg#dismissedPlayer",
+              "target": "http://example.org/cricketkg#dismissal_1075988_1_2_3_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#dismissal_1075988_1_2_3_1",
+                "http://example.org/cricketkg#dismissedPlayer",
+                "http://example.org/cricketkg#player_babar_azam"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#dismissal_1075988_1_2_3_1",
+              "predicate": "http://example.org/cricketkg#hasDismissal",
+              "target": "http://example.org/cricketkg#delivery_1075988_1_2_3",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#delivery_1075988_1_2_3",
+                "http://example.org/cricketkg#hasDismissal",
+                "http://example.org/cricketkg#dismissal_1075988_1_2_3_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#delivery_1075988_1_2_3",
+              "predicate": "http://example.org/cricketkg#hasDelivery",
+              "target": "http://example.org/cricketkg#over_1075988_1_2",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#over_1075988_1_2",
+                "http://example.org/cricketkg#hasDelivery",
+                "http://example.org/cricketkg#delivery_1075988_1_2_3"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#over_1075988_1_2",
+              "predicate": "http://example.org/cricketkg#hasOver",
+              "target": "http://example.org/cricketkg#innings_1075988_1",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#innings_1075988_1",
+                "http://example.org/cricketkg#hasOver",
+                "http://example.org/cricketkg#over_1075988_1_2"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#innings_1075988_1",
+              "predicate": "http://example.org/cricketkg#hasInnings",
+              "target": "http://example.org/cricketkg#match_1075988",
+              "direction": "inverse",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075988",
+                "http://example.org/cricketkg#hasInnings",
+                "http://example.org/cricketkg#innings_1075988_1"
+              ],
+              "fact_status": "explicit"
+            },
+            {
+              "source": "http://example.org/cricketkg#match_1075988",
+              "predicate": "http://example.org/cricketkg#playedAtVenue",
+              "target": "http://example.org/cricketkg#venue_dubai_international_cricket_stadium",
+              "direction": "forward",
+              "stored_triple": [
+                "http://example.org/cricketkg#match_1075988",
+                "http://example.org/cricketkg#playedAtVenue",
+                "http://example.org/cricketkg#venue_dubai_international_cricket_stadium"
+              ],
+              "fact_status": "explicit"
+            }
+          ],
+          "source_match_ids": [
+            "1075988"
+          ],
+          "delivery_uris": [
+            "http://example.org/cricketkg#delivery_1075988_1_2_3"
+          ]
+        },
+        "dismissed_by": {
+          "uri": "http://example.org/cricketkg#player_hasan_ali",
+          "label": "Hasan Ali"
+        },
+        "event_match_id": "1075988",
+        "note": "This structured predicate sequence follows the delivery linked directly to the dismissal event, then its over, innings, match, and venue."
+      }
     }
   ]
 }

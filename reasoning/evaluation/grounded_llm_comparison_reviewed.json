@@ -1,0 +1,4456 @@
+[
+  {
+    "run_timestamp_utc": "2026-11-29T14:57:29.281206+00:00",
+    "model": "gpt-4o-mini",
+    "cq_id": "CQ1",
+    "question": "Which PSL venues have the most matches in this dataset?",
+    "query_name": "01_matches_by_venue",
+    "expected_answer_rows": [
+      {
+        "venueName": "Gaddafi Stadium, Lahore",
+        "matches": "86"
+      },
+      {
+        "venueName": "Dubai International Cricket Stadium",
+        "matches": "60"
+      },
+      {
+        "venueName": "National Stadium, Karachi",
+        "matches": "50"
+      },
+      {
+        "venueName": "National Bank Cricket Arena, Karachi",
+        "matches": "47"
+      },
+      {
+        "venueName": "Sharjah Cricket Stadium",
+        "matches": "38"
+      },
+      {
+        "venueName": "Rawalpindi Cricket Stadium",
+        "matches": "36"
+      },
+      {
+        "venueName": "Sheikh Zayed Stadium, Abu Dhabi",
+        "matches": "24"
+      },
+      {
+        "venueName": "Multan Cricket Stadium",
+        "matches": "16"
+      }
+    ],
+    "route": "01_matches_by_venue",
+    "evidence_ids": [
+      "01_matches_by_venue-R001",
+      "01_matches_by_venue-R002",
+      "01_matches_by_venue-R003",
+      "01_matches_by_venue-R004",
+      "01_matches_by_venue-R005",
+      "01_matches_by_venue-R006",
+      "01_matches_by_venue-R007",
+      "01_matches_by_venue-R008"
+    ],
+    "evidence_available": true,
+    "baseline_answer": "The PSL venues with the most matches typically include Gaddafi Stadium in Lahore, National Stadium in Karachi, and Rawalpindi Cricket Stadium. These venues often host a significant number of matches each season.",
+    "grounded_answer": "The PSL venues with the most matches in this dataset are:\n\n1. **Gaddafi Stadium, Lahore** - 86 matches [01_matches_by_venue-R001]\n2. **Dubai International Cricket Stadium** - 60 matches [01_matches_by_venue-R002]\n3. **National Stadium, Karachi** - 50 matches [01_matches_by_venue-R003]\n4. **National Bank Cricket Arena, Karachi** - 47 matches [01_matches_by_venue-R004]\n5. **Sharjah Cricket Stadium** - 38 matches [01_matches_by_venue-R005]\n6. **Rawalpindi Cricket Stadium** - 36 matches [01_matches_by_venue-R006]\n7. **Sheikh Zayed Stadium, Abu Dhabi** - 24 matches [01_matches_by_venue-R007]\n8. **Multan Cricket Stadium** - 16 matches [01_matches_by_venue-R008]",
+    "grounded_citations_valid": true,
+    "retrieval_truncated": false,
+    "llm_only_correct": false,
+    "grounded_correct": true,
+    "unsupported_claims": "Baseline is generic/out-of-scope; grounded factual claims are supported. Citation validity is tracked separately.",
+    "review_notes": "Grounded answer reproduces all eight venue counts and ranking. Baseline is generic and does not answer from this PSL corpus.",
+    "llm_only_unsupported_claims": true,
+    "grounded_unsupported_claims": false,
+    "grounded_cited_answer_rows": 8,
+    "answer_key_rows": 8,
+    "grounded_answer_coverage": 1.0
+  },
+  {
+    "run_timestamp_utc": "2026-11-29T14:57:29.281206+00:00",
+    "model": "gpt-4o-mini",
+    "cq_id": "CQ2",
+    "question": "How many PSL matches are available for each season?",
+    "query_name": "02_matches_by_season",
+    "expected_answer_rows": [
+      {
+        "season": "2015/16",
+        "matches": "23"
+      },
+      {
+        "season": "2016/17",
+        "matches": "24"
+      },
+      {
+        "season": "2017/18",
+        "matches": "33"
+      },
+      {
+        "season": "2018/19",
+        "matches": "34"
+      },
+      {
+        "season": "2019/20",
+        "matches": "28"
+      },
+      {
+        "season": "2020/21",
+        "matches": "18"
+      },
+      {
+        "season": "2021",
+        "matches": "20"
+      },
+      {
+        "season": "2021/22",
+        "matches": "34"
+      },
+      {
+        "season": "2022/23",
+        "matches": "34"
+      },
+      {
+        "season": "2023/24",
+        "matches": "32"
+      },
+      {
+        "season": "2025",
+        "matches": "34"
+      },
+      {
+        "season": "2026",
+        "matches": "43"
+      }
+    ],
+    "route": "02_matches_by_season",
+    "evidence_ids": [
+      "02_matches_by_season-R001",
+      "02_matches_by_season-R002",
+      "02_matches_by_season-R003",
+      "02_matches_by_season-R004",
+      "02_matches_by_season-R005",
+      "02_matches_by_season-R006",
+      "02_matches_by_season-R007",
+      "02_matches_by_season-R008",
+      "02_matches_by_season-R009",
+      "02_matches_by_season-R010",
+      "02_matches_by_season-R011",
+      "02_matches_by_season-R012"
+    ],
+    "evidence_available": true,
+    "baseline_answer": "The Pakistan Super League (PSL) typically features a total of 34 matches per season, including group stage matches, playoffs, and the final. However, the number of matches can vary slightly depending on the specific season's format or any changes made by the organizers.",
+    "grounded_answer": "Here are the number of PSL matches available for each season:\n\n- **2015/16**: 23 matches [02_matches_by_season-R001]\n- **2016/17**: 24 matches [02_matches_by_season-R002]\n- **2017/18**: 33 matches [02_matches_by_season-R003]\n- **2018/19**: 34 matches [02_matches_by_season-R004]\n- **2019/20**: 28 matches [02_matches_by_season-R005]\n- **2020/21**: 18 matches [02_matches_by_season-R006]\n- **2021**: 20 matches [02_matches_by_season-R007]\n- **2021/22**: 34 matches [02_matches_by_season-R008]\n- **2022/23**: 34 matches [02_matches_by_season-R009]\n- **2023/24**: 32 matches [02_matches_by_season-R010]\n- **2025**: 34 matches [02_matches_by_season-R011]\n- **2026**: 43 matches [02_matches_by_season-R012]",
+    "grounded_citations_valid": true,
+    "retrieval_truncated": true,
+    "llm_only_correct": false,
+    "grounded_correct": true,
+    "unsupported_claims": "Baseline is generic/out-of-scope; grounded factual claims are supported. Citation validity is tracked separately.",
+    "review_notes": "Grounded answer reproduces all twelve season counts. Baseline gives an unsourced typical season count and does not answer the corpus question.",
+    "llm_only_unsupported_claims": true,
+    "grounded_unsupported_claims": false,
+    "grounded_cited_answer_rows": 12,
+    "answer_key_rows": 12,
+    "grounded_answer_coverage": 1.0
+  },
+  {
+    "run_timestamp_utc": "2026-11-29T14:57:29.281206+00:00",
+    "model": "gpt-4o-mini",
+    "cq_id": "CQ3",
+    "question": "Which teams won the most matches?",
+    "query_name": "03_match_winners",
+    "expected_answer_rows": [
+      {
+        "teamName": "Peshawar Zalmi",
+        "wins": "68"
+      },
+      {
+        "teamName": "Islamabad United",
+        "wins": "67"
+      },
+      {
+        "teamName": "Quetta Gladiators",
+        "wins": "55"
+      },
+      {
+        "teamName": "Lahore Qalandars",
+        "wins": "53"
+      },
+      {
+        "teamName": "Multan Sultans",
+        "wins": "52"
+      },
+      {
+        "teamName": "Karachi Kings",
+        "wins": "47"
+      },
+      {
+        "teamName": "Hyderabad Kingsmen",
+        "wins": "7"
+      },
+      {
+        "teamName": "Rawalpindiz",
+        "wins": "1"
+      }
+    ],
+    "route": "03_match_winners",
+    "evidence_ids": [
+      "03_match_winners-R001",
+      "03_match_winners-R002",
+      "03_match_winners-R003",
+      "03_match_winners-R004",
+      "03_match_winners-R005",
+      "03_match_winners-R006",
+      "03_match_winners-R007",
+      "03_match_winners-R008"
+    ],
+    "evidence_available": true,
+    "baseline_answer": "As of now, Australia and India have historically won the most matches in international cricket across formats. In Test cricket, Australia leads, while India has a strong record in ODIs and T20s.",
+    "grounded_answer": "The teams that won the most matches are:\n\n1. **Peshawar Zalmi** - 68 wins [03_match_winners-R001]\n2. **Islamabad United** - 67 wins [03_match_winners-R002]",
+    "grounded_citations_valid": true,
+    "retrieval_truncated": false,
+    "llm_only_correct": false,
+    "grounded_correct": true,
+    "unsupported_claims": "Baseline is generic/out-of-scope; grounded factual claims are supported. Citation validity is tracked separately.",
+    "review_notes": "Grounded answer gives the two highest-ranked teams with correct counts, but omits six answer-key rows. Baseline discusses international cricket and is out of scope.",
+    "llm_only_unsupported_claims": true,
+    "grounded_unsupported_claims": false,
+    "grounded_cited_answer_rows": 2,
+    "answer_key_rows": 8,
+    "grounded_answer_coverage": 0.25
+  },
+  {
+    "run_timestamp_utc": "2026-11-29T14:57:29.281206+00:00",
+    "model": "gpt-4o-mini",
+    "cq_id": "CQ4",
+    "question": "Which batters scored the most runs across the dataset?",
+    "query_name": "04_top_batters_runs",
+    "expected_answer_rows": [
+      {
+        "batterName": "Babar Azam",
+        "runs": "4380",
+        "balls": "3472"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "runs": "3370",
+        "balls": "2426"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "runs": "2974",
+        "balls": "2397"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "runs": "2609",
+        "balls": "1837"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "runs": "2350",
+        "balls": "1894"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "runs": "1942",
+        "balls": "1455"
+      },
+      {
+        "batterName": "Shan Masood",
+        "runs": "1870",
+        "balls": "1450"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "runs": "1672",
+        "balls": "1389"
+      },
+      {
+        "batterName": "C Munro",
+        "runs": "1633",
+        "balls": "1116"
+      },
+      {
+        "batterName": "Shadab Khan",
+        "runs": "1586",
+        "balls": "1151"
+      },
+      {
+        "batterName": "JM Vince",
+        "runs": "1526",
+        "balls": "1123"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "runs": "1525",
+        "balls": "1276"
+      },
+      {
+        "batterName": "Azam Khan",
+        "runs": "1442",
+        "balls": "1053"
+      },
+      {
+        "batterName": "JJ Roy",
+        "runs": "1429",
+        "balls": "1004"
+      },
+      {
+        "batterName": "SR Watson",
+        "runs": "1361",
+        "balls": "1000"
+      },
+      {
+        "batterName": "Usman Khan",
+        "runs": "1349",
+        "balls": "876"
+      },
+      {
+        "batterName": "Imad Wasim",
+        "runs": "1334",
+        "balls": "1009"
+      },
+      {
+        "batterName": "Abdullah Shafique",
+        "runs": "1313",
+        "balls": "963"
+      },
+      {
+        "batterName": "Asif Ali",
+        "runs": "1296",
+        "balls": "857"
+      },
+      {
+        "batterName": "Sahibzada Farhan",
+        "runs": "1286",
+        "balls": "933"
+      }
+    ],
+    "route": "04_top_batters_runs",
+    "evidence_ids": [
+      "04_top_batters_runs-R001",
+      "04_top_batters_runs-R002",
+      "04_top_batters_runs-R003",
+      "04_top_batters_runs-R004",
+      "04_top_batters_runs-R005",
+      "04_top_batters_runs-R006",
+      "04_top_batters_runs-R007",
+      "04_top_batters_runs-R008",
+      "04_top_batters_runs-R009",
+      "04_top_batters_runs-R010",
+      "04_top_batters_runs-R011",
+      "04_top_batters_runs-R012"
+    ],
+    "evidence_available": true,
+    "baseline_answer": "The batters who scored the most runs in cricket history are Sachin Tendulkar, Ricky Ponting, and Virat Kohli. Tendulkar holds the record for the most runs in both Test and ODI formats.",
+    "grounded_answer": "The batters who scored the most runs across the dataset are:\n\n1. **Babar Azam** - 4380 runs [04_top_batters_runs-R001]\n2. **Fakhar Zaman** - 3370 runs [04_top_batters_runs-R002]\n3. **Mohammad Rizwan** - 2974 runs [04_top_batters_runs-R003]\n4. **RR Rossouw** - 2609 runs [04_top_batters_runs-R004]\n5. **Shoaib Malik** - 2350 runs [04_top_batters_runs-R005]",
+    "grounded_citations_valid": true,
+    "retrieval_truncated": true,
+    "llm_only_correct": false,
+    "grounded_correct": true,
+    "unsupported_claims": "Baseline is generic/out-of-scope; grounded factual claims are supported. Citation validity is tracked separately.",
+    "review_notes": "Grounded answer gives the five highest-ranked batters with correct run counts, but omits fifteen answer-key rows. Baseline discusses career records outside this corpus.",
+    "llm_only_unsupported_claims": true,
+    "grounded_unsupported_claims": false,
+    "grounded_cited_answer_rows": 5,
+    "answer_key_rows": 20,
+    "grounded_answer_coverage": 0.25
+  },
+  {
+    "run_timestamp_utc": "2026-11-29T14:57:29.281206+00:00",
+    "model": "gpt-4o-mini",
+    "cq_id": "CQ5",
+    "question": "Which batters scored the most runs from fours and sixes?",
+    "query_name": "05_top_batters_fours_sixes",
+    "expected_answer_rows": [
+      {
+        "batterName": "Babar Azam",
+        "boundaryRuns": "2396",
+        "boundaries": "559"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "boundaryRuns": "2168",
+        "boundaries": "472"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "boundaryRuns": "1676",
+        "boundaries": "366"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "boundaryRuns": "1558",
+        "boundaries": "352"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "boundaryRuns": "1366",
+        "boundaries": "298"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "boundaryRuns": "1170",
+        "boundaries": "252"
+      },
+      {
+        "batterName": "C Munro",
+        "boundaryRuns": "1096",
+        "boundaries": "235"
+      },
+      {
+        "batterName": "Shan Masood",
+        "boundaryRuns": "1070",
+        "boundaries": "249"
+      },
+      {
+        "batterName": "JM Vince",
+        "boundaryRuns": "1008",
+        "boundaries": "230"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "boundaryRuns": "986",
+        "boundaries": "215"
+      },
+      {
+        "batterName": "JJ Roy",
+        "boundaryRuns": "984",
+        "boundaries": "221"
+      },
+      {
+        "batterName": "Azam Khan",
+        "boundaryRuns": "978",
+        "boundaries": "204"
+      },
+      {
+        "batterName": "SR Watson",
+        "boundaryRuns": "978",
+        "boundaries": "204"
+      },
+      {
+        "batterName": "Shadab Khan",
+        "boundaryRuns": "938",
+        "boundaries": "194"
+      },
+      {
+        "batterName": "Usman Khan",
+        "boundaryRuns": "928",
+        "boundaries": "203"
+      },
+      {
+        "batterName": "Asif Ali",
+        "boundaryRuns": "898",
+        "boundaries": "174"
+      },
+      {
+        "batterName": "Sharjeel Khan",
+        "boundaryRuns": "884",
+        "boundaries": "182"
+      },
+      {
+        "batterName": "Sahibzada Farhan",
+        "boundaryRuns": "878",
+        "boundaries": "191"
+      },
+      {
+        "batterName": "AD Hales",
+        "boundaryRuns": "868",
+        "boundaries": "192"
+      },
+      {
+        "batterName": "Saim Ayub",
+        "boundaryRuns": "830",
+        "boundaries": "179"
+      }
+    ],
+    "route": "05_top_batters_fours_sixes",
+    "evidence_ids": [
+      "05_top_batters_fours_sixes-R001",
+      "05_top_batters_fours_sixes-R002",
+      "05_top_batters_fours_sixes-R003",
+      "05_top_batters_fours_sixes-R004",
+      "05_top_batters_fours_sixes-R005",
+      "05_top_batters_fours_sixes-R006",
+      "05_top_batters_fours_sixes-R007",
+      "05_top_batters_fours_sixes-R008",
+      "05_top_batters_fours_sixes-R009",
+      "05_top_batters_fours_sixes-R010",
+      "05_top_batters_fours_sixes-R011",
+      "05_top_batters_fours_sixes-R012"
+    ],
+    "evidence_available": true,
+    "baseline_answer": "The batters who typically score the most runs from fours and sixes are often the aggressive openers and middle-order players in limited-overs formats. Players like Chris Gayle, AB de Villiers, and Rohit Sharma have been known for their high scoring from boundaries. For specific statistics, you may want to check the latest records from cricket databases or official cricket boards.",
+    "grounded_answer": "The batters who scored the most runs from fours and sixes are:\n\n1. **Babar Azam** - 2396 runs from boundaries [05_top_batters_fours_sixes-R001].\n2. **Fakhar Zaman** - 2168 runs from boundaries [05_top_batters_fours_sixes-R002].\n3. **RR Rossouw** - 1676 runs from boundaries [05_top_batters_fours_sixes-R003].\n4. **Mohammad Rizwan** - 1558 runs from boundaries [05_top_batters_fours_sixes-R004].\n5. **Kamran Akmal** - 1366 runs from boundaries [05_top_batters_fours_sixes-R005].",
+    "grounded_citations_valid": true,
+    "retrieval_truncated": true,
+    "llm_only_correct": false,
+    "grounded_correct": true,
+    "unsupported_claims": "Baseline is generic/out-of-scope; grounded factual claims are supported. Citation validity is tracked separately.",
+    "review_notes": "Grounded answer gives the five highest boundary-run totals correctly, but omits fifteen answer-key rows. Baseline names players without answering from this corpus.",
+    "llm_only_unsupported_claims": true,
+    "grounded_unsupported_claims": false,
+    "grounded_cited_answer_rows": 5,
+    "answer_key_rows": 20,
+    "grounded_answer_coverage": 0.25
+  },
+  {
+    "run_timestamp_utc": "2026-11-29T14:57:29.281206+00:00",
+    "model": "gpt-4o-mini",
+    "cq_id": "CQ6",
+    "question": "Which bowlers qualify as death-over specialists under the project's explicit rule?",
+    "query_name": "12_inferred_death_over_specialists",
+    "expected_answer_rows": [
+      {
+        "playerName": "Shaheen Shah Afridi",
+        "wickets": "68",
+        "matches": "42"
+      },
+      {
+        "playerName": "Hasan Ali",
+        "wickets": "58",
+        "matches": "40"
+      },
+      {
+        "playerName": "Wahab Riaz",
+        "wickets": "56",
+        "matches": "43"
+      },
+      {
+        "playerName": "Mohammad Amir",
+        "wickets": "54",
+        "matches": "40"
+      },
+      {
+        "playerName": "Haris Rauf",
+        "wickets": "52",
+        "matches": "37"
+      },
+      {
+        "playerName": "Faheem Ashraf",
+        "wickets": "46",
+        "matches": "33"
+      },
+      {
+        "playerName": "Mohammad Wasim",
+        "wickets": "36",
+        "matches": "25"
+      },
+      {
+        "playerName": "Salman Irshad",
+        "wickets": "36",
+        "matches": "25"
+      },
+      {
+        "playerName": "Sohail Tanvir",
+        "wickets": "33",
+        "matches": "23"
+      },
+      {
+        "playerName": "Abbas Afridi",
+        "wickets": "32",
+        "matches": "21"
+      }
+    ],
+    "route": "12_inferred_death_over_specialists",
+    "evidence_ids": [
+      "12_inferred_death_over_specialists-R001",
+      "12_inferred_death_over_specialists-R002",
+      "12_inferred_death_over_specialists-R003",
+      "12_inferred_death_over_specialists-R004",
+      "12_inferred_death_over_specialists-R005",
+      "12_inferred_death_over_specialists-R006",
+      "12_inferred_death_over_specialists-R007",
+      "12_inferred_death_over_specialists-R008",
+      "12_inferred_death_over_specialists-R009",
+      "12_inferred_death_over_specialists-R010"
+    ],
+    "evidence_available": true,
+    "baseline_answer": "Death-over specialists are typically bowlers who excel in the final overs of a limited-overs match, focusing on skills like yorkers, slower balls, and maintaining composure under pressure. They often have a strong record in restricting runs and taking wickets in these crucial moments. Specific bowlers can vary by format and current form, but names like Jasprit Bumrah, Lasith Malinga, and Dwayne Bravo are commonly recognized as death-over specialists.",
+    "grounded_answer": "The bowlers who qualify as death-over specialists under the project's explicit rule are:\n\n1. Shaheen Shah Afridi - 68 wickets in 42 matches [12_inferred_death_over_specialists-R001]\n2. Hasan Ali - 58 wickets in 40 matches [12_inferred_death_over_specialists-R002]\n3. Wahab Riaz - 56 wickets in 43 matches [12_inferred_death_over_specialists-R003]\n4. Mohammad Amir - 54 wickets in 40 matches [12_inferred_death_over_specialists-R004]\n5. Haris Rauf - 52 wickets in 37 matches [12_inferred_death_over_specialists-R005]\n6. Faheem Ashraf - 46 wickets in 33 matches [12_inferred_death_over_specialists-R006]\n7. Mohammad Wasim - 36 wickets in 25 matches [12_inferred_death_over_specialists-R007]\n8. Salman Irshad - 36 wickets in 25 matches [12_inferred_death_over_specialists-R008]\n9. Sohail Tanvir - 33 wickets in 23 matches [12_inferred_death_over_specialists-R009]\n10. Abbas Afridi - 32 wickets in 21 matches [12_inferred_death_over_specialists-R010]",
+    "grounded_citations_valid": true,
+    "retrieval_truncated": false,
+    "llm_only_correct": false,
+    "grounded_correct": true,
+    "unsupported_claims": "Baseline is generic/out-of-scope; grounded factual claims are supported. Citation validity is tracked separately.",
+    "review_notes": "Grounded answer reproduces all ten inferred specialists and counts. Baseline names bowlers without applying the project's rule or dataset.",
+    "llm_only_unsupported_claims": true,
+    "grounded_unsupported_claims": false,
+    "grounded_cited_answer_rows": 10,
+    "answer_key_rows": 10,
+    "grounded_answer_coverage": 1.0
+  },
+  {
+    "run_timestamp_utc": "2026-11-29T14:57:29.281206+00:00",
+    "model": "gpt-4o-mini",
+    "cq_id": "CQ7",
+    "question": "How do runs and delivery counts compare across powerplay, middle, and death phases?",
+    "query_name": "08_runs_by_phase",
+    "expected_answer_rows": [
+      {
+        "phase": "http://example.org/cricketkg#phase_death",
+        "runs": "29487",
+        "deliveries": "18357"
+      },
+      {
+        "phase": "http://example.org/cricketkg#phase_middle",
+        "runs": "50359",
+        "deliveries": "38823"
+      },
+      {
+        "phase": "http://example.org/cricketkg#phase_powerplay",
+        "runs": "35176",
+        "deliveries": "26619"
+      }
+    ],
+    "route": "08_runs_by_phase",
+    "evidence_ids": [
+      "08_runs_by_phase-R001",
+      "08_runs_by_phase-R002",
+      "08_runs_by_phase-R003"
+    ],
+    "evidence_available": true,
+    "baseline_answer": "In cricket, the scoring patterns and delivery counts vary significantly across the three phases:\n\n1. **Powerplay**: \n   - Runs: Typically high scoring due to fielding restrictions. Batsmen often take advantage of the gaps.\n   - Deliveries: Usually the first 6 overs in limited-overs formats.\n\n2. **Middle Overs**: \n   - Runs: Scoring tends to slow down as bowlers can set more defensive fields. Batsmen focus on rotating the strike.\n   - Deliveries: Overs 7 to 40 in ODIs, where teams often aim to consolidate.\n\n3. **Death Overs**: \n   - Runs: Scoring increases again as batsmen aim to accelerate. Bowlers often face pressure, leading to higher run rates.\n   - Deliveries: Last 5-10 overs in limited-overs formats, where aggressive batting is common.\n\nOverall, runs are generally highest in the powerplay and death overs, while the middle overs see a dip in scoring.",
+    "grounded_answer": "In cricket, the comparison of runs and delivery counts across the three phases is as follows:\n\n- **Powerplay Phase**: \n  - Runs: 35,176 \n  - Deliveries: 26,619 \n  [E0003]\n\n- **Middle Phase**: \n  - Runs: 50,359 \n  - Deliveries: 38,823 \n  [E0002]\n\n- **Death Phase**: \n  - Runs: 29,487 \n  - Deliveries: 18,357 \n  [E0001]\n\nThis indicates that the middle phase has the highest runs and deliveries, while the death phase has the lowest runs despite having a significant number of deliveries.",
+    "grounded_citations_valid": false,
+    "retrieval_truncated": false,
+    "llm_only_correct": false,
+    "grounded_correct": true,
+    "unsupported_claims": "Baseline is generic/out-of-scope; grounded factual claims are supported. Citation validity is tracked separately.",
+    "review_notes": "Grounded answer gives all three phase totals correctly, but cites E0001-E0003 rather than the provided evidence IDs, so citation validation fails. Baseline is generic and uses non-PSL phase descriptions.",
+    "llm_only_unsupported_claims": true,
+    "grounded_unsupported_claims": false,
+    "grounded_cited_answer_rows": 0,
+    "answer_key_rows": 3,
+    "grounded_answer_coverage": 0.0
+  },
+  {
+    "run_timestamp_utc": "2026-11-29T14:57:29.281206+00:00",
+    "model": "gpt-4o-mini",
+    "cq_id": "CQ8",
+    "question": "Which batter-bowler matchups have the highest run totals among pairs with at least 12 balls?",
+    "query_name": "09_batter_bowler_matchups",
+    "expected_answer_rows": [
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Faheem Ashraf",
+        "balls": "99",
+        "runs": "159"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Shadab Khan",
+        "balls": "121",
+        "runs": "152"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Hasan Ali",
+        "balls": "125",
+        "runs": "138"
+      },
+      {
+        "batterName": "Khushdil Shah",
+        "bowlerName": "Haris Rauf",
+        "balls": "65",
+        "runs": "138"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Wahab Riaz",
+        "balls": "87",
+        "runs": "134"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "Haris Rauf",
+        "balls": "85",
+        "runs": "134"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "Shaheen Shah Afridi",
+        "balls": "115",
+        "runs": "127"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Mohammad Hasnain",
+        "balls": "82",
+        "runs": "124"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "Haris Rauf",
+        "balls": "73",
+        "runs": "124"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Shaheen Shah Afridi",
+        "balls": "85",
+        "runs": "108"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "Hasan Ali",
+        "balls": "74",
+        "runs": "107"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Mohammad Irfan",
+        "balls": "97",
+        "runs": "106"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "Imad Wasim",
+        "balls": "86",
+        "runs": "102"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "Faheem Ashraf",
+        "balls": "71",
+        "runs": "100"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "Shadab Khan",
+        "balls": "99",
+        "runs": "100"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Hasan Ali",
+        "balls": "78",
+        "runs": "97"
+      },
+      {
+        "batterName": "Imad Wasim",
+        "bowlerName": "Faheem Ashraf",
+        "balls": "46",
+        "runs": "94"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Imad Wasim",
+        "balls": "60",
+        "runs": "93"
+      },
+      {
+        "batterName": "L Ronchi",
+        "bowlerName": "Mohammad Amir",
+        "balls": "47",
+        "runs": "93"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Faheem Ashraf",
+        "balls": "67",
+        "runs": "91"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Sohail Tanvir",
+        "balls": "95",
+        "runs": "91"
+      },
+      {
+        "batterName": "Usman Khan",
+        "bowlerName": "Shadab Khan",
+        "balls": "55",
+        "runs": "91"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Khushdil Shah",
+        "balls": "57",
+        "runs": "90"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Imran Tahir",
+        "balls": "49",
+        "runs": "89"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "balls": "60",
+        "runs": "89"
+      },
+      {
+        "batterName": "Usman Khan",
+        "bowlerName": "Mohammad Nawaz",
+        "balls": "40",
+        "runs": "88"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Mohammad Ilyas",
+        "balls": "50",
+        "runs": "87"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "balls": "70",
+        "runs": "87"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "bowlerName": "Wahab Riaz",
+        "balls": "59",
+        "runs": "86"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Sohail Khan",
+        "balls": "53",
+        "runs": "85"
+      }
+    ],
+    "route": "09_batter_bowler_matchups",
+    "evidence_ids": [
+      "09_batter_bowler_matchups-R001",
+      "09_batter_bowler_matchups-R002",
+      "09_batter_bowler_matchups-R003",
+      "09_batter_bowler_matchups-R004",
+      "09_batter_bowler_matchups-R005",
+      "09_batter_bowler_matchups-R006",
+      "09_batter_bowler_matchups-R007",
+      "09_batter_bowler_matchups-R008",
+      "09_batter_bowler_matchups-R009",
+      "09_batter_bowler_matchups-R010",
+      "09_batter_bowler_matchups-R011",
+      "09_batter_bowler_matchups-R012"
+    ],
+    "evidence_available": true,
+    "baseline_answer": "The highest run totals in batter-bowler matchups with at least 12 balls typically feature renowned players like Virat Kohli vs. Lasith Malinga, and AB de Villiers vs. Sunil Narine. These matchups often yield high scores due to the skill and consistency of the batters against the bowlers. For specific statistics, you might want to check detailed cricket databases or analytics platforms.",
+    "grounded_answer": "The batter-bowler matchups with the highest run totals among pairs with at least 12 balls are:\n\n1. **Babar Azam vs. Faheem Ashraf**: 159 runs from 99 balls [09_batter_bowler_matchups-R001].\n2. **Babar Azam vs. Shadab Khan**: 152 runs from 121 balls [09_batter_bowler_matchups-R002].\n3. **Babar Azam vs. Hasan Ali**: 138 runs from 125 balls [09_batter_bowler_matchups-R003].\n4. **Khushdil Shah vs. Haris Rauf**: 138 runs from 65 balls [09_batter_bowler_matchups-R004].\n5. **Babar Azam vs. Wahab Riaz**: 134 runs from 87 balls [09_batter_bowler_matchups-R005].\n6. **Mohammad Rizwan vs. Haris Rauf**: 134 runs from 85 balls [09_batter_bowler_matchups-R006].\n7. **Mohammad Rizwan vs. Shaheen Shah Afridi**: 127 runs from 115 balls [09_batter_bowler_matchups-R007].\n8. **Babar Azam vs. Mohammad Hasnain**: 124 runs from 82 balls [09_batter_bowler_matchups-R008].\n9. **RR Rossouw vs. Haris Rauf**: 124 runs from 73 balls [09_batter_bowler_matchups-R009].\n10. **Babar Azam vs. Shaheen Shah Afridi**: 108 runs from 85 balls [09_batter_bowler_matchups-R010].",
+    "grounded_citations_valid": true,
+    "retrieval_truncated": true,
+    "llm_only_correct": false,
+    "grounded_correct": true,
+    "unsupported_claims": "Baseline is generic/out-of-scope; grounded factual claims are supported. Citation validity is tracked separately.",
+    "review_notes": "Grounded answer gives the ten highest matchup totals correctly, but omits additional answer-key rows. Baseline names unrelated international matchups.",
+    "llm_only_unsupported_claims": true,
+    "grounded_unsupported_claims": false,
+    "grounded_cited_answer_rows": 10,
+    "answer_key_rows": 30,
+    "grounded_answer_coverage": 0.3333
+  },
+  {
+    "run_timestamp_utc": "2026-11-29T14:57:29.281206+00:00",
+    "model": "gpt-4o-mini",
+    "cq_id": "CQ9",
+    "question": "Which dismissed batters, bowlers, venues, and source matches are linked by the same dismissal event?",
+    "query_name": "13_venue_dismissal_detail",
+    "expected_answer_rows": [
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "DJ Malan",
+        "bowlerName": "SR Watson",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "EJG Morgan",
+        "bowlerName": "Saeed Ajmal",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "DJG Sammy",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "Shahid Afridi",
+        "bowlerName": "SR Watson",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "Haris Sohail",
+        "bowlerName": "SR Watson",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "Iftikhar Ahmed",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "Hasan Ali",
+        "bowlerName": "SR Watson",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "BJ Haddin",
+        "bowlerName": "CJ Jordan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Junaid Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "Sharjeel Khan",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075986"
+      },
+      {
+        "batterName": "Asad Shafiq",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "Mohammad Nawaz (3)",
+        "bowlerName": "GD Elliott",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "NLTC Perera",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "Hassan Khan",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "TS Mills",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "KP Pietersen",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "GD Elliott",
+        "bowlerName": "Zulfiqar Babar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "Sohail Tanvir",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "GD Elliott",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "Bilawal Bhatti",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "SP Narine",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "Yasir Shah",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "JJ Roy",
+        "bowlerName": "Zulfiqar Babar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Zulfiqar Babar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "Anwar Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075987"
+      },
+      {
+        "batterName": "Shahzaib Hasan",
+        "bowlerName": "Mohammad Hafeez",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075988"
+      },
+      {
+        "batterName": "RS Bopara",
+        "bowlerName": "Mohammad Asghar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075988"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075988"
+      },
+      {
+        "batterName": "Imad Wasim",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075988"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075988"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "CJ Jordan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075988"
+      },
+      {
+        "batterName": "CH Gayle",
+        "bowlerName": "Mohammad Hafeez",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075988"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075988"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075988"
+      },
+      {
+        "batterName": "DJ Malan",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075988"
+      },
+      {
+        "batterName": "SW Billings",
+        "bowlerName": "GD Elliott",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075989"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "GD Elliott",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075989"
+      },
+      {
+        "batterName": "BJ Haddin",
+        "bowlerName": "GD Elliott",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075989"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "GD Elliott",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075989"
+      },
+      {
+        "batterName": "Asif Ali",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075989"
+      },
+      {
+        "batterName": "Misbah-ul-Haq",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075989"
+      },
+      {
+        "batterName": "Mohammad Sami",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075989"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "SR Watson",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075989"
+      },
+      {
+        "batterName": "GD Elliott",
+        "bowlerName": "Saeed Ajmal",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075989"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075989"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1075989"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "NLTC Perera",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075990"
+      },
+      {
+        "batterName": "KA Pollard",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075990"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "NLTC Perera",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075990"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "NLTC Perera",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075990"
+      },
+      {
+        "batterName": "RS Bopara",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075990"
+      },
+      {
+        "batterName": "Sohail Khan",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075990"
+      },
+      {
+        "batterName": "Shahzaib Hasan",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1075990"
+      },
+      {
+        "batterName": "CH Gayle",
+        "bowlerName": "NLTC Perera",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1075990"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075990"
+      },
+      {
+        "batterName": "KP Pietersen",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075990"
+      },
+      {
+        "batterName": "Asad Shafiq",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075990"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Mohammad Asghar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "Bilawal Bhatti",
+        "bowlerName": "Shahid Afridi",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "CJ Jordan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "Mohammad Irfan (4)",
+        "bowlerName": "CJ Jordan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "JJ Roy",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "GD Elliott",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "SP Narine",
+        "bowlerName": "Mohammad Hafeez",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "Sohail Tanvir",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "Shahid Afridi",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "Sohaib Maqsood",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "EJG Morgan",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "DJG Sammy",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "DJ Malan",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "stumped",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075991"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "SR Watson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075992"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075992"
+      },
+      {
+        "batterName": "Asad Shafiq",
+        "bowlerName": "SR Watson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075992"
+      },
+      {
+        "batterName": "NLTC Perera",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075992"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075992"
+      },
+      {
+        "batterName": "KP Pietersen",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075992"
+      },
+      {
+        "batterName": "Misbah-ul-Haq",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075992"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "NLTC Perera",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075992"
+      },
+      {
+        "batterName": "Asif Ali",
+        "bowlerName": "Umar Gul",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075992"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075992"
+      },
+      {
+        "batterName": "BJ Haddin",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075992"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "Usama Mir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Usama Mir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "GD Elliott",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "SP Narine",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "Sohail Tanvir",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "JJ Roy",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "Bilawal Bhatti",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "KA Pollard",
+        "bowlerName": "SP Narine",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "RS Bopara",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "RS Bopara",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "CH Gayle",
+        "bowlerName": "SP Narine",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "Sohail Khan",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075993"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "Mahmudullah",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075994"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075994"
+      },
+      {
+        "batterName": "EJG Morgan",
+        "bowlerName": "RR Rossouw",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075994"
+      },
+      {
+        "batterName": "SW Billings",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "Misbah-ul-Haq",
+        "bowlerName": "Usama Mir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "Asif Ali",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "Asif Ali",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "Mohammad Sami",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "BJ Haddin",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Usama Mir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "CH Gayle",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "Imran Khalid",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "RS Bopara",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075995"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075996"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Zulfiqar Babar",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075996"
+      },
+      {
+        "batterName": "JJ Roy",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075996"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075996"
+      },
+      {
+        "batterName": "NLTC Perera",
+        "bowlerName": "CS Delport",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075996"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075996"
+      },
+      {
+        "batterName": "Saad Nasim",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075996"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075996"
+      },
+      {
+        "batterName": "Shakib Al Hasan",
+        "bowlerName": "Amad Butt",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "EJG Morgan",
+        "bowlerName": "Shadab Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "DJG Sammy",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "Shahid Afridi",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "Wahab Riaz",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "Tamim Iqbal",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Shadab Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "Sohaib Maqsood",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "Misbah-ul-Haq",
+        "bowlerName": "Shakib Al Hasan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "Rafatullah Mohmand",
+        "bowlerName": "Junaid Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "Junaid Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "BJ Haddin",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "SW Billings",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075997"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "Iftikhar Ahmed",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "CH Gayle",
+        "bowlerName": "Iftikhar Ahmed",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "RS Bopara",
+        "bowlerName": "Imran Khan (1)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Shakib Al Hasan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "Sohaib Maqsood",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "Shakib Al Hasan",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "DJG Sammy",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "Wahab Riaz",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "Shahid Afridi",
+        "bowlerName": "Usama Mir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "Hasan Ali",
+        "bowlerName": "Usama Mir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "Tamim Iqbal",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "Iftikhar Ahmed",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "EJG Morgan",
+        "bowlerName": "Shoaib Malik",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075998"
+      },
+      {
+        "batterName": "Misbah-ul-Haq",
+        "bowlerName": "Aamer Yamin",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "BM Duckett",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "SP Narine",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "Amad Butt",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "Shadab Khan",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "Rafatullah Mohmand",
+        "bowlerName": "Aamer Yamin",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "BJ Haddin",
+        "bowlerName": "Aamer Yamin",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "SR Watson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "SR Watson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "Shadab Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "SP Narine",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "Sohail Tanvir",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "Aamer Yamin",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "CS Delport",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Shadab Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1075999"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Mahmudullah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076000"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "Mahmudullah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076000"
+      },
+      {
+        "batterName": "CH Gayle",
+        "bowlerName": "Anwar Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076000"
+      },
+      {
+        "batterName": "RS Bopara",
+        "bowlerName": "Anwar Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076000"
+      },
+      {
+        "batterName": "KA Pollard",
+        "bowlerName": "Mir Hamza",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076000"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "Mahmudullah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "stumped",
+        "matchId": "1076000"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076000"
+      },
+      {
+        "batterName": "Asad Shafiq",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076000"
+      },
+      {
+        "batterName": "Asad Shafiq",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076000"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "Usama Mir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076000"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "stumped",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "MN Samuels",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "Shakib Al Hasan",
+        "bowlerName": "Aamer Yamin",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "Tamim Iqbal",
+        "bowlerName": "Aamer Yamin",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "Shakib Al Hasan",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "SP Narine",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "Aamer Yamin",
+        "bowlerName": "DJG Sammy",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "Yasir Shah",
+        "bowlerName": "Shahid Afridi",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "stumped",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "CS Delport",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Mohammad Hafeez",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "Mohammad Hafeez",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "Shakib Al Hasan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "GD Elliott",
+        "bowlerName": "Shakib Al Hasan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "Mohammad Hafeez",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076001"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Zulfiqar Babar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076002"
+      },
+      {
+        "batterName": "Hussain Talat",
+        "bowlerName": "Zulfiqar Babar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076002"
+      },
+      {
+        "batterName": "BJ Haddin",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076002"
+      },
+      {
+        "batterName": "Misbah-ul-Haq",
+        "bowlerName": "Anwar Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076002"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "Anwar Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1076002"
+      },
+      {
+        "batterName": "Rafatullah Mohmand",
+        "bowlerName": "NLTC Perera",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076002"
+      },
+      {
+        "batterName": "KP Pietersen",
+        "bowlerName": "Shadab Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1076002"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076002"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076002"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076002"
+      },
+      {
+        "batterName": "Asad Shafiq",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076002"
+      },
+      {
+        "batterName": "CS Delport",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076003"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Usama Mir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076003"
+      },
+      {
+        "batterName": "SP Narine",
+        "bowlerName": "Shoaib Malik",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076003"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "Usama Mir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076003"
+      },
+      {
+        "batterName": "GD Elliott",
+        "bowlerName": "Shoaib Malik",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076003"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076003"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076003"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Fakhar Zaman",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076003"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076003"
+      },
+      {
+        "batterName": "Imad Wasim",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076003"
+      },
+      {
+        "batterName": "DPMD Jayawardene",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076003"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "Shakib Al Hasan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "KP Pietersen",
+        "bowlerName": "Mohammad Asghar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Mahmudullah",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Mohammad Nawaz (3)",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Zulfiqar Babar",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Asad Shafiq",
+        "bowlerName": "Mohammad Asghar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "stumped",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "Mohammad Asghar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Umar Gul",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Hassan Khan",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Sohaib Maqsood",
+        "bowlerName": "Mahmudullah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "DJG Sammy",
+        "bowlerName": "Mahmudullah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Wahab Riaz",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Tamim Iqbal",
+        "bowlerName": "Mahmudullah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "stumped",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "MN Samuels",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076004"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076005"
+      },
+      {
+        "batterName": "BJ Haddin",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076005"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076005"
+      },
+      {
+        "batterName": "Shadab Khan",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076005"
+      },
+      {
+        "batterName": "Misbah-ul-Haq",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076005"
+      },
+      {
+        "batterName": "BM Duckett",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076005"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076005"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "Shadab Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076005"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Shadab Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076005"
+      },
+      {
+        "batterName": "CH Gayle",
+        "bowlerName": "Saeed Ajmal",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076005"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "Shadab Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076005"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "DJG Sammy",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "KP Pietersen",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "Anwar Ali",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "Saad Nasim",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "LJ Wright",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "DJ Malan",
+        "bowlerName": "TS Mills",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "Haris Sohail",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "Shahid Afridi",
+        "bowlerName": "Anwar Ali",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Zulfiqar Babar",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "MN Samuels",
+        "bowlerName": "Zulfiqar Babar",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "CJ Jordan",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "Wahab Riaz",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "Hasan Ali",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076006"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "SR Watson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "RS Bopara",
+        "bowlerName": "SR Watson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "SR Watson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Imad Wasim",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "KA Pollard",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Sohail Khan",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Usama Mir",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Usman Shinwari",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "CH Gayle",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Shadab Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Shadab Khan",
+        "bowlerName": "Usama Mir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "N Pooran",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Asif Ali",
+        "bowlerName": "Usama Mir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Mohammad Sami",
+        "bowlerName": "Usama Mir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Amad Butt",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Rumman Raees",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "BJ Haddin",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "Misbah-ul-Haq",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076007"
+      },
+      {
+        "batterName": "DJ Malan",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076008"
+      },
+      {
+        "batterName": "MN Samuels",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1076008"
+      },
+      {
+        "batterName": "Shahid Afridi",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076008"
+      },
+      {
+        "batterName": "CH Gayle",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1076008"
+      },
+      {
+        "batterName": "KA Pollard",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076008"
+      },
+      {
+        "batterName": "Imad Wasim",
+        "bowlerName": "CJ Jordan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076008"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "CJ Jordan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076008"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076008"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "CJ Jordan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1076008"
+      },
+      {
+        "batterName": "RS Bopara",
+        "bowlerName": "Mohammad Hafeez",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "stumped",
+        "matchId": "1076008"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "lbw",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "MN Samuels",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "bowled",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "Khushdil Shah",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "stumped",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "RR Emrit",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "caught",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "Iftikhar Ahmed",
+        "bowlerName": "RR Emrit",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "lbw",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "DJ Malan",
+        "bowlerName": "RR Emrit",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "bowled",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "SM Ervine",
+        "bowlerName": "Mohammad Asghar",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "bowled",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "Mohammad Nawaz (3)",
+        "bowlerName": "Mohammad Asghar",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "stumped",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "Anwar Ali",
+        "bowlerName": "CJ Jordan",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "caught",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "Hassan Khan",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "caught",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "Zulfiqar Babar",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "bowled",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "MN van Wyk",
+        "bowlerName": "Mohammad Asghar",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "run out",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "Anamul Haque",
+        "bowlerName": "Mohammad Asghar",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "caught",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "caught",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "bowlerName": "Mohammad Hafeez",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "stumped",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "Saad Nasim",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Gaddafi Stadium, Lahore",
+        "kind": "caught",
+        "matchId": "1076009"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Imran Tahir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128818"
+      },
+      {
+        "batterName": "Haris Sohail",
+        "bowlerName": "GC Viljoen",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128818"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "Junaid Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128818"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128818"
+      },
+      {
+        "batterName": "DJG Sammy",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128818"
+      },
+      {
+        "batterName": "Tamim Iqbal",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128818"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128818"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128818"
+      },
+      {
+        "batterName": "Sohaib Maqsood",
+        "bowlerName": "Mohammad Asghar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128818"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Rahat Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Khurram Manzoor",
+        "bowlerName": "Anwar Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "CA Ingram",
+        "bowlerName": "JC Archer",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "RS Bopara",
+        "bowlerName": "Anwar Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Imad Wasim",
+        "bowlerName": "JC Archer",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Shahid Afridi",
+        "bowlerName": "SR Watson",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Mohammad Irfan (4)",
+        "bowlerName": "SR Watson",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "SR Watson",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Khurram Manzoor",
+        "bowlerName": "SR Watson",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "bowlerName": "Shahid Afridi",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Umar Amin",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Mohammad Nawaz (3)",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Anwar Ali",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "JC Archer",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Asad Shafiq",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "KP Pietersen",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128819"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "Mustafizur Rahman",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "Sohaib Maqsood",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "Mustafizur Rahman",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "DM Bravo",
+        "bowlerName": "Shaheen Shah Afridi",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "KA Pollard",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "KA Pollard",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "Sohail Akhtar",
+        "bowlerName": "Imran Tahir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "Aamer Yamin",
+        "bowlerName": "Imran Tahir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "Yasir Shah",
+        "bowlerName": "Junaid Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "CS Delport",
+        "bowlerName": "Junaid Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "Raza Hasan",
+        "bowlerName": "Junaid Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "Shaheen Shah Afridi",
+        "bowlerName": "Imran Tahir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "SP Narine",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128820"
+      },
+      {
+        "batterName": "Tamim Iqbal",
+        "bowlerName": "AD Russell",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Faheem Ashraf",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "DJG Sammy",
+        "bowlerName": "Faheem Ashraf",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "Haris Sohail",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "Wahab Riaz",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "SR Patel",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "AD Russell",
+        "bowlerName": "Ibtisam Sheikh",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "SR Patel",
+        "bowlerName": "Ibtisam Sheikh",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "Mohammad Sami",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "CAK Walton",
+        "bowlerName": "Umaid Asif",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "L Ronchi",
+        "bowlerName": "Umaid Asif",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "Asif Ali",
+        "bowlerName": "Umaid Asif",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "Hussain Talat",
+        "bowlerName": "Umaid Asif",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "Iftikhar Ahmed",
+        "bowlerName": "CJ Jordan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "Shadab Khan",
+        "bowlerName": "Ibtisam Sheikh",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1128821"
+      },
+      {
+        "batterName": "Raza Hasan",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128822"
+      },
+      {
+        "batterName": "Gulraiz Sadaf",
+        "bowlerName": "JC Archer",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128822"
+      },
+      {
+        "batterName": "Yasir Shah",
+        "bowlerName": "SR Watson",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128822"
+      },
+      {
+        "batterName": "Shaheen Shah Afridi",
+        "bowlerName": "JC Archer",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128822"
+      },
+      {
+        "batterName": "SP Narine",
+        "bowlerName": "Rahat Ali",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128822"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "JC Archer",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1128822"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128822"
+      },
+      {
+        "batterName": "CS Delport",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128822"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128822"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128822"
+      },
+      {
+        "batterName": "KA Pollard",
+        "bowlerName": "AD Russell",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "Shoaib Malik",
+        "bowlerName": "AD Russell",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "Saif Badar",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "Imran Tahir",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "Imran Tahir",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "Junaid Khan",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "KC Sangakkara",
+        "bowlerName": "Rumman Raees",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "DM Bravo",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "Sohaib Maqsood",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "ST Finn",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "L Ronchi",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "Asif Ali",
+        "bowlerName": "Imran Tahir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "AD Russell",
+        "bowlerName": "Imran Tahir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "Sahibzada Farhan",
+        "bowlerName": "Imran Tahir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "CAK Walton",
+        "bowlerName": "Junaid Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128823"
+      },
+      {
+        "batterName": "Haris Sohail",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "RS Bopara",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "Umaid Asif",
+        "bowlerName": "Shahid Afridi",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "CJ Jordan",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "Tamim Iqbal",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "Shahid Afridi",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "JL Denly",
+        "bowlerName": "CJ Jordan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "CA Ingram",
+        "bowlerName": "Ibtisam Sheikh",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "Khurram Manzoor",
+        "bowlerName": "CJ Jordan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "Mohammad Asghar",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Ibtisam Sheikh",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128824"
+      },
+      {
+        "batterName": "CA Ingram",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Mohammad Rizwan",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Imad Wasim",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Shahid Afridi",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "JL Denly",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Mustafizur Rahman",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Khurram Manzoor",
+        "bowlerName": "SP Narine",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "SP Narine",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Sohail Akhtar",
+        "bowlerName": "Shahid Afridi",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Agha Salman",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "D Ramdin",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Yasir Shah",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Shaheen Shah Afridi",
+        "bowlerName": "Usman Shinwari",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Mustafizur Rahman",
+        "bowlerName": "TS Mills",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "Shahid Afridi",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Imad Wasim",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "Shahid Afridi",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "stumped",
+        "matchId": "1128825"
+      },
+      {
+        "batterName": "JP Duminy",
+        "bowlerName": "JW Hastings",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128826"
+      },
+      {
+        "batterName": "Misbah-ul-Haq",
+        "bowlerName": "SR Watson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128826"
+      },
+      {
+        "batterName": "Hussain Talat",
+        "bowlerName": "JW Hastings",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128826"
+      },
+      {
+        "batterName": "Shadab Khan",
+        "bowlerName": "JW Hastings",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128826"
+      },
+      {
+        "batterName": "CAK Walton",
+        "bowlerName": "Anwar Ali",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128826"
+      },
+      {
+        "batterName": "Asif Ali",
+        "bowlerName": "Rahat Ali",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128826"
+      },
+      {
+        "batterName": "L Ronchi",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128826"
+      },
+      {
+        "batterName": "KP Pietersen",
+        "bowlerName": "ST Finn",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128826"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "ST Finn",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128826"
+      },
+      {
+        "batterName": "Umar Amin",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128826"
+      },
+      {
+        "batterName": "Asad Shafiq",
+        "bowlerName": "ST Finn",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128826"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "Khalid Usman",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "KP Pietersen",
+        "bowlerName": "DJG Sammy",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "Umaid Asif",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "Mohammad Nawaz (3)",
+        "bowlerName": "Umaid Asif",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "Anwar Ali",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "hit wicket",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "Asad Shafiq",
+        "bowlerName": "Sameen Gul",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "Umar Amin",
+        "bowlerName": "DJG Sammy",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "Mohammad Hafeez",
+        "bowlerName": "JW Hastings",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "Tamim Iqbal",
+        "bowlerName": "SR Watson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "Sabbir Rahman",
+        "bowlerName": "Rahat Ali",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "Kamran Akmal",
+        "bowlerName": "SR Watson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "DR Smith",
+        "bowlerName": "Mohammad Nawaz (3)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128827"
+      },
+      {
+        "batterName": "L Ronchi",
+        "bowlerName": "Fakhar Zaman",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "SR Patel",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Asif Ali",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "JP Duminy",
+        "bowlerName": "Yasir Shah",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Hussain Talat",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Faheem Ashraf",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Shadab Khan",
+        "bowlerName": "Mustafizur Rahman",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Sahibzada Farhan",
+        "bowlerName": "Sohail Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Misbah-ul-Haq",
+        "bowlerName": "Salman Irshad",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Umar Akmal",
+        "bowlerName": "SR Patel",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "SR Patel",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Agha Salman",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "D Ramdin",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Sohail Akhtar",
+        "bowlerName": "Faheem Ashraf",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "SP Narine",
+        "bowlerName": "AD Russell",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Sohail Khan",
+        "bowlerName": "Shadab Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Yasir Shah",
+        "bowlerName": "SR Patel",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "Salman Irshad",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128829"
+      },
+      {
+        "batterName": "RR Rossouw",
+        "bowlerName": "Shoaib Malik",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "stumped",
+        "matchId": "1128830"
+      },
+      {
+        "batterName": "Mahmudullah",
+        "bowlerName": "Mohammad Irfan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128830"
+      },
+      {
+        "batterName": "Mohammad Nawaz (3)",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128830"
+      },
+      {
+        "batterName": "Sarfraz Ahmed",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128830"
+      },
+      {
+        "batterName": "Hassan Khan",
+        "bowlerName": "Imran Tahir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128830"
+      },
+      {
+        "batterName": "JW Hastings",
+        "bowlerName": "Imran Tahir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128830"
+      },
+      {
+        "batterName": "Rahat Ali",
+        "bowlerName": "Imran Tahir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128830"
+      },
+      {
+        "batterName": "Umar Amin",
+        "bowlerName": "Sohail Tanvir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128830"
+      },
+      {
+        "batterName": "Rameez Raja (2)",
+        "bowlerName": "Junaid Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128830"
+      },
+      {
+        "batterName": "SR Watson",
+        "bowlerName": "Junaid Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128830"
+      },
+      {
+        "batterName": "Ahmed Shehzad",
+        "bowlerName": "Hassan Khan",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128830"
+      },
+      {
+        "batterName": "Agha Salman",
+        "bowlerName": "Sameen Gul",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128831"
+      },
+      {
+        "batterName": "Sohail Akhtar",
+        "bowlerName": "LA Dawson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128831"
+      },
+      {
+        "batterName": "SP Narine",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128831"
+      },
+      {
+        "batterName": "Sohail Khan",
+        "bowlerName": "Umaid Asif",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128831"
+      },
+      {
+        "batterName": "Sohail Khan",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128831"
+      },
+      {
+        "batterName": "Yasir Shah",
+        "bowlerName": "Wahab Riaz",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128831"
+      },
+      {
+        "batterName": "Salman Irshad",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128831"
+      },
+      {
+        "batterName": "BB McCullum",
+        "bowlerName": "Hasan Ali",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1128831"
+      },
+      {
+        "batterName": "Fakhar Zaman",
+        "bowlerName": "LA Dawson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128831"
+      },
+      {
+        "batterName": "D Ramdin",
+        "bowlerName": "LA Dawson",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "lbw",
+        "matchId": "1128831"
+      },
+      {
+        "batterName": "Khurram Manzoor",
+        "bowlerName": "Faheem Ashraf",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128832"
+      },
+      {
+        "batterName": "CA Ingram",
+        "bowlerName": "Faheem Ashraf",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128832"
+      },
+      {
+        "batterName": "Babar Azam",
+        "bowlerName": "Hussain Talat",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught",
+        "matchId": "1128832"
+      },
+      {
+        "batterName": "RS Bopara",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128832"
+      },
+      {
+        "batterName": "Imad Wasim",
+        "bowlerName": "Faheem Ashraf",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128832"
+      },
+      {
+        "batterName": "JL Denly",
+        "bowlerName": "Mohammad Sami",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128832"
+      },
+      {
+        "batterName": "L Ronchi",
+        "bowlerName": "Mohammad Irfan (4)",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "caught and bowled",
+        "matchId": "1128832"
+      },
+      {
+        "batterName": "Hussain Talat",
+        "bowlerName": "Mohammad Amir",
+        "venueName": "Sharjah Cricket Stadium",
+        "kind": "bowled",
+        "matchId": "1128832"
+      },
+      {
+        "batterName": "Sohaib Maqsood",
+        "bowlerName": "Umaid Asif",
+        "venueName": "Dubai International Cricket Stadium",
+        "kind": "run out",
+        "matchId": "1128833"
+      }
+    ],
+    "route": "13_venue_dismissal_detail",
+    "evidence_ids": [
+      "13_venue_dismissal_detail-R001",
+      "13_venue_dismissal_detail-R002",
+      "13_venue_dismissal_detail-R003",
+      "13_venue_dismissal_detail-R004",
+      "13_venue_dismissal_detail-R005",
+      "13_venue_dismissal_detail-R006",
+      "13_venue_dismissal_detail-R007",
+      "13_venue_dismissal_detail-R008",
+      "13_venue_dismissal_detail-R009",
+      "13_venue_dismissal_detail-R010",
+      "13_venue_dismissal_detail-R011",
+      "13_venue_dismissal_detail-R012"
+    ],
+    "evidence_available": true,
+    "baseline_answer": "In cricket, dismissed batters, bowlers, venues, and source matches linked by the same dismissal event refer to the specific instances where a batter is out, the bowler who took the wicket, the location of the match, and the match itself. For example, if a batter is bowled by a specific bowler at a particular venue during a match, all these elements are interconnected through that dismissal event. If you need details about a specific match or player, please provide more context!",
+    "grounded_answer": "The dismissed batters, bowlers, venues, and source matches linked by the same dismissal event at the Dubai International Cricket Stadium (match ID: 1075986) are as follows:\n\n1. **Dismissal: Caught**\n   - Batter: Mohammad Hafeez\n   - Bowler: Mohammad Irfan\n   - Venue: Dubai International Cricket Stadium\n   - Match ID: 1075986 [13_venue_dismissal_detail-R001]\n\n2. **Dismissal: Caught**\n   - Batter: DJ Malan\n   - Bowler: SR Watson\n   - Venue: Dubai International Cricket Stadium\n   - Match ID: 1075986 [13_venue_dismissal_detail-R002]\n\n3. **Dismissal: Bowled**\n   - Batter: EJG Morgan\n   - Bowler: Saeed Ajmal\n   - Venue: Dubai International Cricket Stadium\n   - Match ID: 1075986 [13_venue_dismissal_detail-R003]\n\n4. **Dismissal: Caught**\n   - Batter: Kamran Akmal\n   - Bowler: Mohammad Sami\n   - Venue: Dubai International Cricket Stadium\n   - Match ID: 1075986 [13_venue_dismissal_detail-R004]\n\n5. **Dismissal: Caught**\n   - Batter: DJG Sammy\n   - Bowler: Mohammad Irfan\n   - Venue: Dubai International Cricket Stadium\n   - Match ID: 1075986 [13_venue_dismissal_detail-R005]\n\n6. **Dismissal: Caught**\n   - Batter: Shahid Afridi\n   - Bowler: SR Watson\n   - Venue: Dubai International Cricket Stadium\n   - Match ID: 1075986 [13_venue_dismissal_detail-R006]\n\n7. **Dismissal: Caught**\n   - Batter: Haris Sohail\n   - Bowler: SR Watson\n   - Venue: Dubai International Cricket Stadium\n   - Match ID: 1075986 [13_venue_dismissal_detail-R007]\n\n8. **Dismissal: Caught**\n   - Batter: Iftikhar Ahmed\n   - Bowler: Mohammad Sami\n   - Venue: Dubai International Cricket Stadium\n   - Match ID: 1075986 [13_venue_dismissal_detail-R008]\n\n9. **Dismissal: Caught**\n   - Batter: Hasan Ali\n   - Bowler: SR Watson\n   - Venue: Dubai International Cricket Stadium\n   - Match ID: 1075986 [13_venue_dismissal_detail-R009]\n\n10. **Dismissal: Caught**\n    - Batter: BJ Haddin\n    - Bowler: CJ Jordan\n    - Venue: Dubai International Cricket Stadium\n    - Match ID: 1075986 [13_venue_dismissal_detail-R010]\n\n11. **Dismissal: Caught**\n    - Batter: DR Smith\n    - Bowler: Junaid Khan\n    - Venue: Dubai International Cricket Stadium\n    - Match ID: 1075986 [13_venue_dismissal_detail-R011]\n\n12. **Dismissal: LBW**\n    - Batter: Sharjeel Khan\n    - Bowler: Hasan Ali\n    - Venue: Dubai International Cricket Stadium\n    - Match ID: 1075986 [13_venue_dismissal_detail-R012]",
+    "grounded_citations_valid": true,
+    "retrieval_truncated": true,
+    "llm_only_correct": false,
+    "grounded_correct": true,
+    "unsupported_claims": "Baseline is generic/out-of-scope; grounded factual claims are supported. Citation validity is tracked separately.",
+    "review_notes": "Grounded answer reproduces twelve displayed dismissal records that match the corresponding answer-key rows; the source query export is capped at 500 rows, so the answer is partial. Baseline only describes the concept and supplies no corpus records.",
+    "llm_only_unsupported_claims": true,
+    "grounded_unsupported_claims": false,
+    "grounded_cited_answer_rows": 12,
+    "answer_key_rows": 500,
+    "grounded_answer_coverage": 0.024
+  },
+  {
+    "run_timestamp_utc": "2026-11-29T14:57:29.281206+00:00",
+    "model": "gpt-4o-mini",
+    "cq_id": "CQ10",
+    "question": "What is the average first-innings score at each venue?",
+    "query_name": "10_first_innings_score_by_venue",
+    "expected_answer_rows": [
+      {
+        "venueName": "Rawalpindi Cricket Stadium",
+        "averageScore": "194.3333333333333333333333333",
+        "matches": "36"
+      },
+      {
+        "venueName": "Gaddafi Stadium, Lahore",
+        "averageScore": "176.2209302325581395348837209",
+        "matches": "86"
+      },
+      {
+        "venueName": "National Bank Cricket Arena, Karachi",
+        "averageScore": "175.1063829787234042553191489",
+        "matches": "47"
+      },
+      {
+        "venueName": "National Stadium, Karachi",
+        "averageScore": "172",
+        "matches": "50"
+      },
+      {
+        "venueName": "Multan Cricket Stadium",
+        "averageScore": "171.6875",
+        "matches": "16"
+      },
+      {
+        "venueName": "Sheikh Zayed Stadium, Abu Dhabi",
+        "averageScore": "167.2916666666666666666666667",
+        "matches": "24"
+      },
+      {
+        "venueName": "Sharjah Cricket Stadium",
+        "averageScore": "150.2368421052631578947368421",
+        "matches": "38"
+      },
+      {
+        "venueName": "Dubai International Cricket Stadium",
+        "averageScore": "148.8166666666666666666666667",
+        "matches": "60"
+      }
+    ],
+    "route": "10_first_innings_score_by_venue",
+    "evidence_ids": [
+      "10_first_innings_score_by_venue-R001",
+      "10_first_innings_score_by_venue-R002",
+      "10_first_innings_score_by_venue-R003",
+      "10_first_innings_score_by_venue-R004",
+      "10_first_innings_score_by_venue-R005",
+      "10_first_innings_score_by_venue-R006",
+      "10_first_innings_score_by_venue-R007",
+      "10_first_innings_score_by_venue-R008"
+    ],
+    "evidence_available": true,
+    "baseline_answer": "The average first-innings score varies by venue and can change over time due to pitch conditions and other factors. Generally, you can find this information on cricket statistics websites or databases that track match data. For specific venues, it's best to check recent match statistics for the most accurate averages.",
+    "grounded_answer": "The average first-innings scores at various venues are as follows:\n\n1. **Rawalpindi Cricket Stadium**: 194.33 [10_first_innings_score_by_venue-R001]\n2. **Gaddafi Stadium, Lahore**: 176.22 [10_first_innings_score_by_venue-R002]\n3. **National Bank Cricket Arena, Karachi**: 175.11 [10_first_innings_score_by_venue-R003]\n4. **National Stadium, Karachi**: 172.00 [10_first_innings_score_by_venue-R004]\n5. **Multan Cricket Stadium**: 171.69 [10_first_innings_score_by_venue-R005]\n6. **Sheikh Zayed Stadium, Abu Dhabi**: 167.29 [10_first_innings_score_by_venue-R006]\n7. **Sharjah Cricket Stadium**: 150.24 [10_first_innings_score_by_venue-R007]\n8. **Dubai International Cricket Stadium**: 148.82 [10_first_innings_score_by_venue-R008]",
+    "grounded_citations_valid": true,
+    "retrieval_truncated": false,
+    "llm_only_correct": false,
+    "grounded_correct": true,
+    "unsupported_claims": "Baseline is generic/out-of-scope; grounded factual claims are supported. Citation validity is tracked separately.",
+    "review_notes": "Grounded answer gives all eight venue averages, rounded to two decimals, with matching rank order. Baseline does not provide data.",
+    "llm_only_unsupported_claims": true,
+    "grounded_unsupported_claims": false,
+    "grounded_cited_answer_rows": 8,
+    "answer_key_rows": 8,
+    "grounded_answer_coverage": 1.0
+  }
+]

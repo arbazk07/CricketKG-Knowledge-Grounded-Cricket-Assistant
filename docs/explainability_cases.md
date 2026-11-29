@@ -234,3 +234,16 @@ These cases are generated from the executed and oracle-checked multi-hop outputs
 - Source match IDs: 1168843
 - Delivery URIs: http://example.org/cricketkg#delivery_1168843_2_19_1, http://example.org/cricketkg#delivery_1168843_2_7_4
 
+### Event-specific dismissal provenance
+
+This separate structured path uses match 1075988 and follows the dismissal’s own delivery.
+Dismissed by: **Hasan Ali**
+
+  1. `http://example.org/cricketkg#player_babar_azam` — `http://example.org/cricketkg#dismissedPlayer` → `http://example.org/cricketkg#dismissal_1075988_1_2_3_1` (`explicit`)
+  2. `http://example.org/cricketkg#dismissal_1075988_1_2_3_1` — `http://example.org/cricketkg#hasDismissal` → `http://example.org/cricketkg#delivery_1075988_1_2_3` (`explicit`)
+  3. `http://example.org/cricketkg#delivery_1075988_1_2_3` — `http://example.org/cricketkg#hasDelivery` → `http://example.org/cricketkg#over_1075988_1_2` (`explicit`)
+  4. `http://example.org/cricketkg#over_1075988_1_2` — `http://example.org/cricketkg#hasOver` → `http://example.org/cricketkg#innings_1075988_1` (`explicit`)
+  5. `http://example.org/cricketkg#innings_1075988_1` — `http://example.org/cricketkg#hasInnings` → `http://example.org/cricketkg#match_1075988` (`explicit`)
+  6. `http://example.org/cricketkg#match_1075988` — `http://example.org/cricketkg#playedAtVenue` → `http://example.org/cricketkg#venue_dubai_international_cricket_stadium` (`explicit`)
+- Dismissal delivery URI: http://example.org/cricketkg#delivery_1075988_1_2_3
+

@@ -30,7 +30,9 @@ def expected_rows(query_name):
 
 OUTPUT_FIELDS=['run_timestamp_utc','model','cq_id','question','query_name','expected_answer_rows','route',
     'evidence_available','evidence_ids','baseline_answer','grounded_answer','grounded_citations_valid',
-    'retrieval_truncated','llm_only_correct','grounded_correct','unsupported_claims','review_notes']
+    'retrieval_truncated','llm_only_correct','grounded_correct','unsupported_claims',
+    'llm_only_unsupported_claims','grounded_unsupported_claims','grounded_cited_answer_rows',
+    'answer_key_rows','grounded_answer_coverage','review_notes']
 
 def write_outputs(records, out, stem):
     out.mkdir(parents=True,exist_ok=True)
@@ -77,7 +79,9 @@ def main():
             'evidence_available':evidence['evidence_available'],'baseline_answer':baseline_answer,
             'grounded_answer':grounded,'grounded_citations_valid':bool(cited) and cited.issubset(allowed_ids),
             'retrieval_truncated':evidence.get('truncated',False),'llm_only_correct':None,'grounded_correct':None,
-            'unsupported_claims':'','review_notes':'Pending human review against expected_answer_rows.'})
+            'unsupported_claims':'','llm_only_unsupported_claims':None,'grounded_unsupported_claims':None,
+            'grounded_cited_answer_rows':None,'answer_key_rows':None,'grounded_answer_coverage':None,
+            'review_notes':'Pending human review against expected_answer_rows.'})
         print(f"{number}/{len(CASES)} complete ({len(evidence.get('evidence',[]))} evidence items)",flush=True)
         write_outputs(records,ROOT/'reasoning'/'evaluation','grounded_llm_comparison.partial')
     out=ROOT/'reasoning'/'evaluation'; out.mkdir(parents=True,exist_ok=True)
