@@ -175,7 +175,7 @@ def main():
     heading(doc,'Executive Summary')
     p(doc,'CricketKG turns ball-by-ball Pakistan Super League records into an RDF knowledge graph that can answer statistical, rule-based, and relational questions. This report consolidates the verified Iteration 1 foundation and the Iteration 2 work completed in the repository. It documents the memory-bounded rebuild, two explicit-threshold inference rules, a bounded multi-hop path reasoner, a query-time evidence retriever, and a Streamlit assistant that refuses to call an LLM when retrieval returns no evidence.')
     p(doc,'The local regression verified 357 match files, 83,799 deliveries, 1,086,248 A-Box statements, a 118-triple ontology with 19 declared classes, 1,155 derived triples, and exact row equivalence for all fourteen original query exports. Five path-reasoning examples cover two through seven hops; 3,008 output paths passed edge and source-reference checks. These are reproducible local results. Selected GraphDB screenshots evidence selected Q11-Q13 checks and a visual graph, not a full GraphDB run of all fourteen queries.')
-    p(doc,'The paired evaluation was completed with gpt-4o-mini on the original ten competency questions. Manual review against stored query results found the grounded responses factually correct on all ten questions; the question-only baseline answered none of the corpus-specific questions correctly. Nine grounded responses passed evidence-ID validation. One answer had the correct totals but invalid citation IDs. The fixed question set and manual review limit these results; they are not a general benchmark.')
+    p(doc,'The paired evaluation was completed with gpt-4o-mini on the original ten competency questions. A project-side answer-key review found the grounded responses factually correct on all ten questions; the question-only baseline answered none of the corpus-specific questions correctly. Nine grounded responses passed evidence-ID validation. One answer had the correct totals but invalid citation IDs. The fixed question set and single-reviewer process limit these results; they are not a general benchmark.')
     heading(doc,'Project at a Glance',2)
     table(doc,['Area','Verified status'],[
         ('Source data','357 Cricsheet PSL match JSON files; 83,799 delivery records'),
@@ -184,7 +184,7 @@ def main():
         ('SPARQL','14 query files; all 14 result CSVs re-executed and row-equivalent'),
         ('Modern reasoning','Predicate-constrained simple paths; five examples; all 3,008 saved paths validated'),
         ('Assistant','Streamlit retrieval and evidence UI; citation-ID checks; no-evidence abstention'),
-        ('Paired LLM comparison','gpt-4o-mini: 0/10 baseline and 10/10 grounded factually correct; 9/10 citations valid; manual review'),
+        ('Paired LLM comparison','gpt-4o-mini: 0/10 baseline and 10/10 grounded factually correct; 9/10 citations valid; one project-side review'),
     ],[1.55,4.9],8.5)
 
     heading(doc,'1. Problem and Domain Scope')
@@ -267,7 +267,7 @@ def main():
     p(doc,'Natural-language routing is intentionally narrow and deterministic. The router covers mapped CQ patterns, and entity matching prioritizes players, teams, and venues. It does not support arbitrary cricket language, robust aliases, or every aggregation intent. Some path outputs are capped for context size. The UI displays truncation where applicable; answers drawn from a capped subset may not be complete. These limits should be stated in a demonstration.')
 
     heading(doc,'8. LLM-Only Versus KG-Grounded Evaluation')
-    p(doc,'The paired runner used the same model, temperature (0.0), and output limit (700 tokens) for each question-only and question-plus-evidence call. It saved the complete raw answer, evidence IDs, retrieval route, expected answer rows, run timestamp, and citation validation result. The project author then manually reviewed each output against the local query answer rows using the rubric in the accompanying review file.')
+    p(doc,'The paired runner used the same model, temperature (0.0), and output limit (700 tokens) for each question-only and question-plus-evidence call. It saved the complete raw answer, evidence IDs, retrieval route, expected answer rows, run timestamp, and citation validation result. The coding assistant compared each output with the local query answer rows using the rubric in the accompanying review file; team members have not independently confirmed those labels.')
     status=doc.add_table(rows=1,cols=1); c=status.cell(0,0); shade(c,'EEEEEE'); set_cell_margins(c,160,170,160,170); c.text=''
     set_font(c.paragraphs[0].add_run('PAIRED RUN COMPLETED  |  gpt-4o-mini  |  29 NOVEMBER 2026'),size=10,bold=True,color='333333')
     table(doc,['Measure','Observed result','Interpretation'],[
@@ -277,7 +277,7 @@ def main():
         ('Valid cited rows / answer-key rows','72 / 619 (11.6%)','Coverage is partial; CQ9’s source export is capped at 500 rows.'),
         ('Unsupported-claim review flags','Baseline 10 / 10; grounded 0 / 10','No unsupported dataset values were identified in grounded outputs. The CQ7 citation mismatch is tracked separately.'),
     ],[1.75,1.35,3.2],8)
-    p(doc,'The manual rubric counts an accurate top-ranked subset as factually correct and scores omitted answer rows separately. This distinction matters: CQ3-CQ5, CQ8, and CQ9 are accurate but incomplete; CQ9’s source export is capped at 500 rows. The 10/10 grounded score therefore measures agreement of stated values, not exhaustive answer coverage. It is a small fixed question set reviewed by one project author, not an independent benchmark or a general claim about model performance. Full raw outputs and the per-question rubric are in `reasoning/evaluation/grounded_llm_comparison.json`, `grounded_llm_comparison_reviewed.json`, and `grounded_llm_comparison_review.md`.')
+    p(doc,'The rubric counts an accurate top-ranked subset as factually correct and scores omitted answer rows separately. This distinction matters: CQ3-CQ5, CQ8, and CQ9 are accurate but incomplete; CQ9’s source export is capped at 500 rows. The 10/10 grounded score therefore measures agreement of stated values, not exhaustive answer coverage. The fixed question set was checked by the coding assistant and has not received independent teammate review; it is not a general benchmark or a claim about model performance. Full raw outputs and the per-question rubric are in `reasoning/evaluation/grounded_llm_comparison.json`, `grounded_llm_comparison_reviewed.json`, and `grounded_llm_comparison_review.md`.')
     heading(doc,'Observed grounded answer examples',2)
     llm_by_id={row['cq_id']:row for row in llm_review}
     for cq_id,label in [('CQ1','Venue counts'),('CQ6','Rule-inferred specialists'),('CQ9','Event-level dismissal records')]:
@@ -330,7 +330,7 @@ def main():
         'Record and upload the 3-5 minute demonstration video; no video URL is claimed yet.',
         'Run the clean-clone audit on the final pushed commit.',
     ]: bullet(doc,item,number=True)
-    p(doc,'The live paired evaluation, manual review, report, and demo run sheet are complete. Collaborator details and video delivery still require course-team actions. No contribution attribution, collaborator invitation, or video link is invented.')
+    p(doc,'The live paired evaluation, project-side answer-key check, report, and demo run sheet are complete. Independent teammate confirmation of the answer labels, collaborator details, and video delivery still require course-team actions. No contribution attribution, collaborator invitation, or video link is invented.')
 
     heading(doc,'References')
     refs=[
@@ -348,7 +348,7 @@ def main():
     for ref in refs:
         para=doc.add_paragraph(); para.paragraph_format.left_indent=Inches(.18); para.paragraph_format.first_line_indent=Inches(-.18); para.paragraph_format.space_after=Pt(4); set_font(para.add_run(ref),size=8.7)
     heading(doc,'Appendix A  Live Demo Run Sheet')
-    p(doc,'A four-minute script and submission checklist are provided in `Report/demonstration_script.md`. The script distinguishes verified retrieval and reasoning behavior from the measured but manually reviewed LLM comparison.')
+    p(doc,'A four-minute script and submission checklist are provided in `Report/demonstration_script.md`. The script distinguishes verified retrieval and reasoning behavior from the measured LLM comparison and its single-reviewer limitation.')
 
     doc.save(OUT)
     print(f'Wrote {OUT}')

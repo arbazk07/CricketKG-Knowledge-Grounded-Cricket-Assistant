@@ -20,7 +20,7 @@ When retrieval finds no evidence, answer generation raises `NoEvidenceError` bef
 
 ## Planned comparison
 
-`reasoning/evaluation/run_grounded_llm_comparison.py` defines ten original competency questions and supports paired calls to the same configured provider and model: (a) question-only baseline, and (b) retrieved evidence plus question. It records raw answers, retrieved evidence IDs, and grounded citation validity as JSON/CSV. It does not invent results when the API is unavailable. The saved OpenAI run contains genuine API responses; the accompanying manual review distinguishes fact agreement from result completeness, citation validation, and unsupported claims. Unit tests use a fake client only to test gating and citation validation, not to claim model performance.
+`reasoning/evaluation/run_grounded_llm_comparison.py` defines ten original competency questions and supports paired calls to the same configured provider and model: (a) question-only baseline, and (b) retrieved evidence plus question. It records raw answers, retrieved evidence IDs, and grounded citation validity as JSON/CSV. It does not invent results when the API is unavailable. The saved OpenAI run contains genuine API responses; the accompanying coding-assistant answer-key review distinguishes fact agreement from result completeness, citation validation, and unsupported claims. These labels have not been independently confirmed by a teammate. Unit tests use a fake client only to test gating and citation validation, not to claim model performance.
 
 ## Sources
 

@@ -1,4 +1,4 @@
-# Human review: paired OpenAI run
+# Answer-key review: paired OpenAI run
 
 - Model: `gpt-4o-mini`
 - Run timestamp (UTC): `2026-11-29T14:57:29.281206+00:00`
@@ -8,7 +8,7 @@
 
 A response is **factually correct** when its stated corpus-specific values agree with the stored query answer rows. Accurate top-ranked subsets count as correct even when they omit lower-ranked rows; omissions are captured separately by answer-row coverage. A baseline that does not answer from the specified corpus is incorrect for this task. Unsupported-claim review flags claims that are outside the answer key or lack support in supplied context. Citation validity is measured independently against the evidence IDs actually supplied to the model.
 
-This is a manual review by the project author, not an independent or blinded annotation study. The ten-question sample is the original CQ1-CQ10 set, not a random benchmark.
+These labels were prepared by the coding assistant by comparing saved responses with the local query answer rows. They are not independent human annotations; the project team should confirm the labels before course submission. The ten-question sample is the original CQ1-CQ10 set, not a random benchmark.
 
 ## Results
 

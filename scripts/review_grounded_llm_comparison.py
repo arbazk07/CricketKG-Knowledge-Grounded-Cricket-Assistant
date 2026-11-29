@@ -1,4 +1,4 @@
-"""Apply the documented human review rubric to one saved paired model run."""
+"""Apply the documented answer-key review to one saved paired model run."""
 from __future__ import annotations
 
 import json
@@ -72,12 +72,12 @@ def main() -> None:
     coverage = sum(row["grounded_cited_answer_rows"] for row in records)
     expected = sum(row["answer_key_rows"] for row in records)
     lines = [
-        "# Human review: paired OpenAI run", "",
+        "# Answer-key review: paired OpenAI run", "",
         f"- Model: `{records[0]['model']}`", f"- Run timestamp (UTC): `{records[0]['run_timestamp_utc']}`",
         f"- Review date: {date.today().isoformat()}", "",
         "## Rubric", "",
         "A response is **factually correct** when its stated corpus-specific values agree with the stored query answer rows. Accurate top-ranked subsets count as correct even when they omit lower-ranked rows; omissions are captured separately by answer-row coverage. A baseline that does not answer from the specified corpus is incorrect for this task. Unsupported-claim review flags claims that are outside the answer key or lack support in supplied context. Citation validity is measured independently against the evidence IDs actually supplied to the model.", "",
-        "This is a manual review by the project author, not an independent or blinded annotation study. The ten-question sample is the original CQ1-CQ10 set, not a random benchmark.", "",
+        "These labels were prepared by the coding assistant by comparing saved responses with the local query answer rows. They are not independent human annotations; the project team should confirm the labels before course submission. The ten-question sample is the original CQ1-CQ10 set, not a random benchmark.", "",
         "## Results", "",
         f"- LLM-only factual correctness: **{baseline_correct}/10 ({baseline_correct*10}%)**.",
         f"- KG-grounded factual correctness: **{grounded_correct}/10 ({grounded_correct*10}%)**.",
