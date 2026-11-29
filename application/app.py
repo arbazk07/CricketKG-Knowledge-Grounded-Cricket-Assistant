@@ -155,13 +155,14 @@ def path_svg(path: dict[str, Any]) -> str:
         if i < len(edges):
             edge = edges[i]
             ey = y + box_h + gap
+            label_y = y + box_h + gap / 2
             parts.append(f'<line x1="{width/2}" y1="{y + box_h + 2}" x2="{width/2}" y2="{ey - 3}" stroke="#7e9580" stroke-width="2" marker-end="url(#arrow)"/>')
             predicate = edge.get("predicate", "").split("#")[-1]
             predicate = re.sub(r"(?<!^)(?=[A-Z])", " ", predicate)
             direction = "inverse" if edge.get("direction") == "inverse" else "forward"
             label_text = html.escape(f"{direction} · {predicate}")
-            parts.append(f'<rect x="330" y="{ey - 13}" width="260" height="25" rx="12" fill="#f3f2ec"/>')
-            parts.append(f'<text x="460" y="{ey + 4}" text-anchor="middle" fill="#55705c" font-family="Arial,sans-serif" font-size="12" font-weight="600">{label_text}</text>')
+            parts.append(f'<rect x="545" y="{label_y - 12}" width="280" height="24" rx="12" fill="#f3f2ec"/>')
+            parts.append(f'<text x="685" y="{label_y + 4}" text-anchor="middle" fill="#55705c" font-family="Arial,sans-serif" font-size="12" font-weight="600">{label_text}</text>')
     parts.append("</svg>")
     return "".join(parts)
 

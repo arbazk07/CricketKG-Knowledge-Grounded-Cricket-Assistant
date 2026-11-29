@@ -95,6 +95,18 @@ python -m streamlit run application/app.py
 
 The project site has six views: an overview dashboard, a graph path explorer, a reasoning lab, a rulebook with source proofs, the evidence-grounded assistant, and the paired evaluation. The overview charts read the saved SPARQL outputs; the path and inference pages use the saved graph evaluation records. The assistant displays the selected retrieval route, answer, evidence, and provenance. An API key is needed to generate natural-language answers; graph retrieval and evidence inspection can be run without one.
 
+## Deploy for free
+
+The Streamlit site can be hosted on [Streamlit Community Cloud](https://share.streamlit.io/). Connect the GitHub repository, select the `master` branch and use `application/app.py` as the app file. In Advanced settings, select Python 3.12 and add these values in the Secrets field, replacing the API key placeholder with your own key:
+
+```toml
+LLM_PROVIDER = "openai"
+LLM_MODEL = "gpt-4o-mini"
+OPENAI_API_KEY = "your_key_here"
+```
+
+Keep the actual key in Community Cloud's secrets settings; do not add it to GitHub. Community Cloud hosting is free, but OpenAI API usage is billed separately to the configured account. Apps without traffic may sleep until a visitor opens them again. See the [Community Cloud deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) and [secrets guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/secrets-management).
+
 ## Run the evaluation and validation
 
 ```powershell
