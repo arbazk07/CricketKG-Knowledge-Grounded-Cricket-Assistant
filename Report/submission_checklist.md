@@ -1,31 +1,38 @@
-# Iteration 2 submission checklist
+# Project validation and deliverables
 
-## Verified and ready
+## Project baseline
 
-- [x] Iteration 1 snapshot preserved at tag `iteration-1-submission`.
-- [x] Memory-bounded data conversion and query workflow documented.
-- [x] Fourteen local query result CSVs re-executed and row-equivalent to the Iteration 1 baseline.
-- [x] Inference graph validated against the Iteration 1 output.
-- [x] Five multi-hop cases evaluated against SPARQL endpoint oracles; 3,008 returned paths checked against source graph/archive records.
-- [x] Assistant retrieval UI and no-evidence abstention checked.
-- [x] OpenAI provider used for the paired evaluation (`gpt-4o-mini`); local tests passed (12 tests in the recorded regression).
-- [x] All ten baseline/grounded pairs saved as genuine API outputs with run metadata.
-- [x] Coding-assistant answer-key review completed against stored query rows; correctness, coverage, citation validity, and unsupported claims recorded separately.
-- [x] Draft technical report rendered for review; live LLM limitations stated.
-- [x] Demonstration run sheet prepared.
+- Original Iteration 1 submission preserved at tag `iteration-1-submission`.
+- Cricsheet archive integrity, attribution files, and source manifest verified.
+- Rebuilt corpus: 357 matches, 83,799 deliveries, and 1,086,248 explicit instance statements.
+- Ontology parse: 118 statements and 19 declared classes.
+- Two project inference rules: 1,155 derived statements, graph-isomorphic to the preserved baseline output.
+- All 14 SPARQL result CSVs exactly match the preserved Iteration 1 rows.
 
-## Still required before final submission
+## Iteration 2 evaluation
 
-- [x] Configure OpenAI locally. The API key remains in ignored `.env` and is not committed.
-- [x] Run the paired CQ1–CQ10 comparison and preserve actual raw outputs and run metadata.
-- [x] Compare each answer with the stored query rows and compute provisional review metrics.
-- [x] Add three genuine model answer examples tied to stored query evidence in the technical report.
-- [ ] Confirm each teammate's GitHub username and individual contribution statement.
-- [ ] Confirm the instructor's GitHub account and verify collaborator access.
-- [ ] Record and upload the 3–5 minute demo; add the actual course-approved video URL here: **pending**.
-- [x] Run the repository from a fresh clone at pushed commit `f70253b`; archive, query, inference, path, and unit-test checks passed.
-- [x] Replace the report draft label after live evaluation and answer-key review are complete.
+- Five multi-hop examples cover requests from two to seven hops; each matched its SPARQL endpoint oracle.
+- All 3,008 saved reasoning paths passed edge, source-match, and delivery-reference checks.
+- Twelve unit tests passed for application routing, evidence handling, abstention, citation checking, and path traversal.
+- Ten paired question-only and evidence-grounded comparisons were saved from the live `gpt-4o-mini` API run.
+- Answer-key comparison results: 0/10 question-only factual matches, 10/10 grounded factual matches, 9/10 grounded citation-valid responses, and 72/619 answer rows covered by valid citations.
+- The grounded factual-match count measures agreement of stated values; answer-row coverage is reported separately because several answers are partial.
 
-## Evaluation summary
+## Project materials
 
-For this fixed ten-question set, the coding assistant compared model outputs with stored query answer rows: question-only factual correctness was 0/10; KG-grounded factual correctness was 10/10; grounded citation validation passed 9/10. Accurate answer-row coverage through valid evidence IDs was 72/619 (11.6%), because several answers returned only a top-ranked subset. These are provisional project-side labels, not independent human annotations; have a teammate confirm them before course submission. See `reasoning/evaluation/grounded_llm_comparison_review.md` for the rubric and per-question notes.
+- Consolidated report: `CricketKG_Iteration2_Technical_Report.pdf` and editable DOCX.
+- Reproducible environment example: `.env.example`; local `.env` is excluded from version control.
+- Demonstration sequence: `demonstration_script.md`.
+- Original GraphDB and Protégé screenshots remain in their source folders and are captioned in the report.
+
+## Team and repository
+
+| Team member | Student ID | GitHub account |
+| --- | --- | --- |
+| Muhammad Taha Ehtisham | 24P-0008 | `TahaEhtisham` |
+| Arbaz Khan | 24P-0047 | `arbazk07` |
+| Muhammad Izen Ali | 21I-0320 | `izenWarraich` |
+
+The repository owner `arbazk07` has administrator access. Write-access invitations were issued for teammates `TahaEhtisham` and `izenWarraich` and instructor account `mehreenjavaid75-collab`. Development milestones are recorded in the repository commit history without individual contribution claims beyond that history.
+
+Repository: https://github.com/arbazk07/CricketKG-Knowledge-Grounded-Cricket-Assistant

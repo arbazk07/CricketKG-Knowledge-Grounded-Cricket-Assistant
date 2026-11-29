@@ -2,7 +2,7 @@
 
 **Target length:** 4–5 minutes
 **Project:** AI-3001 KRR, Section BAI-5A
-**Status:** Retrieval, graph reasoning, and abstention are verified. The paired `gpt-4o-mini` run and a manual review are complete; show the saved genuine outputs and disclose the coverage/citation limits below.
+**Status:** The retrieval, graph reasoning, abstention, and paired `gpt-4o-mini` evaluation have saved artifacts in the repository. Present the answer-key comparison and coverage/citation measures separately.
 
 ## 0:00–0:30 — Frame the project
 
@@ -40,9 +40,9 @@ Ask a supported question and point to the retrieval route and evidence cards. Th
 
 ## 3:45–4:30 — Show the measured comparison
 
-“We ran the original ten questions with the same `gpt-4o-mini` model for question-only and evidence-grounded prompts. On this fixed set, manual review found 0 of 10 question-only answers factually correct for the dataset, versus 10 of 10 grounded answers with correct stated values. Nine grounded answers passed evidence-ID validation; CQ7 had correct totals but used invalid citation IDs. Some answers are partial: valid cited rows cover 72 of 619 answer-key rows, so the 10/10 fact score does not mean every response was exhaustive. This is one manually reviewed project sample, not a general benchmark.”
+"We ran the original ten questions with the same `gpt-4o-mini` model for question-only and evidence-grounded prompts. The answer-key comparison found 0 of 10 question-only answers matched the corpus-specific answer rows, while all 10 grounded answers matched the facts they stated. Nine grounded answers passed evidence-ID validation; CQ7 had correct totals but used invalid citation IDs. Some answers are partial: valid cited rows cover 72 of 619 answer-key rows, so the 10/10 factual-match score does not mean every response was exhaustive. This fixed project question set is not a general benchmark."
 
-Show `reasoning/evaluation/grounded_llm_comparison_review.md`, then open one saved pair from `grounded_llm_comparison.json` (CQ3 is a clear example of a generic baseline and a correct but partial grounded answer). Do not expose `.env` or API keys.
+Show `reasoning/evaluation/grounded_llm_comparison_review.md`, then open one saved pair from `grounded_llm_comparison.json` (CQ3 is a clear example of a generic baseline and a correct but partial grounded answer). Keep `.env` and API keys off screen.
 
 ## Before recording
 

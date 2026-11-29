@@ -1,6 +1,6 @@
 # Explainability case studies
 
-These cases are generated from the executed and oracle-checked multi-hop outputs. They report graph answers and paths only. The LLM answer field remains pending until the paired evaluation is run with a real configured model; no generated prose is fabricated.
+These cases are generated from the executed and oracle-checked multi-hop outputs. They report graph answers and paths. Paired LLM responses are preserved separately in `reasoning/evaluation/grounded_llm_comparison.json` and linked to the original competency questions in the evaluation review.
 
 ## MH-01 — Which venues hosted Karachi Kings matches?
 
@@ -10,7 +10,7 @@ These cases are generated from the executed and oracle-checked multi-hop outputs
 - Oracle endpoint precision/recall: 1.000/1.000
 - Knowledge type: The connecting relation is derived by traversing explicit graph facts; no new fact is asserted.
 - Evidence: Every path edge is an explicit RDF triple. Source match IDs and delivery URIs are included when present.
-- LLM-generated answer: **pending real model evaluation**
+- LLM evaluation: paired responses are reported in the CQ evaluation artifacts; this case presents graph path evidence.
 
 ### Supporting path to Dubai International Cricket Stadium
 
@@ -76,7 +76,7 @@ These cases are generated from the executed and oracle-checked multi-hop outputs
 - Oracle endpoint precision/recall: 1.000/1.000
 - Knowledge type: The connecting relation is derived by traversing explicit graph facts; no new fact is asserted.
 - Evidence: Every path edge is an explicit RDF triple. Source match IDs and delivery URIs are included when present.
-- LLM-generated answer: **pending real model evaluation**
+- LLM evaluation: paired responses are reported in the CQ evaluation artifacts; this case presents graph path evidence.
 
 ### Supporting path to Islamabad United
 
@@ -128,7 +128,7 @@ These cases are generated from the executed and oracle-checked multi-hop outputs
 - Oracle endpoint precision/recall: 1.000/1.000
 - Knowledge type: The connecting relation is derived by traversing explicit graph facts; no new fact is asserted.
 - Evidence: Every path edge is an explicit RDF triple. Source match IDs and delivery URIs are included when present.
-- LLM-generated answer: **pending real model evaluation**
+- LLM evaluation: paired responses are reported in the CQ evaluation artifacts; this case presents graph path evidence.
 
 ### Supporting path to Dubai International Cricket Stadium
 
