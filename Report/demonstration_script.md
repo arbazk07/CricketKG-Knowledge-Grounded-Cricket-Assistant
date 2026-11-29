@@ -4,31 +4,25 @@
 **Project:** AI-3001 KRR, Section BAI-5A
 **Status:** The retrieval, graph reasoning, abstention, and paired `gpt-4o-mini` evaluation have saved artifacts in the repository. Present the answer-key comparison and coverage/citation measures separately.
 
-## 0:00–0:30 — Frame the project
+## 0:00–0:35 — Frame the project
 
 “CricketKG converts Pakistan Super League ball-by-ball records into an RDF knowledge graph. It combines SPARQL, explicit rule-based inference, bounded multi-hop path search, and a retrieval interface that shows its evidence. The current corpus contains 357 matches and 83,799 deliveries.”
 
-Show the dataset overview chart and briefly identify the entities/relations in the Protégé classes screenshot.
+Open the CricketKG site and show the overview metrics and the venue, phase, season, and batting charts. Briefly identify the entities and relations in the Protégé class hierarchy.
 
-## 0:30–1:15 — Show an auditable SPARQL result
+## 0:35–1:15 — Show an auditable SPARQL result
 
 Open the selected GraphDB verification screenshot for Query 13. Explain that it demonstrates the query and a returned result view capped at 500 rows. State that the saved local query runner produced all fourteen CSV outputs and they matched the Iteration 1 baseline; this screenshot is one selected GraphDB verification, not evidence of fourteen separate GraphDB runs.
 
-## 1:15–2:15 — Demonstrate KG traversal
+## 1:15–2:10 — Demonstrate KG traversal
 
-From the project root, run:
+Open **Graph explorer** and select the Babar Azam dismissal case. Show the full route from player through dismissal event, delivery, over, innings, match, and venue. Explain that each edge exists in the RDF graph; the relation across the path is derived by traversal. The Reasoning lab summarizes the five oracle-checked requests and all 3,008 source-validated paths.
 
-```powershell
-python -m reasoning.evaluation.run_multihop_examples
-```
+## 2:10–2:50 — Explain one rule-inferred fact
 
-Show an example route and its explicit predicates, source match ID, and delivery provenance. Explain that each edge exists in the RDF graph; the relation across the path is derived by traversal. Five requests spanning two to seven hops were compared with SPARQL endpoint oracles. All 3,008 stored paths passed source-edge and URI checks.
+Open **Rulebook** and show the death-over specialist table and a supporting player, delivery, match, and threshold record. Describe the threshold as a CricketKG project heuristic for the included archive.
 
-## 2:15–3:00 — Explain one rule-inferred fact
-
-Show a materialized inference record and the rule/threshold that produced it. Describe it as a CricketKG project heuristic based on the included dataset, not an official cricket classification. Show the supporting player, delivery, match, and threshold evidence.
-
-## 3:00–3:45 — Show the evidence interface and abstention
+## 2:50–3:40 — Show the evidence interface and abstention
 
 Run:
 
@@ -38,7 +32,7 @@ python -m streamlit run application/app.py
 
 Ask a supported question and point to the retrieval route and evidence cards. Then ask: “What will Babar Azam score in the next PSL final?” The verified behavior is zero evidence and a no-answer notice. This demonstrates that the assistant does not fabricate future performance from historical records.
 
-## 3:45–4:30 — Show the measured comparison
+## 3:40–4:30 — Show the measured comparison
 
 "We ran the original ten questions with the same `gpt-4o-mini` model for question-only and evidence-grounded prompts. The answer-key comparison found 0 of 10 question-only answers matched the corpus-specific answer rows, while all 10 grounded answers matched the facts they stated. Nine grounded answers passed evidence-ID validation; CQ7 had correct totals but used invalid citation IDs. Some answers are partial: valid cited rows cover 72 of 619 answer-key rows, so the 10/10 factual-match score does not mean every response was exhaustive. This fixed project question set is not a general benchmark."
 

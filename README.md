@@ -93,7 +93,7 @@ The converter regenerates the instance graph and ignored match-sized chunks from
 python -m streamlit run application/app.py
 ```
 
-The interface displays the selected route, answer, supporting evidence, and provenance. An API key is needed to generate natural-language answers; graph retrieval and evidence inspection can be run without one.
+The project site has six views: an overview dashboard, a graph path explorer, a reasoning lab, a rulebook with source proofs, the evidence-grounded assistant, and the paired evaluation. The overview charts read the saved SPARQL outputs; the path and inference pages use the saved graph evaluation records. The assistant displays the selected retrieval route, answer, evidence, and provenance. An API key is needed to generate natural-language answers; graph retrieval and evidence inspection can be run without one.
 
 ## Run the evaluation and validation
 
