@@ -23,7 +23,7 @@
 - [ ] Confirm each teammate's GitHub username and individual contribution statement.
 - [ ] Confirm the instructor's GitHub account and verify collaborator access.
 - [ ] Record and upload the 3–5 minute demo; add the actual course-approved video URL here: **pending**.
-- [ ] Run the repository from a fresh clone and update the report's final commit and status.
+- [x] Run the repository from a fresh clone at pushed commit `f70253b`; archive, query, inference, path, and unit-test checks passed.
 - [x] Replace the report draft label after live evaluation and answer-key review are complete.
 
 ## Evaluation summary

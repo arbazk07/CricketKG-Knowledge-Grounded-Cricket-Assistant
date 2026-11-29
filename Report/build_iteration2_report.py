@@ -328,9 +328,8 @@ def main():
     for item in [
         'Confirm teammate usernames, contribution statements, and the instructor GitHub account; verify collaborator access status.',
         'Record and upload the 3-5 minute demonstration video; no video URL is claimed yet.',
-        'Run the clean-clone audit on the final pushed commit.',
     ]: bullet(doc,item,number=True)
-    p(doc,'The live paired evaluation, project-side answer-key check, report, and demo run sheet are complete. Independent teammate confirmation of the answer labels, collaborator details, and video delivery still require course-team actions. No contribution attribution, collaborator invitation, or video link is invented.')
+    p(doc,'The live paired evaluation, project-side answer-key check, report, demo run sheet, and clean-clone audit of pushed commit f70253b are complete. Independent teammate confirmation of the answer labels, collaborator details, and video delivery still require course-team actions. No contribution attribution, collaborator invitation, or video link is invented.')
 
     heading(doc,'References')
     refs=[
