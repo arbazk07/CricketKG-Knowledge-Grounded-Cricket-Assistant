@@ -369,7 +369,7 @@ def main():
     p(doc,'The full Iteration 1 validator passed archive CRC and hash checks, source record counts, ontology parsing, chunk integrity, inference isomorphism, and exact output equivalence for all fourteen query CSVs. The reasoner path validator passed all 3,008 saved paths. Twelve unit tests passed after Gemini provider support was added.')
 
     heading(doc,'10. GitHub History and Team Record')
-    p(doc,'Repository: https://github.com/arbazk07/CricketKG-Knowledge-Grounded-Cricket-Assistant, default branch `master`, repository owner `arbazk07`. The validated implementation snapshot is commit `5480dee`; the original Iteration 1 snapshot is preserved at tag `iteration-1-submission` and initial commit `3c25eb46fdabf901ce882ec940f79bee7ff8e20d`. The milestone table summarizes the committed project history without assigning shared project work to individuals.')
+    p(doc,'Repository: https://github.com/arbazk07/CricketKG-Knowledge-Grounded-Cricket-Assistant, default branch `master`, repository owner `arbazk07`. The final clean-checkout validation covered revision `1fdfa86`; the original Iteration 1 snapshot is preserved at tag `iteration-1-submission` and initial commit `3c25eb46fdabf901ce882ec940f79bee7ff8e20d`. The milestone table summarizes the committed project history without assigning shared project work to individuals.')
     table(doc,['Milestone commit','Work recorded'],[
         ('3c25eb4','Preserved Iteration 1 submission; tag created'),
         ('b39debe','Baseline documentation'),
@@ -383,6 +383,7 @@ def main():
         ('3b547db','Paired LLM comparison and technical report'),
         ('f70253b','Evaluation answer-key provenance'),
         ('5480dee','Clean-clone validation recorded'),
+        ('1fdfa86','Final report, evaluation charts, README, and reproducibility updates'),
     ],[1.15,5.3],8.2)
     heading(doc,'Team roster and repository access',2)
     table(doc,['Team member','Student ID','GitHub account'],[

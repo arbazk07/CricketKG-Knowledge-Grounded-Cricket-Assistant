@@ -14,6 +14,7 @@
 - Five multi-hop examples cover requests from two to seven hops; each matched its SPARQL endpoint oracle.
 - All 3,008 saved reasoning paths passed edge, source-match, and delivery-reference checks.
 - Twelve unit tests passed for application routing, evidence handling, abstention, citation checking, and path traversal.
+- Clean-checkout validation on commit `1fdfa86` passed the full archive, inference, query, path, and dependency checks.
 - Ten paired question-only and evidence-grounded comparisons were saved from the live `gpt-4o-mini` API run.
 - Answer-key comparison results: 0/10 question-only factual matches, 10/10 grounded factual matches, 9/10 grounded citation-valid responses, and 72/619 answer rows covered by valid citations.
 - The grounded factual-match count measures agreement of stated values; answer-row coverage is reported separately because several answers are partial.
