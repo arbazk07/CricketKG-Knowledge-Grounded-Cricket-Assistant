@@ -26,9 +26,18 @@ class GroundedAnswerTests(unittest.TestCase):
     def test_rejects_unknown_citation(self):
         result=generate_answer('Who won?',self.retrieval,FakeClient('Team A won [Q03-R001].'))
         self.assertTrue(result['citations_valid'])
+        grouped_retrieval={**self.retrieval,'evidence':[
+            {'evidence_id':'E0001','kind':'explicit_path'},
+            {'evidence_id':'E0002','kind':'explicit_path'}]}
+        grouped=generate_answer('Which venues?',grouped_retrieval,FakeClient('Dubai [E0001, E0002].'))
+        self.assertTrue(grouped['citations_valid'])
+        self.assertEqual(grouped['cited_evidence_ids'],['E0001','E0002'])
         invalid=generate_answer('Who won?',self.retrieval,FakeClient('Team A won [OTHER].'))
         self.assertFalse(invalid['citations_valid'])
         self.assertEqual(invalid['invalid_evidence_ids'],['OTHER'])
+        mixed=generate_answer('Who won?',self.retrieval,FakeClient('Team A [Q03-R001, OTHER].'))
+        self.assertFalse(mixed['citations_valid'])
+        self.assertEqual(mixed['invalid_evidence_ids'],['OTHER'])
 
     def test_context_is_retrieved_evidence_only(self):
         context=build_context(self.retrieval)

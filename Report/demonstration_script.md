@@ -30,7 +30,7 @@ Run:
 python -m streamlit run application/app.py
 ```
 
-Ask a supported question and point to the retrieval route and evidence cards. Then ask: “What will Babar Azam score in the next PSL final?” The verified behavior is zero evidence and a no-answer notice. This demonstrates that the assistant does not fabricate future performance from historical records.
+Choose the supported dropdown question: “Which PSL venues have the most matches in this dataset?” Point to route `01_matches_by_venue`, the eight evidence records, complete context status, the grounded answer, and the valid citation message. Expand one evidence record and show its query and CSV provenance. Then ask: “What will Babar Azam score in the next PSL final?” The app returns zero evidence and the no-answer notice without calling the model.
 
 ## 3:40–4:30 — Show the measured comparison
 
