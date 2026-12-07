@@ -17,4 +17,4 @@
 | CQ13 | Which match venues and seasons account for the largest share of the dataset? | Multi-hop / aggregation | Match → Venue plus season; Q01 + Q02 |
 | CQ14 | For a dismissal, which venue hosted the match and which bowler dismissed the batter? | Multi-hop, LLM-challenging exact lookup | Match → Innings → Over → Delivery → Dismissal plus Venue; Q13 |
 
-The full `.rq` files are in this folder. Their CSV exports in `results/` were executed against the supplied PSL data. Q12 is inference-dependent and requires loading `Inference/inferred_facts.ttl` along with the instance graph.
+The fourteen original `.rq` files have saved CSV exports in `results/` and are validated against the preserved Iteration 1 regression baseline. Q12 is inference-dependent and requires loading `Inference/inferred_facts.ttl` along with the instance graph. For a corrected live dismissal-detail demonstration, also use `15_credited_dismissals_with_provenance.rq`: it retrieves the dismissed player from the event itself and excludes dismissal kinds that are not credited to a bowler.

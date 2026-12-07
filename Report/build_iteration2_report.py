@@ -154,7 +154,7 @@ def make_evaluation_charts(out_dir):
     fig.tight_layout(); fig.savefig(out_dir/'multihop_evaluation.png',dpi=220,bbox_inches='tight'); plt.close(fig)
 
     fig,ax=plt.subplots(figsize=(8.0,3.2))
-    names=['Ontology T-Box','Derived facts','Explicit instance A-Box']; counts=[118,1155,1086248]
+    names=['Ontology T-Box','Derived facts','Explicit instance A-Box']; counts=[157,1155,1086248]
     bars=ax.barh(names,counts,color=['#B8B8B8','#777777','#383838'],height=.56)
     ax.set_xscale('log'); ax.set_xlabel('RDF statements (log scale)'); ax.grid(axis='x',which='both',color='#E3E3E3',linewidth=.8); ax.set_axisbelow(True); ax.invert_yaxis()
     for bar,n in zip(bars,counts): ax.text(n*1.15,bar.get_y()+bar.get_height()/2,f'{n:,}',va='center',ha='left',fontweight='bold')
@@ -225,13 +225,13 @@ def main():
 
     heading(doc,'Executive Summary')
     p(doc,'CricketKG turns ball-by-ball Pakistan Super League records into an RDF knowledge graph that can answer statistical, rule-based, and relational questions. This report consolidates the verified Iteration 1 foundation and the Iteration 2 work completed in the repository. It documents the memory-bounded rebuild, two explicit-threshold inference rules, a bounded multi-hop path reasoner, a query-time evidence retriever, and a Streamlit assistant that refuses to call an LLM when retrieval returns no evidence.')
-    p(doc,'The local regression verified 357 match files, 83,799 deliveries, 1,086,248 A-Box statements, a 118-triple ontology with 19 declared classes, 1,155 derived triples, and exact row equivalence for all fourteen original query exports. Five path-reasoning examples cover two through seven hops; 3,008 output paths passed edge and source-reference checks. These are reproducible local results. Selected GraphDB screenshots evidence selected Q11-Q13 checks and a visual graph, not a full GraphDB run of all fourteen queries.')
+    p(doc,'The local regression verified 357 match files, 83,799 deliveries, 1,086,248 A-Box statements, a 157-triple ontology with 19 declared classes, 1,155 derived triples, and exact row equivalence for all fourteen original query exports. Five path-reasoning examples cover two through seven hops; 3,008 output paths passed edge and source-reference checks. These are reproducible local results. Selected GraphDB screenshots evidence selected Q11-Q13 checks and a visual graph, not a full GraphDB run of all fourteen queries.')
     p(doc,'The paired evaluation was completed with gpt-4o-mini on the original ten competency questions. An answer-key comparison found the grounded responses factually correct on all ten questions; the question-only baseline matched none of the corpus-specific answer rows. Nine grounded responses passed evidence-ID validation. One answer had the correct totals but invalid citation IDs. The fixed question set defines the scope of these results; they are not a general benchmark.')
     p(doc,'The repository preserves the original Iteration 1 state at tag `iteration-1-submission`. Its milestone history documents the progression from a memory-bounded data pipeline through path reasoning, evidence retrieval, and live model evaluation. The final implementation and reproducibility details are available from the public repository link on the cover record.')
     heading(doc,'Project at a Glance',2)
     table(doc,['Area','Verified status'],[
         ('Source data','357 Cricsheet PSL match JSON files; 83,799 delivery records'),
-        ('Knowledge representation','118 ontology triples; 19 declared classes; 1,086,248 explicit instance statements'),
+        ('Knowledge representation','157 ontology triples; 19 declared classes; 1,086,248 explicit instance statements'),
         ('Symbolic inference','Two project rules; 1,155 materialized facts; reproducible against Iteration 1 tag'),
         ('SPARQL','14 query files; all 14 result CSVs re-executed and row-equivalent'),
         ('Modern reasoning','Predicate-constrained simple paths; five examples; all 3,008 saved paths validated'),
@@ -250,7 +250,7 @@ def main():
         ('Source match records','357','JSON match files in archive'),
         ('Delivery events','83,799','Delivery records independently counted from source JSON'),
         ('A-Box statements','1,086,248','Explicit instance data; generated Turtle line count'),
-        ('Ontology statements','118','Turtle parse count for T-Box/schema file'),
+        ('Ontology statements','157','Turtle parse count for T-Box/schema file'),
         ('Derived statements','1,155','Materialized output of the two project rules'),
     ],[1.45,1.15,3.85],8.5)
     heading(doc,'URI and provenance design',2)

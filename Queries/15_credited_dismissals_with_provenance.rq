@@ -1,0 +1,13 @@
+PREFIX ckg: <http://example.org/cricketkg#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?dismissedName ?bowlerName ?venueName ?kind ?matchId WHERE {
+  ?match ckg:hasInnings/ckg:hasOver/ckg:hasDelivery ?delivery ;
+         ckg:playedAtVenue ?venue ; ckg:sourceMatchId ?matchId .
+  ?delivery ckg:hasDismissal ?dismissal .
+  ?dismissal ckg:dismissedPlayer ?batter ; ckg:dismissedBy ?bowler ; ckg:dismissalKind ?kind .
+  FILTER(?kind NOT IN ("run out", "retired hurt", "retired out", "obstructing the field"))
+  ?batter rdfs:label ?dismissedName .
+  ?bowler rdfs:label ?bowlerName .
+  ?venue rdfs:label ?venueName .
+}
+LIMIT 500

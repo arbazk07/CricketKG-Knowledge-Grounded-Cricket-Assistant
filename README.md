@@ -13,7 +13,7 @@ CricketKG converts the Cricsheet Pakistan Super League (PSL) ball-by-ball archiv
 | PSL match files | 357 |
 | Delivery records | 83,799 |
 | Explicit instance statements | 1,086,248 |
-| Ontology statements / declared classes | 118 / 19 |
+| Ontology statements / declared classes | 157 / 19 |
 | Materialized inference statements | 1,155 |
 | Competency questions and SPARQL exports | 14 / 14 |
 | Multi-hop examples and validated paths | 5 / 3,008 |
@@ -25,6 +25,7 @@ The counts describe the included Cricsheet archive and project rules. Inference 
 
 - **Builds the graph:** converts one match at a time, writes match-sized Turtle chunks, and uses SQLite deduplication to keep peak memory bounded.
 - **Answers competency questions:** executes fourteen SPARQL query files over the match chunks and merges dataset-wide aggregates consistently.
+- **Provides an event-correct dismissal lookup:** the live demo query in `Queries/15_credited_dismissals_with_provenance.rq` follows `dismissedPlayer` from the dismissal event and excludes dismissals not credited to the bowler.
 - **Derives explicit rule results:** materializes death-over specialist classifications and repeated batter-bowler dismissal relations with proof records.
 - **Explains connected facts:** explores predicate-constrained, simple RDF paths from two to seven hops and returns edge-by-edge provenance.
 - **Retrieves evidence for questions:** routes supported question patterns to graph traversal or query result rows, then builds a cited context for the configured LLM.
@@ -50,7 +51,7 @@ flowchart LR
 - Python 3.10 or later
 - Dependencies listed in `requirements.txt`
 - OpenAI API key for live answer generation and the paired model comparison (Gemini is also supported)
-- GraphDB Workbench and Protégé only if you want to inspect the included screenshots or load the graph in those tools
+- GraphDB Workbench and Protégé for the live course demonstration and ontology/graph inspection
 
 ## Setup
 
@@ -93,7 +94,7 @@ The converter regenerates the instance graph and ignored match-sized chunks from
 python -m streamlit run application/app.py
 ```
 
-The project site has six views: an overview dashboard, a graph path explorer, a reasoning lab, a rulebook with source proofs, the evidence-grounded assistant, and the paired evaluation. The overview charts read the saved SPARQL outputs; the path and inference pages use the saved graph evaluation records. The assistant displays the selected retrieval route, answer, evidence, and provenance. An API key is needed to generate natural-language answers; graph retrieval and evidence inspection can be run without one.
+The project site has six views: an overview dashboard, a graph path explorer, a reasoning lab, a rulebook with source proofs, the evidence-grounded assistant, and the paired evaluation. The overview charts read the saved SPARQL outputs; the path and inference pages use the saved graph evaluation records. The assistant displays the selected retrieval route, answer, evidence, and provenance. An API key is needed to generate natural-language answers; graph retrieval and evidence inspection can be run without one. See [the 20-minute viva guide](Report/demo_viva_guide.md) for the live GraphDB, Protégé, diagram, and app sequence.
 
 ## Deploy for free
 
@@ -134,6 +135,8 @@ The paired model runner saves the full question-only and evidence-grounded respo
 | `application/` | Streamlit interface, retrieval, context construction, and provider adapters |
 | `tests/` | Unit tests for routing, evidence, citations, abstention, and path traversal |
 | `Report/` | Consolidated report, PDF, reproducibility notes, and demo run sheet |
+
+For the oral demo, open [the full viva guide](Report/demo_viva_guide.md) and the editable [TBox diagram](Ontology/cricketkg_tbox.drawio). Query 15 is a corrected event-level demonstration query; the fourteen original CQ exports and the paired evaluation remain preserved as the historical regression baseline.
 
 ## Build the editable report
 

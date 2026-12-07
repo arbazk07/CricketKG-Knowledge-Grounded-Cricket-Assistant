@@ -5,9 +5,10 @@
 - Original Iteration 1 submission preserved at tag `iteration-1-submission`.
 - Cricsheet archive integrity, attribution files, and source manifest verified.
 - Rebuilt corpus: 357 matches, 83,799 deliveries, and 1,086,248 explicit instance statements.
-- Ontology parse: 118 statements and 19 declared classes.
+- Ontology parse: 157 statements, 19 declared classes, 23 object properties and 20 datatype properties. Project predicates used by the ABox and inference graph are declared with domains and ranges.
 - Two project inference rules: 1,155 derived statements, graph-isomorphic to the preserved baseline output.
 - All 14 SPARQL result CSVs exactly match the preserved Iteration 1 rows.
+- Corrected live dismissal query Q15 reads the dismissed player from the dismissal event and excludes non-bowler-credited dismissal kinds.
 
 ## Iteration 2 evaluation
 
@@ -24,6 +25,7 @@
 - Consolidated report: `CricketKG_Iteration2_Technical_Report.pdf` and editable DOCX.
 - Reproducible environment example: `.env.example`; local `.env` is excluded from version control.
 - Demonstration sequence: `demonstration_script.md`.
+- Full 20-minute viva guide and editable TBox diagram: `demo_viva_guide.md` and `../Ontology/cricketkg_tbox.drawio`.
 - Original GraphDB and Protégé screenshots remain in their source folders and are captioned in the report.
 
 ## Team and repository

@@ -20,6 +20,7 @@ ckg:participatedIn a owl:ObjectProperty ; rdfs:domain ckg:Match ; rdfs:range ckg
 ckg:memberOf a owl:ObjectProperty ; rdfs:domain ckg:Player ; rdfs:range ckg:Team .
 ckg:hasInnings a owl:ObjectProperty ; rdfs:domain ckg:Match ; rdfs:range ckg:Innings .
 ckg:hasOver a owl:ObjectProperty ; rdfs:domain ckg:Innings ; rdfs:range ckg:Over .
+ckg:battingTeam a owl:ObjectProperty ; rdfs:domain ckg:Innings ; rdfs:range ckg:Team .
 ckg:hasDelivery a owl:ObjectProperty ; rdfs:domain ckg:Over ; rdfs:range ckg:Delivery .
 ckg:hasStriker a owl:ObjectProperty ; rdfs:domain ckg:Delivery ; rdfs:range ckg:Batter .
 ckg:hasNonStriker a owl:ObjectProperty ; rdfs:domain ckg:Delivery ; rdfs:range ckg:Batter .
@@ -32,6 +33,10 @@ ckg:assistedBy a owl:ObjectProperty ; rdfs:domain ckg:Dismissal ; rdfs:range ckg
 ckg:winner a owl:ObjectProperty ; rdfs:domain ckg:Match ; rdfs:range ckg:Team .
 ckg:playerOfMatch a owl:ObjectProperty ; rdfs:domain ckg:Match ; rdfs:range ckg:Player .
 ckg:derivedFrom a owl:ObjectProperty ; rdfs:domain ckg:InferredFact ; rdfs:range ckg:Delivery .
+ckg:inferredPlayer a owl:ObjectProperty ; rdfs:domain ckg:InferredFact ; rdfs:range ckg:Bowler .
+ckg:inferredBowler a owl:ObjectProperty ; rdfs:domain ckg:InferredFact ; rdfs:range ckg:Bowler .
+ckg:inferredBatter a owl:ObjectProperty ; rdfs:domain ckg:InferredFact ; rdfs:range ckg:Batter .
+ckg:hasDominantMatchupAgainst a owl:ObjectProperty ; rdfs:domain ckg:Bowler ; rdfs:range ckg:Batter .
 ckg:sameTeamAs a owl:ObjectProperty, owl:SymmetricProperty ; rdfs:domain ckg:Player ; rdfs:range ckg:Player .
 
 ckg:matchDate a owl:DatatypeProperty ; rdfs:domain ckg:Match ; rdfs:range xsd:date .
@@ -43,5 +48,13 @@ ckg:inningsNumber a owl:DatatypeProperty ; rdfs:range xsd:integer . ckg:overNumb
 ckg:ballNumber a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
 ckg:runsOffBat a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
 ckg:extraRuns a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
+ckg:extra_byes a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
+ckg:extra_legbyes a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
+ckg:extra_noballs a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
+ckg:extra_penalty a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
+ckg:extra_wides a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
 ckg:totalRuns a owl:DatatypeProperty ; rdfs:domain ckg:Delivery ; rdfs:range xsd:integer .
 ckg:dismissalKind a owl:DatatypeProperty ; rdfs:domain ckg:Dismissal ; rdfs:range xsd:string .
+ckg:creditedWicketCount a owl:DatatypeProperty ; rdfs:domain ckg:InferredFact ; rdfs:range xsd:integer .
+ckg:qualifyingMatchCount a owl:DatatypeProperty ; rdfs:domain ckg:InferredFact ; rdfs:range xsd:integer .
+ckg:ruleName a owl:DatatypeProperty ; rdfs:domain ckg:InferredFact ; rdfs:range xsd:string .
