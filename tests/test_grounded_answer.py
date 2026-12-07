@@ -46,6 +46,7 @@ class GroundedAnswerTests(unittest.TestCase):
 
     def test_query_routing(self):
         self.assertEqual(route_materialized_query('Who won the most matches?'),'03_match_winners')
+        self.assertEqual(route_materialized_query("Which bowlers qualify as death-over specialists under the project's explicit rule?"),'12_inferred_death_over_specialists')
         self.assertEqual(route_materialized_query('What is the average first-innings score at each venue?'),'10_first_innings_score_by_venue')
         self.assertIsNone(route_materialized_query('Will it rain tomorrow?'))
 

@@ -1,6 +1,6 @@
 """Question routing and graph-backed evidence retrieval for CricketKG."""
 from __future__ import annotations
-import csv, json
+import csv, json, re
 from dataclasses import replace
 from pathlib import Path
 from typing import Any
@@ -14,7 +14,7 @@ QUERY_DIR=ROOT/'Queries'
 RESULT_DIR=QUERY_DIR/'results'
 
 def route_materialized_query(question: str) -> str | None:
-    q=question.casefold()
+    q=re.sub(r'[-–—]+',' ',question.casefold())
     if any(x in q for x in ('nemesis','dominant matchup','repeated dismissal')): return '11_inferred_bowling_nemeses'
     if 'death over' in q and any(x in q for x in ('specialist','bowler','who')): return '12_inferred_death_over_specialists'
     if any(x in q for x in ('dismiss','dismissal','dismissed')): return '13_venue_dismissal_detail'
